@@ -1,0 +1,56 @@
+name: Daily Live GIS Job Refresh & Pages Deploy
+
+on:
+  schedule:
+    # Runs every day at 06:00 UTC (10:00 Dubai / 09:00 Riyadh / 11:30 IST)
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["main", "master"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  fetch-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch live Esri, Middle East & Remote GIS jobs
+        shell: pwsh
+        env:
+          JSEARCH_RAPIDAPI_KEY: ${{ secrets.JSEARCH_RAPIDAPI_KEY }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+        run: |
+          ./scripts/fetch-jobs.ps1 -RootDir "${{ github.workspace }}"
+
+      - name: Commit updated data snapshot (on schedule / manual dispatch)
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "GeoDispatch Bot"
+          git config user.email "actions@github.com"
+          git add data/jobs.json data/jobs-data.js
+          git diff --staged --quiet || git commit -m "chore: refresh live Esri & GIS jobs ($(date -u +'%Y-%m-%d'))"
+          git push
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static blog artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

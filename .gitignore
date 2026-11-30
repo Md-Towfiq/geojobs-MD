@@ -1,0 +1,5 @@
+# Keep personal API keys out of Git
+config.json
+*.log
+.DS_Store
+Thumbs.db

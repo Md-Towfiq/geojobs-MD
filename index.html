@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoDispatch — Esri ArcGIS Enterprise, Middle East &amp; Remote GIS Job Blog</title>
+  <meta name="description" content="Live curated Esri ArcGIS Enterprise, Middle East (GCC/MENA), Work-From-Anywhere Remote, Part-Time, and Freelance Geospatial Job Blog &amp; Match Radar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <!-- Top Masthead -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="9" fill="url(#geoGrad)" />
+            <circle cx="18" cy="18" r="10.5" stroke="white" stroke-opacity="0.85" stroke-width="1.6" />
+            <ellipse cx="18" cy="18" rx="5.2" ry="10.5" stroke="white" stroke-opacity="0.7" stroke-width="1.3" />
+            <line x1="7.5" y1="18" x2="28.5" y2="18" stroke="white" stroke-opacity="0.7" stroke-width="1.3" />
+            <circle cx="24" cy="12" r="3" fill="#34D399" stroke="#0B1F3A" stroke-width="1.2" />
+            <defs>
+              <linearGradient id="geoGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0B3D91" />
+                <stop offset="1" stop-color="#0079C1" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <div class="brand-title">GeoDispatch <span class="edition-pill">Esri &amp; MENA Radar</span></div>
+          <div class="brand-sub">ArcGIS Enterprise · Middle East · Remote Anywhere · Freelance</div>
+        </div>
+      </div>
+
+      <div class="masthead-actions">
+        <span id="runtimeModeBadge" class="status-pill" title="Runtime connection mode">
+          <span class="dot"></span>
+          <span id="runtimeModeText">Loading...</span>
+        </span>
+        <button id="btnRefresh" class="btn btn-primary" title="Fetch fresh live jobs now">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+          <span id="btnRefreshLabel">Sync Live Feeds</span>
+        </button>
+        <button id="btnLaunchers" class="btn btn-secondary" title="Pre-built LinkedIn, Bayt, GulfTalent, Upwork &amp; Esri Distributor launchers">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          <span>MENA &amp; Gig Launchers</span>
+        </button>
+        <button id="btnDigest" class="btn btn-ghost" title="Export filtered jobs as Markdown blog post, HTML newsletter, or LinkedIn roundup">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>
+          <span>Publish Blog</span>
+        </button>
+        <button id="btnSettings" class="btn btn-ghost" title="Sources, Profile Skills &amp; Optional API Keys">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span>Sources &amp; Profile</span>
+        </button>
+        <button id="btnTheme" class="btn btn-icon" title="Toggle Light / Dark theme" aria-label="Toggle theme">
+          <svg id="icoSun" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="icoMoon" class="ico hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Hero Briefing -->
+  <section class="hero">
+    <div class="hero-topo" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">
+          <span class="pulse-dot"></span>
+          LIVE GEOSPATIAL CAREER DISPATCH · <span id="lastUpdatedText">Syncing live feeds...</span>
+        </div>
+        <h1 class="hero-title">Esri ArcGIS Enterprise, Middle East &amp; Work-From-Anywhere GIS Opportunities</h1>
+        <p class="hero-lead">
+          Auto-aggregated from official Esri, AEC Middle East, global remote boards, and live freelance marketplaces — ranked for your <strong>3+ years ArcGIS Enterprise end-to-end administration</strong> profile (Portal, Server, Data Store, GeoDB/SDE, ArcPy, Experience Builder, Field Maps &amp; Cloud/K8s).
+        </p>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="kpi-grid" id="kpiGrid">
+        <button class="kpi-card" data-preset="all">
+          <span class="kpi-label">Live GIS Roles</span>
+          <span class="kpi-value" id="kpiTotal">—</span>
+          <span class="kpi-sub">Deduplicated &amp; verified</span>
+        </button>
+        <button class="kpi-card kpi-esri" data-preset="esri">
+          <span class="kpi-label">Esri / ArcGIS Stack</span>
+          <span class="kpi-value" id="kpiEsri">—</span>
+          <span class="kpi-sub" id="kpiEnterpriseSub">Enterprise &amp; core Esri</span>
+        </button>
+        <button class="kpi-card kpi-mena" data-preset="middle_east">
+          <span class="kpi-label">Middle East (GCC/MENA)</span>
+          <span class="kpi-value" id="kpiMena">—</span>
+          <span class="kpi-sub">UAE · KSA · Qatar · Bahrain</span>
+        </button>
+        <button class="kpi-card kpi-remote" data-preset="remote_anywhere">
+          <span class="kpi-label">Work From Anywhere</span>
+          <span class="kpi-value" id="kpiAnywhere">—</span>
+          <span class="kpi-sub">No country lock / global</span>
+        </button>
+        <button class="kpi-card kpi-freelance" data-preset="freelance">
+          <span class="kpi-label">Freelance / PT / Contract</span>
+          <span class="kpi-value" id="kpiFreelance">—</span>
+          <span class="kpi-sub">Live bids &amp; flexible roles</span>
+        </button>
+        <button class="kpi-card kpi-top" data-preset="top_match">
+          <span class="kpi-label">Top Admin Matches</span>
+          <span class="kpi-value" id="kpiTopMatch">—</span>
+          <span class="kpi-sub">Score 75+ for your stack</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container main-content">
+    <!-- Editor's Featured Dispatch Strip -->
+    <section class="featured-section" id="featuredSection">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Editor's Featured Dispatch</h2>
+          <p class="section-sub">Highest-scoring live picks tailored to an Esri ArcGIS Enterprise Administrator (3+ yrs E2E)</p>
+        </div>
+        <button id="btnToggleFeatured" class="link-btn">Hide spotlight</button>
+      </div>
+      <div class="featured-grid" id="featuredGrid"></div>
+    </section>
+
+    <!-- Category Preset Tabs -->
+    <nav class="preset-bar" aria-label="Job category filters">
+      <button class="preset-tab active" data-preset="all">All GIS Jobs <span class="tab-count" id="cntAll">0</span></button>
+      <button class="preset-tab" data-preset="esri">Esri &amp; ArcGIS Enterprise <span class="tab-count" id="cntEsri">0</span></button>
+      <button class="preset-tab" data-preset="middle_east">Middle East / GCC <span class="tab-count" id="cntMena">0</span></button>
+      <button class="preset-tab" data-preset="remote_anywhere">Work From Anywhere <span class="tab-count" id="cntAnywhere">0</span></button>
+      <button class="preset-tab" data-preset="freelance">Freelance &amp; Part-Time <span class="tab-count" id="cntFreelance">0</span></button>
+      <button class="preset-tab" data-preset="top_match">Top Matches (75+) <span class="tab-count" id="cntTop">0</span></button>
+      <button class="preset-tab" data-preset="saved">Saved &amp; Tracker <span class="tab-count" id="cntSaved">0</span></button>
+    </nav>
+
+    <!-- Search & Precision Refinement Bar -->
+    <section class="filter-bar">
+      <div class="search-wrap">
+        <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="searchInput" type="search" placeholder="Search ArcGIS Enterprise, Portal, SDE, Kubernetes, Dubai, Riyadh, ArcPy, FME..." autocomplete="off" />
+        <button id="btnClearSearch" class="clear-search hidden" aria-label="Clear search">&times;</button>
+      </div>
+
+      <div class="filter-controls">
+        <select id="filterWorkType" class="select-ctrl" aria-label="Engagement type">
+          <option value="all">All Types (FT/PT/Contract/Gig)</option>
+          <option value="full_time">Full-Time</option>
+          <option value="part_time">Part-Time</option>
+          <option value="contract">Contract / Consulting</option>
+          <option value="freelance">Freelance / Project Bid</option>
+        </select>
+
+        <select id="filterRemoteScope" class="select-ctrl" aria-label="Remote scope">
+          <option value="all">All Locations &amp; Remote</option>
+          <option value="anywhere">Remote — Work From Anywhere</option>
+          <option value="middle_east">Middle East (UAE, KSA, QA, OM, BH, KW)</option>
+          <option value="regional">Remote — Region Specific</option>
+          <option value="onsite">On-Site / Hybrid</option>
+        </select>
+
+        <select id="filterSource" class="select-ctrl" aria-label="Source board">
+          <option value="all">All Live Sources</option>
+        </select>
+
+        <select id="sortBy" class="select-ctrl" aria-label="Sort jobs">
+          <option value="match">Sort: Best Profile Match</option>
+          <option value="newest">Sort: Newest Posted</option>
+          <option value="esri">Sort: Esri Direct &amp; Enterprise First</option>
+          <option value="salary">Sort: Salary / Budget Listed</option>
+        </select>
+
+        <div class="view-toggle" role="group" aria-label="Display layout">
+          <button id="viewBlog" class="view-btn active" title="Editorial Blog Cards">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          </button>
+          <button id="viewList" class="view-btn" title="Compact Radar List">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Skill Tag Strip & Results Info -->
+    <div class="results-meta">
+      <div class="results-count" id="resultsMetaText">Loading live feed...</div>
+      <div class="quick-chips" id="quickChips">
+        <span class="chips-label">Quick focus:</span>
+        <button class="chip" data-query="ArcGIS Enterprise">ArcGIS Enterprise</button>
+        <button class="chip" data-query="Portal">Portal / Server</button>
+        <button class="chip" data-query="Kubernetes">Kubernetes</button>
+        <button class="chip" data-query="Python">ArcPy / Python</button>
+        <button class="chip" data-query="Dubai">Dubai / UAE</button>
+        <button class="chip" data-query="Saudi">Saudi / Riyadh</button>
+        <button class="chip" data-query="FME">FME</button>
+        <button class="chip" data-query="Utility Network">Utility Network</button>
+        <button class="chip" data-query="QGIS">QGIS</button>
+      </div>
+    </div>
+
+    <!-- Saved Tracker Toolbar (shown only when Saved tab active) -->
+    <div id="trackerBar" class="tracker-bar hidden">
+      <div class="tracker-stats" id="trackerStatsText">0 saved jobs</div>
+      <div class="tracker-actions">
+        <button id="btnExportCsv" class="btn btn-secondary btn-sm">Export Tracker CSV</button>
+        <button id="btnClearSaved" class="btn btn-ghost btn-sm">Clear Archived</button>
+      </div>
+    </div>
+
+    <!-- Live Job Feed Container -->
+    <section id="jobFeed" class="job-grid" aria-live="polite"></section>
+
+    <!-- Load More -->
+    <div id="loadMoreWrap" class="load-more-wrap hidden">
+      <button id="btnLoadMore" class="btn btn-secondary">Load more jobs</button>
+    </div>
+
+    <!-- Inline Middle East & Freelance Smart Launcher Strip -->
+    <section class="launcher-banner">
+      <div class="launcher-banner-copy">
+        <h3>Need LinkedIn, Bayt, GulfTalent, Upwork, or Middle East Esri Distributors?</h3>
+        <p>Platforms requiring login (LinkedIn, Bayt, GulfTalent, Upwork, Esri Saudi Arabia, GISTEC UAE, Mannai Qatar, Khatib &amp; Alami, NEOM) can be opened in 1 click with precision Boolean search strings pre-tuned for <strong>ArcGIS Enterprise</strong>, <strong>Middle East</strong>, and <strong>Remote Freelance</strong> — or indexed automatically via an optional free RapidAPI JSearch key.</p>
+      </div>
+      <div class="launcher-banner-actions">
+        <button id="btnOpenLaunchersInline" class="btn btn-primary">Open Smart Search Launchers</button>
+        <button id="btnOpenApiInline" class="btn btn-secondary">Configure Optional Free API Keys</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>GeoDispatch</strong> — Personal &amp; Publish-Ready Esri / Geospatial Job Blog Engine.
+        Zero-dependency Windows PowerShell + Static Web Architecture.
+      </div>
+      <div class="footer-links">
+        <span id="footerSourceCount">0 sources connected</span>
+        <span>·</span>
+        <button class="link-btn" id="footerOpenSettings">Sources &amp; Profile</button>
+        <span>·</span>
+        <button class="link-btn" id="footerOpenDigest">Export Blog Post</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Job Brief Drawer -->
+  <div id="drawerBackdrop" class="backdrop hidden" aria-hidden="true"></div>
+  <aside id="jobDrawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-header">
+      <div class="drawer-head-meta">
+        <span id="drawerSourceBadge" class="badge badge-source">Source</span>
+        <span id="drawerMatchBadge" class="badge badge-match">90% Match</span>
+      </div>
+      <button id="btnCloseDrawer" class="icon-close" aria-label="Close brief">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <h2 id="drawerTitle" class="drawer-title">Job Title</h2>
+      <div id="drawerSub" class="drawer-sub">Company · Location · Posted</div>
+
+      <div class="drawer-cta-row">
+        <a id="drawerApplyBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Apply / Bid on Source Site ↗
+        </a>
+        <button id="drawerSaveBtn" class="btn btn-secondary">Save Job</button>
+        <select id="drawerStatusSelect" class="select-ctrl select-sm" aria-label="Application status">
+          <option value="new">Status: New</option>
+          <option value="saved">Saved</option>
+          <option value="applied">Applied</option>
+          <option value="pitched">Freelance Pitched</option>
+          <option value="interviewing">Interviewing</option>
+          <option value="archived">Archived</option>
+        </select>
+      </div>
+
+      <div class="drawer-box">
+        <h4>Why this matches your 3+ Yr ArcGIS Enterprise Profile</h4>
+        <div id="drawerReasons" class="reason-pills"></div>
+        <div id="drawerTags" class="tag-row" style="margin-top:10px"></div>
+      </div>
+
+      <div class="drawer-box pitch-box">
+        <div class="box-head">
+          <h4>Tailored Quick Pitch / Cover Talking Points</h4>
+          <button id="btnCopyPitch" class="btn btn-ghost btn-xs">Copy Pitch</button>
+        </div>
+        <pre id="drawerPitchText" class="pitch-pre"></pre>
+      </div>
+
+      <div class="drawer-box">
+        <h4>Role Brief &amp; Description</h4>
+        <div id="drawerDesc" class="drawer-desc"></div>
+      </div>
+
+      <div class="drawer-box">
+        <h4>Your Private Notes</h4>
+        <textarea id="drawerNotes" class="notes-area" rows="3" placeholder="Add recruiter contact, expected rate/salary, ArcGIS version notes, follow-up date..."></textarea>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Smart Search Launchers Modal -->
+  <div id="launchersModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="launchersTitle">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <div>
+          <h3 id="launchersTitle">Smart Search Launchers — Middle East, Esri Distributors &amp; Freelance</h3>
+          <p class="modal-sub">One-click pre-built precision Boolean URLs for login-gated boards &amp; regional Esri partners.</p>
+        </div>
+        <button class="icon-close modal-close" data-close="launchersModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="launcher-focus-bar">
+          <label for="launcherFocusSelect">Query Focus:</label>
+          <select id="launcherFocusSelect" class="select-ctrl">
+            <option value="enterprise">ArcGIS Enterprise Admin (Portal / Server / SDE / Upgrades)</option>
+            <option value="esri_all">All Esri Products (ArcGIS Pro / AGOL / Experience Builder / Field Maps)</option>
+            <option value="freelance">Freelance / Part-Time GIS Consulting &amp; ArcPy Automation</option>
+            <option value="geospatial_cloud">Geospatial DevOps / Cloud / Kubernetes / FME / PostGIS</option>
+          </select>
+          <input id="launcherCustomTerm" type="text" class="input-ctrl" placeholder="Optional extra keyword (e.g. Utility Network, NEOM)..." />
+        </div>
+        <div id="launchersGrid" class="launchers-sections"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Publish Blog / Weekly Digest Modal -->
+  <div id="digestModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="digestTitle">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <div>
+          <h3 id="digestTitle">Publish Job Blog Post &amp; Weekly Digest</h3>
+          <p class="modal-sub">Generate a ready-to-publish Markdown blog article, standalone HTML page, or LinkedIn roundup from your current filtered jobs.</p>
+        </div>
+        <button class="icon-close modal-close" data-close="digestModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="digest-controls">
+          <div class="seg-group">
+            <button class="seg-btn active" data-format="markdown">Markdown Blog Post</button>
+            <button class="seg-btn" data-format="linkedin">LinkedIn Weekly Post</button>
+            <button class="seg-btn" data-format="html">Standalone HTML Digest</button>
+          </div>
+          <div class="digest-right">
+            <label class="inline-label">Top
+              <select id="digestLimit" class="select-ctrl select-sm">
+                <option value="10">10</option>
+                <option value="20" selected>20</option>
+                <option value="35">35</option>
+              </select>
+              jobs
+            </label>
+            <button id="btnCopyDigest" class="btn btn-primary btn-sm">Copy to Clipboard</button>
+            <button id="btnDownloadDigest" class="btn btn-secondary btn-sm">Download File</button>
+          </div>
+        </div>
+        <textarea id="digestOutput" class="digest-textarea" rows="16" readonly></textarea>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sources, Profile & Optional API Keys Modal -->
+  <div id="settingsModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <div>
+          <h3 id="settingsTitle">Live Sources, Profile Boosters &amp; Optional Free API Keys</h3>
+          <p class="modal-sub">Zero-key feeds work immediately. Add optional free-tier API keys below to also pull LinkedIn, Indeed, GulfTalent &amp; Bayt listings automatically.</p>
+        </div>
+        <button class="icon-close modal-close" data-close="settingsModal">&times;</button>
+      </div>
+      <div class="modal-body settings-grid">
+        <div class="settings-panel">
+          <h4>Connected Live Sources</h4>
+          <div id="sourcesHealthList" class="sources-list"></div>
+
+          <h4 style="margin-top:20px">Custom Profile Skill Boosters (+5 pts each)</h4>
+          <p class="hint-text">Tailored to your 3+ yr ArcGIS Enterprise background. Add niche skills (e.g., <code>Oracle</code>, <code>IIS</code>, <code>GeoEvent</code>, <code>Parcel Fabric</code>, <code>Azure</code>) to boost matching jobs immediately.</p>
+          <div class="skill-add-row">
+            <input id="customSkillInput" type="text" class="input-ctrl" placeholder="Add a priority skill keyword..." />
+            <button id="btnAddSkill" class="btn btn-secondary btn-sm">Add</button>
+          </div>
+          <div id="customSkillsList" class="tag-row" style="margin-top:10px"></div>
+        </div>
+
+        <div class="settings-panel">
+          <h4>Optional Free-Tier Aggregator API Keys</h4>
+          <p class="hint-text" id="apiSaveModeHint">Keys are stored locally in <code>config.json</code> (git-ignored) when running via <code>Start-GeoJobsBlog.bat</code>.</p>
+
+          <div class="form-group">
+            <label for="inpJsearchKey">RapidAPI JSearch Key <span class="opt-tag">Unlocks LinkedIn, Indeed, Glassdoor, Gulf</span></label>
+            <input id="inpJsearchKey" type="password" class="input-ctrl" placeholder="Free 200 req/mo at rapidapi.com/letscrape-6bRBa3QguO5/api/jsearch" />
+            <span class="field-status" id="stJsearch"></span>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="inpAdzunaId">Adzuna App ID</label>
+              <input id="inpAdzunaId" type="text" class="input-ctrl" placeholder="developer.adzuna.com" />
+            </div>
+            <div class="form-group">
+              <label for="inpAdzunaKey">Adzuna App Key</label>
+              <input id="inpAdzunaKey" type="password" class="input-ctrl" placeholder="Free API key" />
+            </div>
+          </div>
+          <span class="field-status" id="stAdzuna"></span>
+
+          <div class="form-group" style="margin-top:10px">
+            <label for="inpJoobleKey">Jooble API Key <span class="opt-tag">Middle East &amp; Global</span></label>
+            <input id="inpJoobleKey" type="password" class="input-ctrl" placeholder="Free key at jooble.org/api/about" />
+            <span class="field-status" id="stJooble"></span>
+          </div>
+
+          <div class="form-group" style="margin-top:14px">
+            <label for="inpExtraGH">Extra Greenhouse Company Slugs <span class="opt-tag">comma-separated</span></label>
+            <input id="inpExtraGH" type="text" class="input-ctrl" placeholder="e.g. nearmap, costar, andurilindustries" />
+          </div>
+
+          <div class="form-group">
+            <label for="inpExtraSR">Extra SmartRecruiters Company IDs <span class="opt-tag">comma-separated</span></label>
+            <input id="inpExtraSR" type="text" class="input-ctrl" placeholder="e.g. MottMacDonald, BoschGroup" />
+          </div>
+
+          <div class="settings-footer-actions">
+            <button id="btnSaveApiConfig" class="btn btn-primary">Save &amp; Refresh Feeds</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Preloaded JS dataset for direct file:// opening without a local server -->
+  <script src="data/jobs-data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

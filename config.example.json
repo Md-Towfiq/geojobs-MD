@@ -1,0 +1,72 @@
+{
+  "profile": {
+    "roleTitle": "Esri ArcGIS Enterprise Administrator",
+    "yearsExperience": 3,
+    "coreSkills": [
+      "ArcGIS Enterprise",
+      "Portal for ArcGIS",
+      "ArcGIS Server",
+      "ArcGIS Data Store",
+      "Web Adaptor",
+      "Enterprise Geodatabase",
+      "SDE",
+      "ArcGIS Pro",
+      "ArcGIS Online",
+      "ArcPy",
+      "ArcGIS API for Python",
+      "ArcGIS Monitor",
+      "Experience Builder",
+      "Dashboards",
+      "Field Maps",
+      "Survey123",
+      "Utility Network",
+      "Kubernetes",
+      "IIS",
+      "FME",
+      "PostGIS",
+      "SQL Server",
+      "PostgreSQL",
+      "QGIS"
+    ],
+    "preferredRegions": [
+      "Middle East",
+      "UAE",
+      "Dubai",
+      "Abu Dhabi",
+      "Saudi Arabia",
+      "Riyadh",
+      "Qatar",
+      "Doha",
+      "Oman",
+      "Kuwait",
+      "Bahrain",
+      "Worldwide",
+      "Anywhere",
+      "EMEA"
+    ]
+  },
+  "sources": {
+    "enableEsriGreenhouse": true,
+    "enableGeospatialGreenhouse": true,
+    "enableSmartRecruiters": true,
+    "enableHimalayas": true,
+    "enableFreelancer": true,
+    "enableRemoteBoards": true,
+    "enableHackerNews": true,
+    "extraGreenhouseBoards": [],
+    "extraSmartRecruitersCompanies": []
+  },
+  "apiKeys": {
+    "jsearchRapidApiKey": "",
+    "jsearchQueries": [
+      "ArcGIS Enterprise Middle East",
+      "Esri ArcGIS United Arab Emirates OR Saudi Arabia OR Qatar",
+      "ArcGIS Administrator Remote",
+      "GIS Freelance OR Part Time Remote"
+    ],
+    "adzunaAppId": "",
+    "adzunaAppKey": "",
+    "adzunaCountries": ["gb", "us", "au", "ca", "nl", "de"],
+    "joobleApiKey": ""
+  }
+}
