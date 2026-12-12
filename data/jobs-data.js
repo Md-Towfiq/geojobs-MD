@@ -1,33 +1,33 @@
 window.__PRELOADED_JOBS__ = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T22:56:10Z",
+  "generatedAt": "2026-12-12T21:39:03Z",
   "profile": {
     "roleTitle": "Esri ArcGIS Enterprise Administrator",
     "yearsExperience": 3,
     "focus": "ArcGIS Enterprise E2E Workflows · Middle East · Remote Anywhere · FT/PT/Freelance"
   },
   "stats": {
-    "totalJobs": 309,
-    "esriStackCount": 199,
-    "enterpriseCount": 68,
+    "totalJobs": 311,
+    "esriStackCount": 201,
+    "enterpriseCount": 67,
     "middleEastCount": 12,
-    "remoteAnywhere": 14,
-    "freelancePart": 25,
-    "topMatchCount": 23
+    "remoteAnywhere": 12,
+    "freelancePart": 27,
+    "topMatchCount": 15
   },
   "sources": [
     {
       "id": "esri_greenhouse",
       "name": "Esri Official Careers",
       "status": "ok",
-      "count": 145,
+      "count": 144,
       "note": "426 total on board"
     },
     {
       "id": "himalayas",
       "name": "Himalayas Remote GIS",
       "status": "ok",
-      "count": 95,
+      "count": 100,
       "note": "10 targeted GIS/Esri queries"
     },
     {
@@ -48,7 +48,7 @@ window.__PRELOADED_JOBS__ = {
       "id": "freelancer",
       "name": "Freelancer.com Live Gigs",
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "note": "Fixed & hourly GIS bids"
     },
     {
@@ -127,7 +127,44 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1922947864",
+      "id": "him_28882710",
+      "title": "ArcGIS Enterprise Architect",
+      "company": "Symetri",
+      "companyLogo": "https://cdn-images.himalayas.app/emp5h22ecl7d8szxt115mcryf8ac",
+      "location": "Remote (United States)",
+      "url": "https://himalayas.app/companies/symetri/jobs/arcgis-enterprise-architect?utm_source=api",
+      "sourceId": "himalayas",
+      "sourceName": "Himalayas Remote",
+      "postedAt": "2026-12-12T07:24:22Z",
+      "workType": "full_time",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": false,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "Portal / Server",
+        "Enterprise GeoDB / SDE",
+        "Kubernetes / Cloud",
+        "PostGIS / Spatial SQL"
+      ],
+      "excerpt": "SYMETRI Symetri combines technology and business process consulting to help firms plan, design, build, and operate land and buildings more effectively. Our solutions support the entire project lifecycle, from planning and design...",
+      "description": "SYMETRI \n Symetri combines technology and business process consulting to help firms plan, design, build, and operate land and buildings more effectively. Our solutions support the entire project lifecycle, from planning and design to construction and operations. We help clients use technology in innovative ways to build a better world. At Symetri , you'll work with a collaborative team that values transparency, continuous learning, and the courage to drive meaningful change. \n This is a fully remote position , with hybrid availability in Nashua, NH and Springfield, MO. \nROLE \n Symetri is seeking an experienced Enterprise GIS Solutions Architect to design, implement, and support complex geospatial solutions for clients across the architecture, engineering, construction (AEC), utilities, infrastructure, and asset management industries. \nThis hands-on technical leadership role requires advanced expertise in Esri's ArcGIS technology stack, enterprise geodatabase architecture, cloud infrastructure, and enterprise system integrations. The successful candidate will work closely with GIS professionals, software developers, project managers, and client IT teams to translate business requirements into secure, scalable, and maintainable enterprise solutions. \nA key focus will be integrating GIS with Autodesk design platforms, enterprise asset management systems, and other business applications to enable connected workflows and data-driven decision-making. \nRESPONSIBILITIES \nEnterprise GIS Architecture & Infrastructure \n\nArchitect, deploy, administer, and troubleshoot ArcGIS Enterprise environments across on-premises, Azure, AWS, and hybrid infrastructure. \n\nConfigure and maintain ArcGIS Server, Portal for ArcGIS, ArcGIS Data Store, federated services, web adaptors, and registered enterprise databases. \n\nDesign infrastructure for performance, scalability, high availability, disaster recovery, and security, including capacity planning and system upgrades. \n\nTroubleshoot complex issues involving service publishing, federation, networking, certificates, authentication, and infrastructure performance. \n \nEnterprise Geodatabase & Data Architecture \n\nDesign, implement, and optimize enterprise geodatabases using SQL Server, PostgreSQL, and Esri geodatabase technologies. \n\nDevelop spatial data models incorporating relationship classes, domains, subtypes, attribute rules, database views, and versioning. \n\nImplement branch/traditional versioning, editing workflows, QA/QC processes, and data governance standards. \n\nLead spatial data migration, transformation, synchronization,...",
+      "matchScore": 89,
+      "matchTier": "top",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+9)",
+        "GIS Admin / Enterprise Title (+20)",
+        "Remote (Region-Specific) (+13)",
+        "Fresh (<7d) (+4)"
+      ]
+    },
+    {
+      "id": "him_1416789200",
       "title": "Lead of GIS Shared Resources ( F-1230-3-Q)",
       "company": "Mekdam Technical Services",
       "companyLogo": "https://cdn-images.himalayas.app/nsjaxhexp5lanf3uuaqttv2p7bs8",
@@ -163,7 +200,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_872871597",
+      "id": "him_1967237913",
       "title": "GIS Architect",
       "company": "XTGLOBAL INFOTECH LIMITED",
       "companyLogo": "https://cdn-images.himalayas.app/0f8jdfazfazapnouj75wj798n2ej",
@@ -199,7 +236,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_2021528320",
+      "id": "him_1972189674",
       "title": "Technology Consultant - GIS",
       "company": "Symetri",
       "companyLogo": "https://cdn-images.himalayas.app/emp5h22ecl7d8szxt115mcryf8ac",
@@ -238,7 +275,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_930946490",
+      "id": "him_889383104",
       "title": "EL1 Senior ArcGIS Systems Engineer",
       "company": "Softtest pays pty ltd",
       "companyLogo": "",
@@ -274,7 +311,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1425764175",
+      "id": "him_1403888024",
       "title": "GIS Developer",
       "company": "Cushman & Wakefield",
       "companyLogo": "https://cdn-images.himalayas.app/l99ajoifddyoghtiroduuhrqpn1y",
@@ -312,7 +349,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1337580168",
+      "id": "him_2034536253",
       "title": "GIS Developer, DevOps, Geospatial Scripting & Application Support Opportunities",
       "company": "Xentity",
       "companyLogo": "",
@@ -350,7 +387,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1238472267",
+      "id": "him_1695065359",
       "title": "Sr. Geospatial Analyst - DHS",
       "company": "cFocus Software Incorporated",
       "companyLogo": "https://cdn-images.himalayas.app/h7bfqx8sjpiiy0mx23hb4gd4xvn8",
@@ -422,7 +459,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_599166930",
+      "id": "him_1455212319",
       "title": "Senior GeoAI Engineer (Remote Sensing & GIS)",
       "company": "Remotebase",
       "companyLogo": "https://cdn-images.himalayas.app/6273prwvtz581l2hra75tsuojuat",
@@ -460,15 +497,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5303738007",
+      "id": "esri_5303737007",
       "title": "Solution Architect – ArcGIS Enterprise (Defense & Intelligence)",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Redlands, CA / St. Louis, MO - Globe / Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5303738007?gh_jid=5303738007",
+      "location": "Vienna, Virginia, United States / St. Louis, MO - Globe / Redlands, CA",
+      "url": "https://www.esri.com/careers/5303737007?gh_jid=5303737007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-11-20T17:48:00Z",
+      "postedAt": "2026-11-20T17:47:59Z",
       "workType": "full_time",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -482,7 +519,7 @@ window.__PRELOADED_JOBS__ = {
         "Esri Direct"
       ],
       "excerpt": "Overview Join Esri`s Professional Services team and lead the design of mission critical geospatial solutions supporting Defense and Intelligence operations. As a Solution Architect, you will partner directly with mission focused...",
-      "description": "Overview \n\nJoin Esri`s Professional Services team and lead the design of mission critical geospatial solutions supporting Defense and Intelligence operations. \n\nAs a Solution Architect, you will partner directly with mission focused organizations to architect, integrate, and deliver enterprise ArcGIS solutions across complex, secure environments. You will translate operational and technical requirements into scalable system architectures that support high impact workflows, advanced analytics, and real world decision making.&nbsp; \n\nYou will serve as a trusted advisor, guiding customers on architecture strategy, system design, and implementation approaches while ensuring solutions are secure, scalable, and aligned to mission needs. \n\nThis role offers the opportunity to shape how geospatial platforms are architected and deployed in environments where performance, integration, and mission impact are critical.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position.&nbsp; \n\n Responsibilities \n\nDesign and implement innovative and impactful ArcGIS platform-based strategies and solutions to meet unique and complex Professional Services customer requirements \n\nDefine business continuity for both on premise and cloud deployments following industry standards for security, governance, publication strategy and custom application architecture \n\nDefine best practices for deploying ArcGIS platform and design systems, including integration to non-Esri platforms, to meet business needs \n\nTranslate customer system requirements into software architecture and design specifications \n\nExercising excellent judgement, advise customers on innovative, effective, and creative solutions using Esri technology and content to help them make better decisions \n\nRecommend relevant strategies, architectures, and solutions and work with customers to prepare Esri software implementation and migration strategies \n\nWork closely and actively with Professional Services customers and partners to identify, design, and certify key GIS workflows for the ArcGIS enterprise platform and non-Esri platforms \n\nDevelop organizational level multi-year IT/GIS strategies to assist with technology change and budgetary planning \n\nAct as a mentor and provide guidance to colleagues with less experience and other technical staff \n\nAct as a lead, and empower the team by strategically leading all stages of the implementation process through mentoring, active coaching, review and aligning of budgets and portfolios, risk management and person...",
+      "description": "Overview \n\nJoin Esri`s Professional Services team and lead the design of mission critical geospatial solutions supporting Defense and Intelligence operations. \n\nAs a Solution Architect, you will partner directly with mission focused organizations to architect, integrate, and deliver enterprise ArcGIS solutions across complex, secure environments. You will translate operational and technical requirements into scalable system architectures that support high impact workflows, advanced analytics, and real world decision making.&nbsp; \n\nYou will serve as a trusted advisor, guiding customers on architecture strategy, system design, and implementation approaches while ensuring solutions are secure, scalable, and aligned to mission needs. \n\nThis role offers the opportunity to shape how geospatial platforms are architected and deployed in environments where performance, integration, and mission impact are critical.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Washington DC area for this position.&nbsp; \n\n Responsibilities \n\nDesign and implement innovative and impactful ArcGIS platform-based strategies and solutions to meet unique and complex Professional Services customer requirements \n\nDefine business continuity for both on premise and cloud deployments following industry standards for security, governance, publication strategy and custom application architecture \n\nDefine best practices for deploying ArcGIS platform and design systems, including integration to non-Esri platforms, to meet business needs \n\nTranslate customer system requirements into software architecture and design specifications \n\nExercising excellent judgement, advise customers on innovative, effective, and creative solutions using Esri technology and content to help them make better decisions \n\nRecommend relevant strategies, architectures, and solutions and work with customers to prepare Esri software implementation and migration strategies \n\nWork closely and actively with Professional Services customers and partners to identify, design, and certify key GIS workflows for the ArcGIS enterprise platform and non-Esri platforms \n\nDevelop organizational level multi-year IT/GIS strategies to assist with technology change and budgetary planning \n\nAct as a mentor and provide guidance to colleagues with less experience and other technical staff \n\nAct as a lead, and empower the team by strategically leading all stages of the implementation process through mentoring, active coaching, review and aligning of budgets and portfolios, risk management and perso...",
       "matchScore": 77,
       "matchTier": "strong",
       "matchReasons": [
@@ -493,219 +530,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5261447007",
-      "title": "Software Development Engineer II - ArcGIS Enterprise",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5261447007?gh_jid=5261447007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "Kubernetes / Cloud",
-        "PostGIS / Spatial SQL",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Build the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capability to thousands of customers and millions of users worldwide. Our team builds cutting-edge,...",
-      "description": "Overview \n\nBuild the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capability to thousands of customers and millions of users worldwide. \n\nOur team builds cutting-edge, highly-scalable and reliable distributed software for on-premises and the cloud to make maps, geographic information, and analyses available on any device, anywhere, at any time. Our software engineers provide a strong technical voice in the product development process and use the best tools available to design, develop, and deliver a high-quality distributed systems platform. \n\nAs a software engineer, you will work with our cross-functional global team of software engineers, product engineers, designers, product managers, and release engineers. You will be actively involved in enhancing the capability of the ArcGIS Enterprise platform from feature inception to delivery, using bleeding edge technology. \n\nIf you are passionate about building great distributed systems, micro-services architecture, and spatial data analytics, join us! \n\n Responsibilities \n\nBuild server-side Java components and web services to power user experience and geospatial workflows \n\nPrototype, design, develop, and deliver complete software features and products that can scale, are fault tolerant, and handle concurrent workloads \n\nDesign, architect, and develop complete software features/products to meet customer requirements \n\nFind, analyze, and fix bugs/performance problems whenever and wherever they occur \n\nWork collaboratively with other teams to understand requirements and incorporate them into the software \n\nRequirements \n\n2+ years of experience developing middleware software components using core Java, Servlets (JavaEE), JSP \n\nGood understanding of cloud computing platforms (AWS and Azure) and services such as Amazon S3, SQS, EC2 and Azure services such as Blob Service, Table Service, and more \n\nGood understanding of Java design patterns \n\nKnowledge of relational databases such as SQL Server, Oracle, PostgreSQL, or DB2 \n\nExperience working with large code bases \n\nFundamental understanding of web services including REST and SOAP \n\nProficient in debugging and profiling tools (Eclipse/IntelliJ Debugger, JProfiler, and more) \n\nKnowledge of working with a source control system, preferably GIT \n\nExcellent problem-solving, design, development, and debugging skills \n\nExcellent written and verbal communication and time management skills \n\nBachelor's degree in math, computer science, physics, or related field \n\nRecommended Qualifications \n\nMaster's degree in m...",
-      "matchScore": 77,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+6)",
-        "GIS Admin / Enterprise Title (+20)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5121495007",
-      "title": "Sr. Product Test Engineer – Automation, ArcGIS Enterprise",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5121495007?gh_jid=5121495007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcGIS Pro / AGOL",
-        "ArcPy / Python",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Make your mark on the future of ArcGIS by joining the ArcGIS Enterprise portal team as a Sr. Product Test Engineer. We’re looking for a collaborative individual who deeply understands user needs and can help shape the...",
-      "description": "Overview \n\nMake your mark on the future of ArcGIS by joining the ArcGIS Enterprise portal team as a Sr. Product Test Engineer. We’re looking for a collaborative individual who deeply understands user needs and can help shape the vision for quality in our software. In this foundational role, you’ll design and evolve a resilient automated test framework that reflects real-world use cases. With each new feature, you’ll strengthen automated coverage, so our test infrastructure grows alongside our releases. Your insights will guide thoughtful interpretation of test results throughout the development process. When issues arise, you’ll support the team in understanding where, why and how they occurred. Through your dedication and influence, you’ll contribute directly to delivering dependable software to users across the globe. \n\n Responsibilities \n\nSet the scope, vision, and priorities of the test automation team by understanding team and stakeholder software quality needs \n\nCollaborate with product engineers and software developers to set the vision and scope of automated tests for ArcGIS Enterprise&nbsp; \n\nWork with feature teams to gather, design, and scope automated test cases and then have them implemented by software development engineers in test \n\nMonitor and analyze test results; collaborate across teams to ensure software quality and release readiness \n\nDocument and communicate software issues found during automated and manual testing, asserting that the issues are tracked, triaged and addressed \n\nReproduce customer-reported bugs and work closely with Software Development Engineers to resolve these issues \n\nAdvocate for software quality, test automation and accurate reporting for Enterprise team \n\nRequirements \n\n5+ years of software testing experience and execution of automated tests (such as Selenium or related tools) \n\nExperience using an application development language, such as Java, C# or Python \n\nStrong analytical and problem-solving skills \n\nExperience with ArcGIS Enterprise, ArcGIS Pro, and ArcGIS platform technologies \n\nSelf-motivated team player with an interest in continuous learning and building software products \n\nProven ability to collaborate effectively with cross-functional teams \n\nStrong analytical and problem-solving skills \n\nKnowledge of manual and automated testing practices for functional, regression, and performance scenarios \n\nBachelor’s degree in computer science, engineering, geography, GIS, mathematics, or related field \n\nRecommended Qualifications \n\nTesting experience with large-scale GIS systems or desktop, web, or mobile ap...",
-      "matchScore": 77,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+6)",
-        "GIS Admin / Enterprise Title (+20)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5150167007",
-      "title": "Product Engineer II- Rest API, ArcGIS Enterprise",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5150167007?gh_jid=5150167007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcGIS Pro / AGOL",
-        "ArcPy / Python",
-        "Kubernetes / Cloud",
-        "ArcGIS JS / Web GIS",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Make your mark on the future of ArcGIS. Join the ArcGIS Enterprise team as a REST API Product Engineer. We’re looking for a Product Engineer passionate about software development, APIs, and web technologies. In this...",
-      "description": "Overview \n\nMake your mark on the future of ArcGIS. Join the ArcGIS Enterprise team as a REST API Product Engineer. \n\nWe’re looking for a Product Engineer passionate about software development, APIs, and web technologies. In this role, you’ll design, test, and document REST API features in collaboration with cross-functional engineering and product teams. You’ll help ensure ArcGIS Enterprise REST APIs are reliable, secure, scalable, and designed to solve real customer problems. This role blends strong technical skills with user advocacy, clear documentation, and cross-team communication to deliver REST API features that power critical GIS workflows for organizations worldwide. \n\n Responsibilities \n\nCollaborate with Software Development Engineers, Product Engineers, and Product Managers to design, enhance, and validate REST APIs for geospatial workflows in ArcGIS Enterprise across multiple deployment environments (Windows, Linux, Kubernetes) \n\nDevelop and execute functional, integration, and automation tests for new and existing API capabilities&nbsp; \n\nAdvocate for users and developers within the software development team, ensuring APIs are intuitive, consistent, and built to support customer workflows&nbsp; \n\nParticipate in project planning, contributing to scope definition, timelines, and delivery milestones&nbsp; \n\nCoordinate and communicate REST API features, updates, and changes with internal teams across engineering, documentation, support, and product management&nbsp; \n\nCertify REST API features prior to product release, ensuring quality and readiness &nbsp; \n\nWrite and maintain API reference documentation, samples, and developer-facing guidance&nbsp; \n\nPresent REST API features, design decisions, and release readiness at internal milestone and review meetings&nbsp; \n\nShowcase API capabilities and best practices by presenting at Esri conferences&nbsp; \n\nRequirements \n\n2+ years of experience designing, testing, and validating RESTful APIs \n\nSolid understanding of REST, web services, and HTTP concepts (methods, headers, status codes, authentication, security)&nbsp; \n\nProficiency in one or more programming or scripting languages (such as Python, JavaScript, Java) \n\nExperience with ArcGIS Enterprise, ArcGIS Online, or other similar geospatial technology \n\nAbility to write clear, accurate, and developer-friendly technical documentation&nbsp; \n\nStrong communication skills and comfort collaborating across teams&nbsp; \n\nAttention to detail, ownership mindset, and commitment to product quality \n\nBachelor’s degree in computer science, engineering, mathematic...",
-      "matchScore": 77,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+6)",
-        "GIS Admin / Enterprise Title (+20)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5121535007",
-      "title": "Product Engineer II – On-premises Kubernetes, ArcGIS Enterprise",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5121535007?gh_jid=5121535007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "Kubernetes / Cloud",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview At Esri, we believe in helping our customers take on challenging geospatial problems and making a difference in the world. Join our team of talented and passionate engineers and help us build the next generation of...",
-      "description": "Overview \n\nAt Esri, we believe in helping our customers take on challenging geospatial problems and making a difference in the world. Join our team of talented and passionate engineers and help us build the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art geospatial capability to thousands of our customers and millions of users worldwide. \n\nOur team builds cutting-edge, highly scalable, and reliable distributed software for on-premises and the cloud. We make maps, geographic information, and analyses available on any device, anywhere, at any time. We are looking for a talented and experienced individual to help us design, build, test, and deliver the next generation cloud native architecture of ArcGIS Enterprise built using microservices. Members of this team develop a deep understanding of customer needs and product capabilities. Our product engineers provide a strong technical voice in the product development process and use the best tools available to build highly reliable, sustained, and evolutionary software. \n\n Responsibilities \n\nCollaborate with software developers, product managers and other cross-functional teams to design, build, and deliver new ArcGIS Enterprise capabilities for self-managed Kubernetes clusters like Red Hat OpenShift, VMware Tanzu, and RKE2 \n\nResearch and test new features offered by Red Hat OpenShift, Tanzu, and RKE2 \n\nContribute to the design process for cloud-native microservices based software product \n\nDevelop automated tests and drive quality assurance processes \n\nPlan, execute, and certify software releases \n\nPrioritize and triage software issues from customers \n\nContribute to software documentarian, blog posts and conference presentations \n\nShare workflows via help topics, blog posts, conference presentations, tutorials, and samples \n\nRequirements \n\n2+ years of hands-on experience deploying and managing stateful and stateless applications in self-managed Kubernetes clusters \n\nExperience automating infrastructure and application provisioning using scripting and templating \n\nFamiliarity with cloud-based Kubernetes services such as ROSA and/or ARO \n\nBackground in software testing and/or software development \n\nStrong understanding of private cloud environments, Linux networking, and Kubernetes service meshes \n\nExperience working with RESTful APIs through scripting \n\nExcellent problem-solving, communication, and time management skills, with a passion for delivering high-quality software in cross-functional environments \n\nBachelor's degree in engineering, computer science, math, GIS, geog...",
-      "matchScore": 77,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+6)",
-        "GIS Admin / Enterprise Title (+20)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5248326007",
-      "title": "Sr. Observability Engineer, ArcGIS Enterprise",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5248326007?gh_jid=5248326007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcPy / Python",
-        "Kubernetes / Cloud",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Build the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capability to thousands of customers and millions of users worldwide. Our team builds cutting-edge,...",
-      "description": "Overview \n\nBuild the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capability to thousands of customers and millions of users worldwide. \n\nOur team builds cutting-edge, highly scalable, and reliable distributed software for on-premises, Kubernetes, and the cloud, making maps, geographic information, and analyses available on any device, anywhere, at any time. Our product engineers provide a strong technical voice in the product development process and use the best tools available to build highly reliable, sustained, and evolutionary software. \n\nAs a Product Engineer for observability, you will work with our cross-functional global team of product engineers, developers, and writers to design and implement the best observability patterns with a particular focus on leveraging AI and data‑driven techniques to deliver automated root cause analysis and intelligent sizing recommendations. You will be actively involved with designing, writing, building, and delivering existing and next generation ArcGIS Enterprise observability using software development and quality assurance practices. \n\n Responsibilities \n\nTranslate customer needs and industrial trends into technical requirements for future ArcGIS Enterprise software releases \n\nDesign and evolve end-to-end observability pipelines, spanning metrics, logs, traces, and events, across ArcGIS Enterprise deployments \n\nContribute to the design of AI Driven Root Cause Analysis (RCA) capabilities that accelerate troubleshooting and incident resolution \n\nPartner on the design of data driven models to generate sizing and capacity guidance for customers \n\nCollaborate with product engineers and development engineers on software project teams to build new ArcGIS Enterprise software releases \n\nShare workflows in help topics, blog articles, presentations, tutorials, and samples \n\nTroubleshoot and triage customer issues \n\nReview and analyze automated test results, report status on software quality and stability, and certify software quality \n\nRequirements \n\n5+ years of experience with ArcGIS Enterprise and ArcGIS platform technologies \n\nSolid foundation of observability concepts: metrics, logs, traces, SLIs, SLOs \n\nHands-on Experience with Prometheus / Grafana \n\nRobust experience developing and implementing test plans and test automation \n\nExperience working with Python, Java, or other scripting languages \n\nStrong experience translating customer needs (in observability) into technical requirements for the team \n\nExcellent problem solving and analytical skills \n\nProv...",
-      "matchScore": 77,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+6)",
-        "GIS Admin / Enterprise Title (+20)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5140466007",
-      "title": "Product Engineer II - Generative AI, ArcGIS Enterprise",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5140466007?gh_jid=5140466007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcGIS Pro / AGOL",
-        "ArcPy / Python",
-        "Kubernetes / Cloud",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Join our team in building the next generation of AI capabilities in ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capabilities to millions of users worldwide. Our team builds...",
-      "description": "Overview \n\nJoin our team in building the next generation of AI capabilities in ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capabilities to millions of users worldwide. Our team builds cutting-edge, highly scalable, and reliable distributed software for on-premises and cloud environments. Our software is used to make maps, geographic information, and analyses available on any device, anywhere, at any time. \n\nAs a product engineer, you are integral to delivering high-quality software working with our cross-functional global team of product engineers and developers. You will be actively involved with designing, testing and delivering next generation AI capabilities in ArcGIS Enterprise using software development and quality assurance practices. \n\nIf you are passionate about software quality, geospatial technology, AI and can develop a deep understanding of our products and customer needs, this is the place to be. \n\n Responsibilities \n\nContribute to the development, deployment and maintenance of AI frameworks, services, applications and models&nbsp; \n\nCollaborate with cross-functional teams to deliver AI based services and servers in ArcGIS Online, Enterprise and cloud platforms \n\nTriage, troubleshoot and address reported issues in the software \n\nEnsure software quality and participate in software security reviews \n\nCommunicate project status regularly to the team \n\nRequirements \n\n2+ years of Python or Java programming experience \n\nExperience with SDLC, source control and agile practices for project management \n\nExperience with containers, Kubernetes, and cloud environments (AWS/Azure/GCP) \n\nKnowledge of Generative AI concepts and techniques \n\nExcellent problem-solving and analytical skills \n\nEffective time management, and organizational skills \n\nGood written and verbal communication skills \n\nBachelor's degree in GIS, geography, engineering, computer science, or related fields \n\nRecommended Qualifications \n\nExperience with ArcGIS Enterprise, ArcGIS Online or other geospatial technology \n\nFamiliarity with performance monitoring (JMeter), testing tools and frameworks (Pytest, JUnit) \n\nExperience working with Linux and Windows operating systems \n\n#LI-TA1 \n\n#LI-Onsite \n\nTotal Rewards \n\nEsri’s competitive total rewards strategy includes industry-leading health and welfare benefits: medical, dental, vision, basic and supplemental life insurance for employees (and their families), 401(k) and profit-sharing programs, minimum accrual of 80 hours of vacation leave, twelve paid holidays throughout the calendar year, and oppo...",
-      "matchScore": 77,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+6)",
-        "GIS Admin / Enterprise Title (+20)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "him_1521759035",
+      "id": "him_607359541",
       "title": "GIS Specialist II",
       "company": "Axiom Consultants",
       "companyLogo": "https://cdn-images.himalayas.app/wgdvmbhglgape0eloqtw9vtxy3cq",
@@ -741,7 +566,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1504714795",
+      "id": "him_1161783173",
       "title": "Support Specialist with Emphasis on Geographic Information Systems (GIS)",
       "company": "Milsoft Utility Solutions",
       "companyLogo": "https://cdn-images.himalayas.app/89mpefxwyq8sck3fcaxe96bkkkd6",
@@ -775,7 +600,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_384751533",
+      "id": "him_1877692426",
       "title": "Senior Geospatial Data & GIS Scientist (freelance)",
       "company": "Netcompany",
       "companyLogo": "https://cdn-images.himalayas.app/11xgv0c6jshggx0sfrqh4y0big5m",
@@ -809,116 +634,6 @@ window.__PRELOADED_JOBS__ = {
         "Remote (Region-Specific) (+13)",
         "Freelance Gig (+7)",
         "Fresh (<7d) (+4)"
-      ]
-    },
-    {
-      "id": "him_1392484359",
-      "title": "QGIS Specialist",
-      "company": "Handshake",
-      "companyLogo": "https://cdn-images.himalayas.app/y7ugzapt2gqkmrk8n4guxkhood6k",
-      "location": "Remote (United States)",
-      "url": "https://himalayas.app/companies/handshake/jobs/qgis-specialist?utm_source=api",
-      "sourceId": "himalayas",
-      "sourceName": "Himalayas Remote",
-      "postedAt": "2026-12-05T04:55:43Z",
-      "workType": "part_time",
-      "remoteScope": "regional",
-      "regionCategory": "remote_regional",
-      "isEsriDirect": false,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcPy / Python",
-        "QGIS / Open Source",
-        "PostGIS / Spatial SQL",
-        "Imagery / Remote Sensing"
-      ],
-      "excerpt": "Opportunity Overview Handshake is recruiting GIS specialists with experience in geospatial analysis and mapping using QGIS to contribute to an AI research project. In this project, you’ll apply your expertise to help improve how...",
-      "description": "Opportunity Overview \n Handshake is recruiting GIS specialists with experience in geospatial analysis and mapping using QGIS to contribute to an AI research project. In this project, you’ll apply your expertise to help improve how AI understands real-world professional tasks within your domain, such as spatial analysis, cartography, geospatial data management, and remote sensing. This is an ongoing, project-based opportunity you can take on alongside your current role. \nWhat You’ll Do \n\nUse your GIS experience to create tasks that today’s top AI models can’t solve based on real workflows, such as vector and raster analysis, coordinate reference system handling and reprojection, geoprocessing and spatial joins, georeferencing, map layout and cartographic design, and automation with PyQGIS or the Processing toolbox \n\nReview and evaluate AI-generated responses \n\nProvide clear, structured written feedback to help improve AI model performance \n\nWork remotely and complete tasks at your own pace, with no set schedule or minimum hour requirement \n \nQualifications \n\nDegree : Completed Bachelor’s degree or higher in a relevant field, such as Geography, Geographic Information Science, Environmental Science, Urban Planning, Civil Engineering, Geology, or a closely related discipline \n\nTool experience : At least 2 years of work experience using QGIS or an equivalent tool \n \n Additional qualifications (not required, but strengthen your application) \n\nExperience across multiple geospatial tools and workflows, such as ArcGIS, PostGIS, GDAL/OGR, GRASS GIS, Google Earth Engine, or Python libraries for geospatial analysis (GeoPandas, Rasterio, Shapely) \n\nProfessional experience at an environmental consultancy, government agency, utility, urban planning or engineering firm, or research lab, or a portfolio of published maps or spatial analysis projects \n \nRequired for all applicants \n\nMust have US work authorization \n\nStrong written communication and attention to detail \n\nAbility to explain complex geospatial concepts clearly \n\nAbility to work independently in a remote, asynchronous environment \n \nF-1 students who are eligible for CPT or OPT may be eligible for projects on Handshake AI. Work with your Designated School Official to determine your eligibility. If your school requires a CPT course, Handshake AI may not meet your school’s requirements. STEM OPT is not supported. See our Help Center article for more information on what types of work authorizations are supported on Handshake AI. \nOriginally posted on Himalayas",
-      "matchScore": 75,
-      "matchTier": "strong",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+6)",
-        "GIS Technical Role (+15)",
-        "Remote (Region-Specific) (+13)",
-        "Contract / Part-Time (+6)",
-        "Fresh (<7d) (+4)"
-      ]
-    },
-    {
-      "id": "esri_5138089007",
-      "title": "Sr. Product Engineer - ArcGIS Business Analyst Enterprise",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5138089007?gh_jid=5138089007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcGIS Pro / AGOL",
-        "ArcPy / Python",
-        "Kubernetes / Cloud",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview If you’re passionate about enterprise software development and GIS analysis, visualization, and integration, this is an exciting opportunity to join Esri. As part of a collaborative development and product engineering...",
-      "description": "Overview \n\nIf you’re passionate about enterprise software development and GIS analysis, visualization, and integration, this is an exciting opportunity to join Esri. As part of a collaborative development and product engineering team, you’ll help build, test, and enhance innovative mapping and analytics solutions that empower organizations to make smarter, data-driven decisions. We’re looking for motivated GIS professionals who are eager to contribute to impactful cloud and on-premises products used around the world. \n\n Responsibilities \n\nBecome an ArcGIS Enterprise Business Analyst extension technical expert and collaborate with software developers, product engineers, product managers, and other stakeholders to determine product quality and release readiness \n\nSupport the software product life cycle by contributing to software requirements definition, continuous improvement processes, UX design, testing, documentation, release, and support \n\nIdentify and track software issues, build reproducible QA scenarios and communicate test results \n\nCraft product demonstrations, give presentations, create videos, blogs, and supporting materials that guide best practices for users \n\nTriage and prioritize issues from customers, gather requirements from customers and evaluate new features for future releases \n\nSupport software migration and development across enterprise and highly scalable operating environments \n\nSupport development of multi-national, on-premise data packages and software components \n\nRequirements \n\n5+ years of experience with Esri software including ArcGIS Enterprise, ArcGIS Pro and ArcGIS Online \n\nExcellent written, verbal and presentation skills with the ability to communicate complex concepts to a variety of audiences \n\nExtensive knowledge of Windows and Linux. Working knowledge of Kubernetes \n\nUnderstanding of the ArcGIS APIs and location services such as GeoEnrichment \n\nExperience debugging web services and client applications with browser developer tools and tools such as Fiddler \n\nProven ability to work fast-paced team environment, but also self-driven to make a difference \n\nBachelor’s degree in geography, GIS, computer science, or related field \n\nRecommended Qualifications \n\nExperience with writing technical documentation \n\nKnowledge of cloud technology such as Amazon Web Services \n\nFamiliarity with one or more ArcGIS scripting languages, automation tools (Python, Arcade, Pipelines ModelBuilder, Geoprocessing, etc.) \n\nFamiliarity with Agile software development and testing \n\nFamiliar with AI standards and protocols, including LLMs and agent...",
-      "matchScore": 75,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+9)",
-        "GIS Technical Role (+15)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5242225007",
-      "title": "Sr. Product Engineer - Geodatabase",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5242225007?gh_jid=5242225007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "Enterprise GeoDB / SDE",
-        "ArcGIS Pro / AGOL",
-        "ArcPy / Python",
-        "Utility Network / Parcel",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview The Geodatabase development team delivers cutting edge data management software to customers globally. As a member of the ArcGIS Desktop, ArcGIS Pro, and ArcGIS Enterprise teams, you will work with a diverse group of...",
-      "description": "Overview \n\nThe Geodatabase development team delivers cutting edge data management software to customers globally. As a member of the ArcGIS Desktop, ArcGIS Pro, and ArcGIS Enterprise teams, you will work with a diverse group of engineers to implement creative solutions to solve complex GIS data problems. \n\nOur Product Engineers work with developers and engineers to design, develop, certify, and release new and innovative software product capabilities. In this role you will contribute to quality assurance and customer education by implementing and documenting creative solutions to complex problems involving the creation, management, and analysis of spatial data. \n\nJoin our team if you have a passion for working with databases and spatial data! \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nEngage with Esri product management and our user communities to synthesize user requirements and industry needs into development objectives \n\nCollaborate with software engineers, product engineers, and other stakeholders to build and test ArcGIS functionality related to data management for enterprise geodatabases and data management services such as utility network, feature service, network diagram, version management, geodata, and WFS \n\nDrive the planning, design, quality assurance, certification and release of ArcGIS data management functionality \n\nDefine documentation objectives for communicating sophisticated technology to our user community \n\nCommunicate plans and status to internal stakeholders and senior management \n\nIdentify opportunities to integrate new technologies and patterns with our existing software \n\nDrive the development process, including release planning, iteration planning, daily stand-ups, iteration reviews and retrospectives \n\nAssess product quality and release readiness \n\nRequirements \n\n5+ years of experience designing, developing, and/or implementing solutions using ArcGIS software \n\nExperience using an application development language, such as C#, Java, C++, or Python \n\nStrong DBMS expertise in a commercial RDBMS \n\nEffective time management and organizational skills \n\nExcellent verbal and written communication skills at the technical and management level \n\nExcellent problem-solving and creative thinking skills \n\nA self-motivated team player with an interest in continuous learning and the ability to guide staff towards excellence \n\nBachelor’s degree in geography, GIS, computer science, engineering, or related fields \n\nRecommended Qualifications...",
-      "matchScore": 75,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+9)",
-        "GIS Technical Role (+15)",
-        "Esri Direct Ecosystem (+8)"
       ]
     },
     {
@@ -1024,7 +739,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_102239467",
+      "id": "him_643965913",
       "title": "GIS Technician",
       "company": "Leidos",
       "companyLogo": "https://cdn-images.himalayas.app/xvs9cfj7xl5w40ttgh25x1hxg46b",
@@ -1062,7 +777,7 @@ window.__PRELOADED_JOBS__ = {
       "title": "Sr. System Engineer- ArcGIS",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Vienna, Virginia, United States / St. Louis, MO - Globe / Redlands, CA",
+      "location": "Vienna, Virginia, United States / Redlands, CA / St. Louis, MO - Globe",
       "url": "https://www.esri.com/careers/5156869007?gh_jid=5156869007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
@@ -1094,7 +809,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_981122263",
+      "id": "him_1617892378",
       "title": "Geospatial Systems Administrator",
       "company": "NV5",
       "companyLogo": "https://cdn-images.himalayas.app/y44wsahcivqxum83gsstdv0a2xya",
@@ -1127,7 +842,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_185204489",
+      "id": "him_395583257",
       "title": "GIS & Utility Systems Integration Engineer",
       "company": "Qualus",
       "companyLogo": "https://cdn-images.himalayas.app/wmvpssqiz2co1hlr0brur1y0zjj5",
@@ -1226,12 +941,12 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5123410007",
-      "title": "Product Engineer - Software Reliability",
+      "id": "esri_5121495007",
+      "title": "Sr. Product Test Engineer – Automation, ArcGIS Enterprise",
       "company": "Esri",
       "companyLogo": "",
-      "location": "New Delhi, Delhi, India",
-      "url": "https://www.esri.com/careers/5123410007?gh_jid=5123410007",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5121495007?gh_jid=5121495007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -1245,26 +960,28 @@ window.__PRELOADED_JOBS__ = {
       "salary": "",
       "tags": [
         "ArcGIS Enterprise",
+        "ArcGIS Pro / AGOL",
+        "ArcPy / Python",
         "Esri Direct"
       ],
-      "excerpt": "Overview Esri is the world leader in geographic information systems (GIS) and developer of ArcGIS, the leading mapping and analytics software used in 75 percent of Fortune 500 companies. At Esri, we believe in helping our...",
-      "description": "Overview \n\nEsri is the world leader in geographic information systems (GIS) and developer of ArcGIS, the leading mapping and analytics software used in 75 percent of Fortune 500 companies. At Esri, we believe in helping our customers take on challenging geospatial problems and making a difference in the world. Join our team of talented and passionate engineers and help us build the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art geospatial capability to thousands of our customers and millions of users worldwide. Our team builds cutting-edge, highly scalable, and reliable distributed software for on-premises and the cloud. We make maps, geographic information, and analyses available on any device, anywhere, at any time. \n\nSoftware Reliability Engineers are responsible for ensuring that the ArcGIS Enterprise product is reliable, highly available, and has powerful disaster recovery features. They do this by gathering user requirements, defining them for the team, evaluating the product, and guiding users through documentation, videos, and presentations. \n\n Responsibilities \n\nSupport Esri's strong user-focus by gathering software reliability and availability requirements \n\nCollect requirements directly from users and indirectly from Esri staff in Support and Professional Services \n\nCollaborate and influence decisions within and across teams because reliability features and requirements cut across all functionalities \n\nPrioritize and guarantee software quality by creating test plans, automating those tests, evaluating the results, and ensuring that defects are acted upon \n\nCommunicate effectively with our users through written documentation as well as presentations \n\nRequirements \n\n2-6 years in a position with operational responsibilities, such as monitoring, maintaining, and deploying enterprise software \n\nExperience in software testing \n\nFundamental understanding of web services, such as REST \n\nDemonstrated problem-solving skills in a complex backend-server stack \n\nEffective communication skills and ability to work with cross-functional teams \n\nBachelor's degree in engineering, computer science and applications, math, GIS, geography, or related field \n\nExisting work authorization for India \n\nRecommended Qualifications \n\nMaster's degree in engineering, computer science and applications, math, GIS, geography, or related field \n\nExperience administering ArcGIS Enterprise \n\nExperience working directly on a software development team \n\n#LI-Onsite \n\n#LI-PK1 \n\n The Company \n\nAt Esri, diversity is more than just a word on a map....",
+      "excerpt": "Overview Make your mark on the future of ArcGIS by joining the ArcGIS Enterprise portal team as a Sr. Product Test Engineer. We’re looking for a collaborative individual who deeply understands user needs and can help shape the...",
+      "description": "Overview \n\nMake your mark on the future of ArcGIS by joining the ArcGIS Enterprise portal team as a Sr. Product Test Engineer. We’re looking for a collaborative individual who deeply understands user needs and can help shape the vision for quality in our software. In this foundational role, you’ll design and evolve a resilient automated test framework that reflects real-world use cases. With each new feature, you’ll strengthen automated coverage, so our test infrastructure grows alongside our releases. Your insights will guide thoughtful interpretation of test results throughout the development process. When issues arise, you’ll support the team in understanding where, why and how they occurred. Through your dedication and influence, you’ll contribute directly to delivering dependable software to users across the globe. \n\n Responsibilities \n\nSet the scope, vision, and priorities of the test automation team by understanding team and stakeholder software quality needs \n\nCollaborate with product engineers and software developers to set the vision and scope of automated tests for ArcGIS Enterprise&nbsp; \n\nWork with feature teams to gather, design, and scope automated test cases and then have them implemented by software development engineers in test \n\nMonitor and analyze test results; collaborate across teams to ensure software quality and release readiness \n\nDocument and communicate software issues found during automated and manual testing, asserting that the issues are tracked, triaged and addressed \n\nReproduce customer-reported bugs and work closely with Software Development Engineers to resolve these issues \n\nAdvocate for software quality, test automation and accurate reporting for Enterprise team \n\nRequirements \n\n5+ years of software testing experience and execution of automated tests (such as Selenium or related tools) \n\nExperience using an application development language, such as Java, C# or Python \n\nStrong analytical and problem-solving skills \n\nExperience with ArcGIS Enterprise, ArcGIS Pro, and ArcGIS platform technologies \n\nSelf-motivated team player with an interest in continuous learning and building software products \n\nProven ability to collaborate effectively with cross-functional teams \n\nStrong analytical and problem-solving skills \n\nKnowledge of manual and automated testing practices for functional, regression, and performance scenarios \n\nBachelor’s degree in computer science, engineering, geography, GIS, mathematics, or related field \n\nRecommended Qualifications \n\nTesting experience with large-scale GIS systems or desktop, web, or mobile ap...",
       "matchScore": 72,
       "matchTier": "strong",
       "matchReasons": [
         "ArcGIS Enterprise Core (+40)",
         "E2E Admin Workflows (+6)",
-        "GIS Technical Role (+15)",
+        "GIS Admin / Enterprise Title (+20)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5012711007",
-      "title": "Sr. Product Engineer - Cloud Automation",
+      "id": "esri_5248326007",
+      "title": "Sr. Observability Engineer, ArcGIS Enterprise",
       "company": "Esri",
       "companyLogo": "",
       "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5012711007?gh_jid=5012711007",
+      "url": "https://www.esri.com/careers/5248326007?gh_jid=5248326007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -1282,24 +999,24 @@ window.__PRELOADED_JOBS__ = {
         "Kubernetes / Cloud",
         "Esri Direct"
       ],
-      "excerpt": "Overview ArcGIS Enterprise is the backbone of Esri’s customers’ mission-critical operations, powering organizations around the world in the cloud and on-premises. To simplify deployment and management, Esri develops advanced...",
-      "description": "Overview \n\nArcGIS Enterprise is the backbone of Esri’s customers’ mission-critical operations, powering organizations around the world in the cloud and on-premises. To simplify deployment and management, Esri develops advanced automation tools that streamline installation and configuration of ArcGIS Enterprise in Kubernetes environments and across leading cloud platforms such as AWS and Microsoft Azure. The ArcGIS Enterprise team is seeking a Sr. Cloud Automation Engineer to partner closely with software developers and product engineers to ensure our automation technology is high-quality, reliable, and user focused. This role requires technical depth, strong problem-solving and interpersonal skills, and a keen ability to stay ahead of fast-evolving cloud technologies while delivering practical, user-centered solutions. \n\n Responsibilities \n\nEvaluate and improve the quality, scalability, and performance of Esri’s cloud and Kubernetes automation technology \n\nCollaborate with cross-functional teams to ensure automation aligns with customer needs, usability standards, and deployment best practices \n\nGather, analyze, and prioritize user requirements, turning them into actionable development and testing plans \n\nDesign and refine user experiences for automation tools, emphasizing clarity, simplicity, and maintainability \n\nDocument and communicate the proper use of Esri’s cloud automation technology through clear documentation, demos, presentations, and blogs \n\nStay current on emerging cloud and containerization trends to identify opportunities for innovation and improvement \n\nRequirements \n\n5+ years of experience designing, deploying, or automating solutions in AWS and/or Azure, with deep understanding of core cloud services such as compute, networking, storage, identity, and monitoring \n\nProven experience with infrastructure automation, including architecting and maintaining automated deployments for cloud-native and containerized applications \n\nStrong communication and collaboration skills with the ability to work effectively across engineering, product, and support teams \n\nDemonstrated ability to troubleshoot distributed systems, APIs, and deployment pipelines \n\nProficiency in scripting or configuration management tools such as PowerShell, Bash, or Python \n\nBachelor’s degree in computer science, software engineering, information systems, or a related technical field \n\nRecommended Qualifications \n\nMaster’s degree in computer science, software engineering, information systems, or a related technical field \n\nExperience with Infrastructure as Code (IaC) and conf...",
+      "excerpt": "Overview Build the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capability to thousands of customers and millions of users worldwide. Our team builds cutting-edge,...",
+      "description": "Overview \n\nBuild the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capability to thousands of customers and millions of users worldwide. \n\nOur team builds cutting-edge, highly scalable, and reliable distributed software for on-premises, Kubernetes, and the cloud, making maps, geographic information, and analyses available on any device, anywhere, at any time. Our product engineers provide a strong technical voice in the product development process and use the best tools available to build highly reliable, sustained, and evolutionary software. \n\nAs a Product Engineer for observability, you will work with our cross-functional global team of product engineers, developers, and writers to design and implement the best observability patterns with a particular focus on leveraging AI and data‑driven techniques to deliver automated root cause analysis and intelligent sizing recommendations. You will be actively involved with designing, writing, building, and delivering existing and next generation ArcGIS Enterprise observability using software development and quality assurance practices. \n\n Responsibilities \n\nTranslate customer needs and industrial trends into technical requirements for future ArcGIS Enterprise software releases \n\nDesign and evolve end-to-end observability pipelines, spanning metrics, logs, traces, and events, across ArcGIS Enterprise deployments \n\nContribute to the design of AI Driven Root Cause Analysis (RCA) capabilities that accelerate troubleshooting and incident resolution \n\nPartner on the design of data driven models to generate sizing and capacity guidance for customers \n\nCollaborate with product engineers and development engineers on software project teams to build new ArcGIS Enterprise software releases \n\nShare workflows in help topics, blog articles, presentations, tutorials, and samples \n\nTroubleshoot and triage customer issues \n\nReview and analyze automated test results, report status on software quality and stability, and certify software quality \n\nRequirements \n\n5+ years of experience with ArcGIS Enterprise and ArcGIS platform technologies \n\nSolid foundation of observability concepts: metrics, logs, traces, SLIs, SLOs \n\nHands-on Experience with Prometheus / Grafana \n\nRobust experience developing and implementing test plans and test automation \n\nExperience working with Python, Java, or other scripting languages \n\nStrong experience translating customer needs (in observability) into technical requirements for the team \n\nExcellent problem solving and analytical skills \n\nProv...",
       "matchScore": 72,
       "matchTier": "strong",
       "matchReasons": [
         "ArcGIS Enterprise Core (+40)",
         "E2E Admin Workflows (+6)",
-        "GIS Technical Role (+15)",
+        "GIS Admin / Enterprise Title (+20)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5254301007",
-      "title": "System Engineer",
+      "id": "esri_5261447007",
+      "title": "Software Development Engineer II - ArcGIS Enterprise",
       "company": "Esri",
       "companyLogo": "",
       "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5254301007?gh_jid=5254301007",
+      "url": "https://www.esri.com/careers/5261447007?gh_jid=5261447007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -1313,31 +1030,174 @@ window.__PRELOADED_JOBS__ = {
       "salary": "",
       "tags": [
         "ArcGIS Enterprise",
-        "Enterprise GeoDB / SDE",
+        "Kubernetes / Cloud",
         "PostGIS / Spatial SQL",
         "Esri Direct"
       ],
-      "excerpt": "Overview System Engineers deploy, optimize, and support advanced ArcGIS implementations in complex customer environments for Professional Services engagements. They partner directly with customers to consult on ArcGIS Enterprise...",
-      "description": "Overview \n\nSystem Engineers deploy, optimize, and support advanced ArcGIS implementations in complex customer environments for Professional Services engagements. They partner directly with customers to consult on ArcGIS Enterprise architecture, deployment, configuration, integration, and performance optimization. In addition, they serve as leaders within the Esri community, sharing expertise on system performance, troubleshooting, scalability, compute capacity, security, and best practices for enterprise GIS environments. \n\n Responsibilities \n\nDeploy complex ArcGIS solutions in multifaceted environments, including multiple data centers, geographically distributed deployments, disaster recovery architectures, advanced cloud-native capabilities, deployment automation, and specialized or emerging configuration patterns \n\nConfigure and optimize ArcGIS Enterprise environments to meet Professional Services customers' service level agreements (SLAs) and operational requirements \n\nExercise excellent judgment to advise customers on innovative, effective, and creative solutions that leverage Esri technology and content to support better decision-making \n\nRecommend appropriate strategies, architectures, and solutions, and collaborate with customers to develop ArcGIS implementation, upgrade, and migration plans \n\nApply critical thinking to assess business and technical requirements, design resilient architectures, and mitigate operational risks \n\nCollaborate with Professional Services staff to resolve complex deployment issues and technical challenges \n\nParticipate in Esri and Professional Services technical communities by contributing to product discussions, sharing expertise, and recommending implementation best practices \n\nPartner closely with Professional Services customers and business partners to identify, design, validate, and optimize key GIS workflows on the ArcGIS Enterprise platform \n\nRequirements \n\n5+ years of experience implementing, administering, and supporting enterprise GIS solutions \n\nExperience deploying and supporting advanced enterprise GIS solutions using Esri software products \n\nExperience with Windows and/or Linux system administration in enterprise environments \n\nExperience designing, implementing, and administering relational database management systems, including SQL Server, Oracle, and/or PostgreSQL \n\nExperience with Enterprise Geodatabases is highly desirable \n\nFamiliarity with networking concepts and technologies, including domains, Active Directory, DNS, HTTPS, firewalls, proxies, load balancing, and network security \n\nStrong analytica...",
+      "excerpt": "Overview Build the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capability to thousands of customers and millions of users worldwide. Our team builds cutting-edge,...",
+      "description": "Overview \n\nBuild the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capability to thousands of customers and millions of users worldwide. \n\nOur team builds cutting-edge, highly-scalable and reliable distributed software for on-premises and the cloud to make maps, geographic information, and analyses available on any device, anywhere, at any time. Our software engineers provide a strong technical voice in the product development process and use the best tools available to design, develop, and deliver a high-quality distributed systems platform. \n\nAs a software engineer, you will work with our cross-functional global team of software engineers, product engineers, designers, product managers, and release engineers. You will be actively involved in enhancing the capability of the ArcGIS Enterprise platform from feature inception to delivery, using bleeding edge technology. \n\nIf you are passionate about building great distributed systems, micro-services architecture, and spatial data analytics, join us! \n\n Responsibilities \n\nBuild server-side Java components and web services to power user experience and geospatial workflows \n\nPrototype, design, develop, and deliver complete software features and products that can scale, are fault tolerant, and handle concurrent workloads \n\nDesign, architect, and develop complete software features/products to meet customer requirements \n\nFind, analyze, and fix bugs/performance problems whenever and wherever they occur \n\nWork collaboratively with other teams to understand requirements and incorporate them into the software \n\nRequirements \n\n2+ years of experience developing middleware software components using core Java, Servlets (JavaEE), JSP \n\nGood understanding of cloud computing platforms (AWS and Azure) and services such as Amazon S3, SQS, EC2 and Azure services such as Blob Service, Table Service, and more \n\nGood understanding of Java design patterns \n\nKnowledge of relational databases such as SQL Server, Oracle, PostgreSQL, or DB2 \n\nExperience working with large code bases \n\nFundamental understanding of web services including REST and SOAP \n\nProficient in debugging and profiling tools (Eclipse/IntelliJ Debugger, JProfiler, and more) \n\nKnowledge of working with a source control system, preferably GIT \n\nExcellent problem-solving, design, development, and debugging skills \n\nExcellent written and verbal communication and time management skills \n\nBachelor's degree in math, computer science, physics, or related field \n\nRecommended Qualifications \n\nMaster's degree in m...",
       "matchScore": 72,
       "matchTier": "strong",
       "matchReasons": [
         "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+12)",
-        "Esri Direct Opening (+9)",
+        "E2E Admin Workflows (+6)",
+        "GIS Admin / Enterprise Title (+20)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5307673007",
+      "id": "esri_5150167007",
+      "title": "Product Engineer II- Rest API, ArcGIS Enterprise",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5150167007?gh_jid=5150167007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcGIS Pro / AGOL",
+        "ArcPy / Python",
+        "Kubernetes / Cloud",
+        "ArcGIS JS / Web GIS",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Make your mark on the future of ArcGIS. Join the ArcGIS Enterprise team as a REST API Product Engineer. We’re looking for a Product Engineer passionate about software development, APIs, and web technologies. In this...",
+      "description": "Overview \n\nMake your mark on the future of ArcGIS. Join the ArcGIS Enterprise team as a REST API Product Engineer. \n\nWe’re looking for a Product Engineer passionate about software development, APIs, and web technologies. In this role, you’ll design, test, and document REST API features in collaboration with cross-functional engineering and product teams. You’ll help ensure ArcGIS Enterprise REST APIs are reliable, secure, scalable, and designed to solve real customer problems. This role blends strong technical skills with user advocacy, clear documentation, and cross-team communication to deliver REST API features that power critical GIS workflows for organizations worldwide. \n\n Responsibilities \n\nCollaborate with Software Development Engineers, Product Engineers, and Product Managers to design, enhance, and validate REST APIs for geospatial workflows in ArcGIS Enterprise across multiple deployment environments (Windows, Linux, Kubernetes) \n\nDevelop and execute functional, integration, and automation tests for new and existing API capabilities&nbsp; \n\nAdvocate for users and developers within the software development team, ensuring APIs are intuitive, consistent, and built to support customer workflows&nbsp; \n\nParticipate in project planning, contributing to scope definition, timelines, and delivery milestones&nbsp; \n\nCoordinate and communicate REST API features, updates, and changes with internal teams across engineering, documentation, support, and product management&nbsp; \n\nCertify REST API features prior to product release, ensuring quality and readiness &nbsp; \n\nWrite and maintain API reference documentation, samples, and developer-facing guidance&nbsp; \n\nPresent REST API features, design decisions, and release readiness at internal milestone and review meetings&nbsp; \n\nShowcase API capabilities and best practices by presenting at Esri conferences&nbsp; \n\nRequirements \n\n2+ years of experience designing, testing, and validating RESTful APIs \n\nSolid understanding of REST, web services, and HTTP concepts (methods, headers, status codes, authentication, security)&nbsp; \n\nProficiency in one or more programming or scripting languages (such as Python, JavaScript, Java) \n\nExperience with ArcGIS Enterprise, ArcGIS Online, or other similar geospatial technology \n\nAbility to write clear, accurate, and developer-friendly technical documentation&nbsp; \n\nStrong communication skills and comfort collaborating across teams&nbsp; \n\nAttention to detail, ownership mindset, and commitment to product quality \n\nBachelor’s degree in computer science, engineering, mathematic...",
+      "matchScore": 72,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+6)",
+        "GIS Admin / Enterprise Title (+20)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5121535007",
+      "title": "Product Engineer II – On-premises Kubernetes, ArcGIS Enterprise",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5121535007?gh_jid=5121535007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "Kubernetes / Cloud",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview At Esri, we believe in helping our customers take on challenging geospatial problems and making a difference in the world. Join our team of talented and passionate engineers and help us build the next generation of...",
+      "description": "Overview \n\nAt Esri, we believe in helping our customers take on challenging geospatial problems and making a difference in the world. Join our team of talented and passionate engineers and help us build the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art geospatial capability to thousands of our customers and millions of users worldwide. \n\nOur team builds cutting-edge, highly scalable, and reliable distributed software for on-premises and the cloud. We make maps, geographic information, and analyses available on any device, anywhere, at any time. We are looking for a talented and experienced individual to help us design, build, test, and deliver the next generation cloud native architecture of ArcGIS Enterprise built using microservices. Members of this team develop a deep understanding of customer needs and product capabilities. Our product engineers provide a strong technical voice in the product development process and use the best tools available to build highly reliable, sustained, and evolutionary software. \n\n Responsibilities \n\nCollaborate with software developers, product managers and other cross-functional teams to design, build, and deliver new ArcGIS Enterprise capabilities for self-managed Kubernetes clusters like Red Hat OpenShift, VMware Tanzu, and RKE2 \n\nResearch and test new features offered by Red Hat OpenShift, Tanzu, and RKE2 \n\nContribute to the design process for cloud-native microservices based software product \n\nDevelop automated tests and drive quality assurance processes \n\nPlan, execute, and certify software releases \n\nPrioritize and triage software issues from customers \n\nContribute to software documentarian, blog posts and conference presentations \n\nShare workflows via help topics, blog posts, conference presentations, tutorials, and samples \n\nRequirements \n\n2+ years of hands-on experience deploying and managing stateful and stateless applications in self-managed Kubernetes clusters \n\nExperience automating infrastructure and application provisioning using scripting and templating \n\nFamiliarity with cloud-based Kubernetes services such as ROSA and/or ARO \n\nBackground in software testing and/or software development \n\nStrong understanding of private cloud environments, Linux networking, and Kubernetes service meshes \n\nExperience working with RESTful APIs through scripting \n\nExcellent problem-solving, communication, and time management skills, with a passion for delivering high-quality software in cross-functional environments \n\nBachelor's degree in engineering, computer science, math, GIS, geog...",
+      "matchScore": 72,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+6)",
+        "GIS Admin / Enterprise Title (+20)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5140466007",
+      "title": "Product Engineer II - Generative AI, ArcGIS Enterprise",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5140466007?gh_jid=5140466007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcGIS Pro / AGOL",
+        "ArcPy / Python",
+        "Kubernetes / Cloud",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Join our team in building the next generation of AI capabilities in ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capabilities to millions of users worldwide. Our team builds...",
+      "description": "Overview \n\nJoin our team in building the next generation of AI capabilities in ArcGIS Enterprise, a suite of products delivering state-of-the-art mapping and analytics capabilities to millions of users worldwide. Our team builds cutting-edge, highly scalable, and reliable distributed software for on-premises and cloud environments. Our software is used to make maps, geographic information, and analyses available on any device, anywhere, at any time. \n\nAs a product engineer, you are integral to delivering high-quality software working with our cross-functional global team of product engineers and developers. You will be actively involved with designing, testing and delivering next generation AI capabilities in ArcGIS Enterprise using software development and quality assurance practices. \n\nIf you are passionate about software quality, geospatial technology, AI and can develop a deep understanding of our products and customer needs, this is the place to be. \n\n Responsibilities \n\nContribute to the development, deployment and maintenance of AI frameworks, services, applications and models&nbsp; \n\nCollaborate with cross-functional teams to deliver AI based services and servers in ArcGIS Online, Enterprise and cloud platforms \n\nTriage, troubleshoot and address reported issues in the software \n\nEnsure software quality and participate in software security reviews \n\nCommunicate project status regularly to the team \n\nRequirements \n\n2+ years of Python or Java programming experience \n\nExperience with SDLC, source control and agile practices for project management \n\nExperience with containers, Kubernetes, and cloud environments (AWS/Azure/GCP) \n\nKnowledge of Generative AI concepts and techniques \n\nExcellent problem-solving and analytical skills \n\nEffective time management, and organizational skills \n\nGood written and verbal communication skills \n\nBachelor's degree in GIS, geography, engineering, computer science, or related fields \n\nRecommended Qualifications \n\nExperience with ArcGIS Enterprise, ArcGIS Online or other geospatial technology \n\nFamiliarity with performance monitoring (JMeter), testing tools and frameworks (Pytest, JUnit) \n\nExperience working with Linux and Windows operating systems \n\n#LI-TA1 \n\n#LI-Onsite \n\nTotal Rewards \n\nEsri’s competitive total rewards strategy includes industry-leading health and welfare benefits: medical, dental, vision, basic and supplemental life insurance for employees (and their families), 401(k) and profit-sharing programs, minimum accrual of 80 hours of vacation leave, twelve paid holidays throughout the calendar year, and oppo...",
+      "matchScore": 72,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+6)",
+        "GIS Admin / Enterprise Title (+20)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "him_1578951809",
+      "title": "QGIS Specialist",
+      "company": "Handshake",
+      "companyLogo": "https://cdn-images.himalayas.app/y7ugzapt2gqkmrk8n4guxkhood6k",
+      "location": "Remote (United States)",
+      "url": "https://himalayas.app/companies/handshake/jobs/qgis-specialist?utm_source=api",
+      "sourceId": "himalayas",
+      "sourceName": "Himalayas Remote",
+      "postedAt": "2026-12-05T04:55:43Z",
+      "workType": "part_time",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": false,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcPy / Python",
+        "QGIS / Open Source",
+        "PostGIS / Spatial SQL",
+        "Imagery / Remote Sensing"
+      ],
+      "excerpt": "Opportunity Overview Handshake is recruiting GIS specialists with experience in geospatial analysis and mapping using QGIS to contribute to an AI research project. In this project, you’ll apply your expertise to help improve how...",
+      "description": "Opportunity Overview \n Handshake is recruiting GIS specialists with experience in geospatial analysis and mapping using QGIS to contribute to an AI research project. In this project, you’ll apply your expertise to help improve how AI understands real-world professional tasks within your domain, such as spatial analysis, cartography, geospatial data management, and remote sensing. This is an ongoing, project-based opportunity you can take on alongside your current role. \nWhat You’ll Do \n\nUse your GIS experience to create tasks that today’s top AI models can’t solve based on real workflows, such as vector and raster analysis, coordinate reference system handling and reprojection, geoprocessing and spatial joins, georeferencing, map layout and cartographic design, and automation with PyQGIS or the Processing toolbox \n\nReview and evaluate AI-generated responses \n\nProvide clear, structured written feedback to help improve AI model performance \n\nWork remotely and complete tasks at your own pace, with no set schedule or minimum hour requirement \n \nQualifications \n\nDegree : Completed Bachelor’s degree or higher in a relevant field, such as Geography, Geographic Information Science, Environmental Science, Urban Planning, Civil Engineering, Geology, or a closely related discipline \n\nTool experience : At least 2 years of work experience using QGIS or an equivalent tool \n \n Additional qualifications (not required, but strengthen your application) \n\nExperience across multiple geospatial tools and workflows, such as ArcGIS, PostGIS, GDAL/OGR, GRASS GIS, Google Earth Engine, or Python libraries for geospatial analysis (GeoPandas, Rasterio, Shapely) \n\nProfessional experience at an environmental consultancy, government agency, utility, urban planning or engineering firm, or research lab, or a portfolio of published maps or spatial analysis projects \n \nRequired for all applicants \n\nMust have US work authorization \n\nStrong written communication and attention to detail \n\nAbility to explain complex geospatial concepts clearly \n\nAbility to work independently in a remote, asynchronous environment \n \nF-1 students who are eligible for CPT or OPT may be eligible for projects on Handshake AI. Work with your Designated School Official to determine your eligibility. If your school requires a CPT course, Handshake AI may not meet your school’s requirements. STEM OPT is not supported. See our Help Center article for more information on what types of work authorizations are supported on Handshake AI. \nOriginally posted on Himalayas",
+      "matchScore": 71,
+      "matchTier": "strong",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+6)",
+        "GIS Technical Role (+15)",
+        "Remote (Region-Specific) (+13)",
+        "Contract / Part-Time (+6)"
+      ]
+    },
+    {
+      "id": "esri_5307670007",
       "title": "Accessibility Web Developer II – ArcGIS Enterprise",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Vienna, Virginia, United States / Redlands, CA",
-      "url": "https://www.esri.com/careers/5307673007?gh_jid=5307673007",
+      "location": "Redlands, CA / Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5307670007?gh_jid=5307670007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-12-03T19:37:58Z",
+      "postedAt": "2026-11-30T19:46:21Z",
       "workType": "full_time",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -1362,7 +1222,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_767567610",
+      "id": "him_405679263",
       "title": "Geospatial Reasoning Specialist (Senior) – AI Trainer",
       "company": "Invisible Technologies",
       "companyLogo": "https://cdn-images.himalayas.app/hugty4e1xzzccz96n63gfd888sas",
@@ -1395,40 +1255,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5190253007",
-      "title": "Software Engineer I - Front-End Engineer for ArcGIS Enterprise",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5190253007?gh_jid=5190253007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcGIS JS / Web GIS",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview ArcGIS Enterprise is a suite of products delivering industry-leading mapping and analytics capabilities to thousands of organizations and millions of users around the world. We are seeking a Web Developer dedicated to...",
-      "description": "Overview \n\nArcGIS Enterprise is a suite of products delivering industry-leading mapping and analytics capabilities to thousands of organizations and millions of users around the world. We are seeking a Web Developer dedicated to crafting clean, performant, and accessible user interfaces. \n\nIn this role, you will work closely with a global, cross-functional team of product engineers, software developers, designers, product managers, and release engineers to design, build, and deliver user-focused features that enhance the overall experience and empower users to explore, understand, and apply the full potential of web GIS capabilities. \n\nThe ideal candidate is passionate about building exceptional products, contributes to legacy Dojo code while driving modernization, and brings creative thinking, strong communication, and effective collaboration to solving complex challenges. This role also offers opportunities to engage in research and development aimed at elevating user experience and shaping the future of ArcGIS Enterprise. \n\nJoin us to shape how millions of users interact with the world’s most powerful web GIS platform. \n\n Responsibilities \n\nEnvision, design, and develop maintainable and reusable web applications and UI modules for large-scale deployment and management \n\nCollaborate with a cross-functional team of product engineers, software developers, designers, product managers, and release engineers to design, build, and deliver user-focused features and workflows \n\nRapidly prototype web applications to showcase new concepts and ideas \n\nDrive the REST API design, required for integrating the web application with back-end web services \n\nEnforce UI consistency, accessibility (WCAG/ARIA), and internationalization standards \n\nApply good software design and development practices in daily activities \n\nConduct code reviews and provide constructive feedback to team members \n\nParticipate in agile development processes, including sprint planning, standups, reviews, and retrospectives \n\nTackle challenges with a calm, constructive mindset, including working in and improving legacy Dojo codebases as needed \n\nSupport modernization (such as React/Preact/Stencil.js) through incremental refactors, patterns, and tooling \n\nRequirements \n\n1+ years of experience designing, building, and delivering web applications \n\nStrong collaboration skills across cross-functional teams; excellent communication \n\nKnowledge of the core JavaScript/TypeScript language and experience building object-oriented JavaScript \n\nExperience using and developing applications with JavaScript toolk...",
-      "matchScore": 71,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "GIS Admin / Enterprise Title (+20)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "him_1665594990",
+      "id": "him_1138449855",
       "title": "Spécialiste SIG / intégration ArcGIS Online",
       "company": "TEHORA",
       "companyLogo": "https://cdn-images.himalayas.app/ov8d4cm6rulatbx9c8pbnf3q48rm",
@@ -1462,7 +1289,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1013503385",
+      "id": "him_850075596",
       "title": "GIS Software Developer",
       "company": "Daniels Associates, Inc.",
       "companyLogo": "https://cdn-images.himalayas.app/322jwsddswotkek8yl4sxpokj3fd",
@@ -1492,6 +1319,79 @@ window.__PRELOADED_JOBS__ = {
         "E2E Admin Workflows (+3)",
         "Geospatial Title (+11)",
         "Remote (Region-Specific) (+13)"
+      ]
+    },
+    {
+      "id": "esri_5138089007",
+      "title": "Sr. Product Engineer - ArcGIS Business Analyst Enterprise",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5138089007?gh_jid=5138089007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcGIS Pro / AGOL",
+        "ArcPy / Python",
+        "Kubernetes / Cloud",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview If you’re passionate about enterprise software development and GIS analysis, visualization, and integration, this is an exciting opportunity to join Esri. As part of a collaborative development and product engineering...",
+      "description": "Overview \n\nIf you’re passionate about enterprise software development and GIS analysis, visualization, and integration, this is an exciting opportunity to join Esri. As part of a collaborative development and product engineering team, you’ll help build, test, and enhance innovative mapping and analytics solutions that empower organizations to make smarter, data-driven decisions. We’re looking for motivated GIS professionals who are eager to contribute to impactful cloud and on-premises products used around the world. \n\n Responsibilities \n\nBecome an ArcGIS Enterprise Business Analyst extension technical expert and collaborate with software developers, product engineers, product managers, and other stakeholders to determine product quality and release readiness \n\nSupport the software product life cycle by contributing to software requirements definition, continuous improvement processes, UX design, testing, documentation, release, and support \n\nIdentify and track software issues, build reproducible QA scenarios and communicate test results \n\nCraft product demonstrations, give presentations, create videos, blogs, and supporting materials that guide best practices for users \n\nTriage and prioritize issues from customers, gather requirements from customers and evaluate new features for future releases \n\nSupport software migration and development across enterprise and highly scalable operating environments \n\nSupport development of multi-national, on-premise data packages and software components \n\nRequirements \n\n5+ years of experience with Esri software including ArcGIS Enterprise, ArcGIS Pro and ArcGIS Online \n\nExcellent written, verbal and presentation skills with the ability to communicate complex concepts to a variety of audiences \n\nExtensive knowledge of Windows and Linux. Working knowledge of Kubernetes \n\nUnderstanding of the ArcGIS APIs and location services such as GeoEnrichment \n\nExperience debugging web services and client applications with browser developer tools and tools such as Fiddler \n\nProven ability to work fast-paced team environment, but also self-driven to make a difference \n\nBachelor’s degree in geography, GIS, computer science, or related field \n\nRecommended Qualifications \n\nExperience with writing technical documentation \n\nKnowledge of cloud technology such as Amazon Web Services \n\nFamiliarity with one or more ArcGIS scripting languages, automation tools (Python, Arcade, Pipelines ModelBuilder, Geoprocessing, etc.) \n\nFamiliarity with Agile software development and testing \n\nFamiliar with AI standards and protocols, including LLMs and agent...",
+      "matchScore": 70,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+9)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5242225007",
+      "title": "Sr. Product Engineer - Geodatabase",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5242225007?gh_jid=5242225007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "Enterprise GeoDB / SDE",
+        "ArcGIS Pro / AGOL",
+        "ArcPy / Python",
+        "Utility Network / Parcel",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview The Geodatabase development team delivers cutting edge data management software to customers globally. As a member of the ArcGIS Desktop, ArcGIS Pro, and ArcGIS Enterprise teams, you will work with a diverse group of...",
+      "description": "Overview \n\nThe Geodatabase development team delivers cutting edge data management software to customers globally. As a member of the ArcGIS Desktop, ArcGIS Pro, and ArcGIS Enterprise teams, you will work with a diverse group of engineers to implement creative solutions to solve complex GIS data problems. \n\nOur Product Engineers work with developers and engineers to design, develop, certify, and release new and innovative software product capabilities. In this role you will contribute to quality assurance and customer education by implementing and documenting creative solutions to complex problems involving the creation, management, and analysis of spatial data. \n\nJoin our team if you have a passion for working with databases and spatial data! \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nEngage with Esri product management and our user communities to synthesize user requirements and industry needs into development objectives \n\nCollaborate with software engineers, product engineers, and other stakeholders to build and test ArcGIS functionality related to data management for enterprise geodatabases and data management services such as utility network, feature service, network diagram, version management, geodata, and WFS \n\nDrive the planning, design, quality assurance, certification and release of ArcGIS data management functionality \n\nDefine documentation objectives for communicating sophisticated technology to our user community \n\nCommunicate plans and status to internal stakeholders and senior management \n\nIdentify opportunities to integrate new technologies and patterns with our existing software \n\nDrive the development process, including release planning, iteration planning, daily stand-ups, iteration reviews and retrospectives \n\nAssess product quality and release readiness \n\nRequirements \n\n5+ years of experience designing, developing, and/or implementing solutions using ArcGIS software \n\nExperience using an application development language, such as C#, Java, C++, or Python \n\nStrong DBMS expertise in a commercial RDBMS \n\nEffective time management and organizational skills \n\nExcellent verbal and written communication skills at the technical and management level \n\nExcellent problem-solving and creative thinking skills \n\nA self-motivated team player with an interest in continuous learning and the ability to guide staff towards excellence \n\nBachelor’s degree in geography, GIS, computer science, engineering, or related fields \n\nRecommended Qualifications...",
+      "matchScore": 70,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+9)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
       ]
     },
     {
@@ -1532,7 +1432,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1179075275",
+      "id": "him_619742336",
       "title": "Data Manager/Administrator 3",
       "company": "NANOSOFT CONSULTING TALENT PAGE",
       "companyLogo": "https://cdn-images.himalayas.app/imh6qzs6ea5hw3u2smk6qn29hthe",
@@ -1565,15 +1465,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5303774007",
+      "id": "esri_5303776007",
       "title": "Senior Systems Engineer – ArcGIS Enterprise | TS/SCI",
       "company": "Esri",
       "companyLogo": "",
-      "location": "St. Louis, MO - Globe / Redlands, CA / Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5303774007?gh_jid=5303774007",
+      "location": "Vienna, Virginia, United States / Redlands, CA / St. Louis, MO - Globe",
+      "url": "https://www.esri.com/careers/5303776007?gh_jid=5303776007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-11-20T18:03:26Z",
+      "postedAt": "2026-11-20T18:03:29Z",
       "workType": "full_time",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -1590,7 +1490,7 @@ window.__PRELOADED_JOBS__ = {
         "Esri Direct"
       ],
       "excerpt": "Overview Build and Optimize Enterprise Technology Supporting Critical National Security Missions. Join Esri`s Professional Services team and lead the deployment, optimization, and modernization of mission critical ArcGIS...",
-      "description": "Overview \n\nBuild and Optimize Enterprise Technology Supporting Critical National Security Missions. \n\nJoin Esri`s Professional Services team and lead the deployment, optimization, and modernization of mission critical ArcGIS Enterprise environments supporting Defense and Intelligence customers.&nbsp; \n\nYou`ll solve complex technical challenges spanning enterprise infrastructure, cloud, networking, security, databases, automation, high availability, and ArcGIS. As a senior technical resource, you`ll guide customers through architecture and deployment decisions, troubleshoot complex production environments, influence technical strategy, and mentor other engineers. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the St. Louis, MO area for this position.&nbsp; \n\n Responsibilities \n\nDeploy and optimize enterprise ArcGIS environments \n\nLead complex migrations and modernization efforts \n\nTroubleshoot infrastructure, networking, performance, and security issues \n\nWork across cloud, on-premises, and hybrid architectures \n\nDesign for high availability, resilience and performance \n\nIntegrate ArcGIS with enterprise technology environments \n\nAutomate system administration and deployment activities \n\nAdvise customers on technical and architecture decisions \n\nEstablish technical patterns and best practices \n\nMentor other engineers \n\nRequirements \n\n12+ years of professional experience in a similar position supporting similar responsibilities \n\nExperience designing, implementing and/or administrating enterprise ArcGIS or other comparable IT systems (desktop, server and online) \n\nBroad system administration experience on Windows and/or Linux \n\nWorking knowledge of at least one scripting or programming language (such as Python, PowerShell, Javascript, C#) \n\nFamiliarity with network concepts and topics (such as domains, directories, DNS, HTTPS, firewalls, proxies, load-balancing) \n\nExperience with at least one RDBMS, including SQL query writing (such as SQL Server, Oracle, PostgreSQL) \n\nUS citizenship with Active or Current (within 2 years of active) Top Secret Security Clearance with SCI eligibility \n\nBachelor's degree in Computer Science, Mathematics, Geographic Information Systems (GIS) or STEM related field \n\nRecommended Qualifications \n\nMaster's degree in Computer Science, Mathematics, Geographic Information Systems (GIS) or STEM related field \n\nOne or more industry-standard IT certifications (such as Esri, Microsoft, Amazon) \n\nCompTIA Security + certification&nbsp; \n\nExperience with Esri software including ArcGIS Enterprise, ArcGI...",
+      "description": "Overview \n\nBuild and Optimize Enterprise Technology Supporting Critical National Security Missions. \n\nJoin Esri`s Professional Services team and lead the deployment, optimization, and modernization of mission critical ArcGIS Enterprise environments supporting Defense and Intelligence customers.&nbsp; \n\nYou`ll solve complex technical challenges spanning enterprise infrastructure, cloud, networking, security, databases, automation, high availability, and ArcGIS. As a senior technical resource, you`ll guide customers through architecture and deployment decisions, troubleshoot complex production environments, influence technical strategy, and mentor other engineers. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Vienna, VA area for this position.&nbsp; \n\n Responsibilities \n\nDeploy and optimize enterprise ArcGIS environments \n\nLead complex migrations and modernization efforts \n\nTroubleshoot infrastructure, networking, performance, and security issues \n\nWork across cloud, on-premises, and hybrid architectures \n\nDesign for high availability, resilience and performance \n\nIntegrate ArcGIS with enterprise technology environments \n\nAutomate system administration and deployment activities \n\nAdvise customers on technical and architecture decisions \n\nEstablish technical patterns and best practices \n\nMentor other engineers \n\nRequirements \n\n12+ years of professional experience in a similar position supporting similar responsibilities \n\nExperience designing, implementing and/or administrating enterprise ArcGIS or other comparable IT systems (desktop, server and online) \n\nBroad system administration experience on Windows and/or Linux \n\nWorking knowledge of at least one scripting or programming language (such as Python, PowerShell, Javascript, C#) \n\nFamiliarity with network concepts and topics (such as domains, directories, DNS, HTTPS, firewalls, proxies, load-balancing) \n\nExperience with at least one RDBMS, including SQL query writing (such as SQL Server, Oracle, PostgreSQL) \n\nUS citizenship with Active or Current (within 2 years of active) Top Secret Security Clearance with SCI eligibility \n\nBachelor's degree in Computer Science, Mathematics, Geographic Information Systems (GIS) or STEM related field \n\nRecommended Qualifications \n\nMaster's degree in Computer Science, Mathematics, Geographic Information Systems (GIS) or STEM related field \n\nOne or more industry-standard IT certifications (such as Esri, Microsoft, Amazon) \n\nCompTIA Security + certification&nbsp; \n\nExperience with Esri software including ArcGIS Enterprise, ArcGIS D...",
       "matchScore": 69,
       "matchTier": "strong",
       "matchReasons": [
@@ -1638,79 +1538,6 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5264798007",
-      "title": "Software Development Engineer (Build & DevOps)",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "New Delhi, Delhi, India",
-      "url": "https://www.esri.com/careers/5264798007?gh_jid=5264798007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "Enterprise GeoDB / SDE",
-        "ArcPy / Python",
-        "Kubernetes / Cloud",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Esri is the world leader in geographic information systems (GIS) and the developer of ArcGIS, the leading mapping and analytics platform used by organizations worldwide. Our teams build highly scalable, secure, and...",
-      "description": "Overview \n\nEsri is the world leader in geographic information systems (GIS) and the developer of ArcGIS, the leading mapping and analytics platform used by organizations worldwide. Our teams build highly scalable, secure, and reliable ArcGIS Enterprise capabilities for on-premises and cloud environments. \n\nAs a Build and DevOps Engineer, you will help design, automate, and maintain the systems that build, test, package, deploy, and operate ArcGIS Enterprise software. You will work closely with software developers, product engineers, release engineers to improve build reliability, release velocity, system stability, and operational excellence across global development environments. \n\n Responsibilities \n\nDesign, develop, and maintain reliable build, packaging, and release automation for ArcGIS Enterprise \n\nAutomate software delivery, infrastructure provisioning, configuration management, and environment lifecycle operations \n\nDevelop automation using Python, PowerShell, Shell, or other scripting languages \n\nManage build artifacts, dependencies, versioning, configuration, and release metadata across development and delivery pipelines \n\nCollaborate with development and QA teams to improve application testability, build performance, and release readiness \n\nMonitor pipeline health, infrastructure stability, system performance, and deployment outcomes \n\nInvestigate and resolve build, deployment, infrastructure, and environment-related issues \n\nCommunicate effectively with distributed teams and help drive alignment across engineering, release, and IT organizations \n\nRequirements \n\n2+ years of experience in build engineering, DevOps, release engineering, system administration, or a related field \n\nExperience developing and maintaining CI/CD pipelines and software delivery automation using Jenkins and/or GitHub Actions \n\nProficiency with Python, PowerShell, Shell or another scripting language \n\nHands-on experience with Docker and Kubernetes or similar container orchestration technologies \n\nUnderstanding of software build, packaging, deployment, and release processes \n\nExperience troubleshooting complex software, infrastructure, and automation issues \n\nFundamental understanding of REST APIs, networking, and distributed systems \n\nAbility to work effectively with cross-functional and geographically distributed teams \n\nBachelor’s degree in computer science, information technology, engineering, or a related field \n\nRecommended Qualifications \n\nExperience designing infrastructure-as-code solutions using Terraform, CloudFormation \n\nExperience with configuration-managemen...",
-      "matchScore": 69,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+9)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5033525007",
-      "title": "Product Test Engineer II - Geodatabase",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5033525007?gh_jid=5033525007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "Portal / Server",
-        "Enterprise GeoDB / SDE",
-        "ArcGIS Pro / AGOL",
-        "Utility Network / Parcel",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Are you a geographer, GIS/data analyst, engineer or computer scientist who has a passion for building high-quality commercial software? We are looking for individuals with a dedication to quality and software engineering...",
-      "description": "Overview \n\nAre you a geographer, GIS/data analyst, engineer or computer scientist who has a passion for building high-quality commercial software? We are looking for individuals with a dedication to quality and software engineering to join our team and help advance Esri's cutting-edge ArcGIS software. \n\nYour work will involve discovering innovative ways to improve the products we deliver to our customers worldwide, finding ways to stress our code and build, automate and maintain test scenarios. \n\nThis challenging opportunity allows you to leverage your skills to design and build innovative automated tests. You will work with a diverse group of engineers and developers to implement creative solutions to complex quality assurance problems. You will also learn best practices from individuals that have decades of combined experience building ArcGIS, a premiere GIS platform. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nWork with a team of dedicated software engineers and product engineers to design and author test cases \n\nCollaborate with software engineers, product engineers, and other stakeholders to test ArcGIS Pro and ArcGIS Enterprise functionality related to Data Management including Geodatabase, Enterprise Databases and Data Store, as well as data management services such as: Utility Network service; Feature service; Network Diagram service; Version Management service; Geodata service; WFS service, and more \n\nParticipate in assessing product quality and release readiness \n\nIdentify and troubleshoot the causes of product issues and limitations \n\nLearn existing product technologies and troubleshoot production issues in current and past software platform versions \n\nTest software components and their functionality through the user interface and provide usable, informative feedback on user experience \n\nDocument software issues found during testing; reproduce bugs and work closely with Software Development Engineers to resolve these issues \n\nDesign and execute test strategies and test cases for functional requirements \n\nMonitor and analyze test results; collaborate across teams to ensure software quality and release readiness \n\nReduce manual testing efforts by building and maintaining automated test scripts using tools like Selenium, Appium or SilkTest \n\nDevelop and maintain ways to share test results and status to the wider team \n\nDevelop coding samples using public ArcGIS SDKs \n\nRequirements \n\n2+ years of software testing experience \n\nExperience using an...",
-      "matchScore": 69,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+9)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
       "id": "sr_AECOM2_744000165026522",
       "title": "GIS/CAD Specialist",
       "company": "AECOM",
@@ -1742,7 +1569,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_540989336",
+      "id": "him_319425647",
       "title": "Geospatial Solutions Architect",
       "company": "SOSi",
       "companyLogo": "",
@@ -1780,7 +1607,7 @@ window.__PRELOADED_JOBS__ = {
       "title": "Software Development Engineer II – Back-End (Mission-Focused | ArcGIS)",
       "company": "Esri",
       "companyLogo": "",
-      "location": "St. Louis, MO - Globe / Vienna, Virginia, United States / Redlands, CA",
+      "location": "St. Louis, MO - Globe / Redlands, CA / Vienna, Virginia, United States",
       "url": "https://www.esri.com/careers/5219794007?gh_jid=5219794007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
@@ -1812,40 +1639,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5156825007",
-      "title": "Solution Architect- ArcGIS",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA / St. Louis, MO - Globe / Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5156825007?gh_jid=5156825007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As a Solution Architect, you will design, implement, and integrate advanced and mission critical ArcGIS deployments. You will partner directly with customers to share best practices on advanced ArcGIS Enterprise...",
-      "description": "Overview \n\nAs a Solution Architect, you will design, implement, and integrate advanced and mission critical ArcGIS deployments. You will partner directly with customers to share best practices on advanced ArcGIS Enterprise deployment architecture and integration topics. The team you will be on supports Defense and Intel clients. You will be part of a talented cross-functional team of dynamic and passionate staff to deliver capabilities that enable our customers to make a difference in communities around the world. You will be part of a team that influences lasting contributions for communities with the solutions you provide. \n\nThe Professional Services division at Esri is the consulting and implementation arm. We break ground in new markets, push the technology envelope and ultimately deliver transformational solutions to high profile clients worldwide. The Professional Services organization is comprised of nearly 1,000 talented business and technical professionals who strive every day to help our users be successful. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position.&nbsp; \n\n Responsibilities \n\nDesign and implement innovative and impactful ArcGIS platform-based strategies and solutions to meet unique and complex Professional Services customer requirements \n\nDefine business continuity for both on premise and cloud deployments following industry standards for security, governance, publication strategy and custom application architecture \n\nDefine best practices for deploying ArcGIS platform and design systems, including integration to non-Esri platforms, to meet business needs \n\nTranslate customer system requirements into software architecture and design specifications \n\nExercising excellent judgement, advise customers on innovative, effective, and creative solutions using Esri technology and content to help them make better decisions \n\nRecommend relevant strategies, architectures, and solutions and work with customers to prepare Esri software implementation and migration strategies \n\nWork closely and actively with Professional Services customers and partners to identify, design, and certify key GIS workflows for the ArcGIS enterprise platform and non-Esri platforms \n\nDevelop organizational level multi-year IT/GIS strategies to assist with technology change and budgetary planning \n\nAct as a mentor and provide guidance to colleagues with less experience and other technical staff \n\nAct as a lead, and empower the team by strategically leading all stages of the implementation process t...",
-      "matchScore": 68,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+6)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "him_1296452937",
+      "id": "him_1000133954",
       "title": "Product Owner technico-fonctionnel senior — Expert ArcGIS Utility Network ESRI (",
       "company": "GEC",
       "companyLogo": "https://cdn-images.himalayas.app/ttpxt4zj9xnikw2b0n78brhis60t",
@@ -1878,15 +1672,118 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1059995116",
-      "title": "GIS Specialist - Entry Level",
-      "company": "Xcellent Technology Solutions",
+      "id": "esri_5254301007",
+      "title": "System Engineer",
+      "company": "Esri",
       "companyLogo": "",
-      "location": "Remote (United States)",
-      "url": "https://himalayas.app/companies/xcellent-technology-solutions/jobs/gis-specialist-entry-level?utm_source=api",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5254301007?gh_jid=5254301007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "Enterprise GeoDB / SDE",
+        "PostGIS / Spatial SQL",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview System Engineers deploy, optimize, and support advanced ArcGIS implementations in complex customer environments for Professional Services engagements. They partner directly with customers to consult on ArcGIS Enterprise...",
+      "description": "Overview \n\nSystem Engineers deploy, optimize, and support advanced ArcGIS implementations in complex customer environments for Professional Services engagements. They partner directly with customers to consult on ArcGIS Enterprise architecture, deployment, configuration, integration, and performance optimization. In addition, they serve as leaders within the Esri community, sharing expertise on system performance, troubleshooting, scalability, compute capacity, security, and best practices for enterprise GIS environments. \n\n Responsibilities \n\nDeploy complex ArcGIS solutions in multifaceted environments, including multiple data centers, geographically distributed deployments, disaster recovery architectures, advanced cloud-native capabilities, deployment automation, and specialized or emerging configuration patterns \n\nConfigure and optimize ArcGIS Enterprise environments to meet Professional Services customers' service level agreements (SLAs) and operational requirements \n\nExercise excellent judgment to advise customers on innovative, effective, and creative solutions that leverage Esri technology and content to support better decision-making \n\nRecommend appropriate strategies, architectures, and solutions, and collaborate with customers to develop ArcGIS implementation, upgrade, and migration plans \n\nApply critical thinking to assess business and technical requirements, design resilient architectures, and mitigate operational risks \n\nCollaborate with Professional Services staff to resolve complex deployment issues and technical challenges \n\nParticipate in Esri and Professional Services technical communities by contributing to product discussions, sharing expertise, and recommending implementation best practices \n\nPartner closely with Professional Services customers and business partners to identify, design, validate, and optimize key GIS workflows on the ArcGIS Enterprise platform \n\nRequirements \n\n5+ years of experience implementing, administering, and supporting enterprise GIS solutions \n\nExperience deploying and supporting advanced enterprise GIS solutions using Esri software products \n\nExperience with Windows and/or Linux system administration in enterprise environments \n\nExperience designing, implementing, and administering relational database management systems, including SQL Server, Oracle, and/or PostgreSQL \n\nExperience with Enterprise Geodatabases is highly desirable \n\nFamiliarity with networking concepts and technologies, including domains, Active Directory, DNS, HTTPS, firewalls, proxies, load balancing, and network security \n\nStrong analytica...",
+      "matchScore": 67,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+12)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5123410007",
+      "title": "Product Engineer - Software Reliability",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "New Delhi, Delhi, India",
+      "url": "https://www.esri.com/careers/5123410007?gh_jid=5123410007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Esri is the world leader in geographic information systems (GIS) and developer of ArcGIS, the leading mapping and analytics software used in 75 percent of Fortune 500 companies. At Esri, we believe in helping our...",
+      "description": "Overview \n\nEsri is the world leader in geographic information systems (GIS) and developer of ArcGIS, the leading mapping and analytics software used in 75 percent of Fortune 500 companies. At Esri, we believe in helping our customers take on challenging geospatial problems and making a difference in the world. Join our team of talented and passionate engineers and help us build the next generation of ArcGIS Enterprise, a suite of products delivering state-of-the-art geospatial capability to thousands of our customers and millions of users worldwide. Our team builds cutting-edge, highly scalable, and reliable distributed software for on-premises and the cloud. We make maps, geographic information, and analyses available on any device, anywhere, at any time. \n\nSoftware Reliability Engineers are responsible for ensuring that the ArcGIS Enterprise product is reliable, highly available, and has powerful disaster recovery features. They do this by gathering user requirements, defining them for the team, evaluating the product, and guiding users through documentation, videos, and presentations. \n\n Responsibilities \n\nSupport Esri's strong user-focus by gathering software reliability and availability requirements \n\nCollect requirements directly from users and indirectly from Esri staff in Support and Professional Services \n\nCollaborate and influence decisions within and across teams because reliability features and requirements cut across all functionalities \n\nPrioritize and guarantee software quality by creating test plans, automating those tests, evaluating the results, and ensuring that defects are acted upon \n\nCommunicate effectively with our users through written documentation as well as presentations \n\nRequirements \n\n2-6 years in a position with operational responsibilities, such as monitoring, maintaining, and deploying enterprise software \n\nExperience in software testing \n\nFundamental understanding of web services, such as REST \n\nDemonstrated problem-solving skills in a complex backend-server stack \n\nEffective communication skills and ability to work with cross-functional teams \n\nBachelor's degree in engineering, computer science and applications, math, GIS, geography, or related field \n\nExisting work authorization for India \n\nRecommended Qualifications \n\nMaster's degree in engineering, computer science and applications, math, GIS, geography, or related field \n\nExperience administering ArcGIS Enterprise \n\nExperience working directly on a software development team \n\n#LI-Onsite \n\n#LI-PK1 \n\n The Company \n\nAt Esri, diversity is more than just a word on a map....",
+      "matchScore": 67,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+6)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5012711007",
+      "title": "Sr. Product Engineer - Cloud Automation",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5012711007?gh_jid=5012711007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcPy / Python",
+        "Kubernetes / Cloud",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview ArcGIS Enterprise is the backbone of Esri’s customers’ mission-critical operations, powering organizations around the world in the cloud and on-premises. To simplify deployment and management, Esri develops advanced...",
+      "description": "Overview \n\nArcGIS Enterprise is the backbone of Esri’s customers’ mission-critical operations, powering organizations around the world in the cloud and on-premises. To simplify deployment and management, Esri develops advanced automation tools that streamline installation and configuration of ArcGIS Enterprise in Kubernetes environments and across leading cloud platforms such as AWS and Microsoft Azure. The ArcGIS Enterprise team is seeking a Sr. Cloud Automation Engineer to partner closely with software developers and product engineers to ensure our automation technology is high-quality, reliable, and user focused. This role requires technical depth, strong problem-solving and interpersonal skills, and a keen ability to stay ahead of fast-evolving cloud technologies while delivering practical, user-centered solutions. \n\n Responsibilities \n\nEvaluate and improve the quality, scalability, and performance of Esri’s cloud and Kubernetes automation technology \n\nCollaborate with cross-functional teams to ensure automation aligns with customer needs, usability standards, and deployment best practices \n\nGather, analyze, and prioritize user requirements, turning them into actionable development and testing plans \n\nDesign and refine user experiences for automation tools, emphasizing clarity, simplicity, and maintainability \n\nDocument and communicate the proper use of Esri’s cloud automation technology through clear documentation, demos, presentations, and blogs \n\nStay current on emerging cloud and containerization trends to identify opportunities for innovation and improvement \n\nRequirements \n\n5+ years of experience designing, deploying, or automating solutions in AWS and/or Azure, with deep understanding of core cloud services such as compute, networking, storage, identity, and monitoring \n\nProven experience with infrastructure automation, including architecting and maintaining automated deployments for cloud-native and containerized applications \n\nStrong communication and collaboration skills with the ability to work effectively across engineering, product, and support teams \n\nDemonstrated ability to troubleshoot distributed systems, APIs, and deployment pipelines \n\nProficiency in scripting or configuration management tools such as PowerShell, Bash, or Python \n\nBachelor’s degree in computer science, software engineering, information systems, or a related technical field \n\nRecommended Qualifications \n\nMaster’s degree in computer science, software engineering, information systems, or a related technical field \n\nExperience with Infrastructure as Code (IaC) and conf...",
+      "matchScore": 67,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+6)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "him_412053000",
+      "title": "GIS Engineer",
+      "company": "SkySpecs",
+      "companyLogo": "https://cdn-images.himalayas.app/nxyoaym3ouk06enbuqn32gpuqxgn",
+      "location": "Remote (India)",
+      "url": "https://himalayas.app/companies/skyspecs/jobs/gis-engineer?utm_source=api",
       "sourceId": "himalayas",
       "sourceName": "Himalayas Remote",
-      "postedAt": "2026-12-05T20:34:14Z",
+      "postedAt": "2026-12-12T00:46:02Z",
       "workType": "full_time",
       "remoteScope": "regional",
       "regionCategory": "remote_regional",
@@ -1894,13 +1791,15 @@ window.__PRELOADED_JOBS__ = {
       "isEsriStack": true,
       "isArcGISEnterprise": false,
       "isMiddleEast": false,
-      "salary": "USD 38000 - 40000",
+      "salary": "",
       "tags": [
         "ArcGIS Pro / AGOL",
-        "Imagery / Remote Sensing"
+        "QGIS / Open Source",
+        "Imagery / Remote Sensing",
+        "BIM / GIS"
       ],
-      "excerpt": "GIS Specialist (United States Geological Survey) Launch your career in the geospatial field by displaying your passion for the world around you in an interactive role that allows you to perform the hands-on geospatial science and...",
-      "description": "GIS Specialist (United States Geological Survey) \n\nLaunch your career in the geospatial field by displaying your passion for the world around you in an interactive role that allows you to perform the hands-on geospatial science and cartographic work that's involved in the continuous development of The National Map.\n\nAs a GIS Specialist, you will be joining XTS’s highly capable and collaborative Geospatial Technical Services team supporting the United States Geological Survey (USGS) and their Seamless 1 Meter (S1M) Digital Elevation Model development efforts. In this fully remote, entry-level role, you will be applying your strong knowledge of geospatial and cartographic concepts and data, receive professional hands-on experience with the ArcGIS software suite, and be an adaptable teammate in a collaborative work environment.\n\n Required Skills and Qualifications \n\n To be considered for this position, the desired candidate must demonstrate: \n\nBachelor’s degree in a related field and 0-2 years of relevant work experience \n\nKnowledge of GIS and cartographic concepts \n\nIncludes geospatial data, coordinate systems, spatial databases, geoprocessing, etc. \n\nIncludes scale, features, data integration, symbolization, etc. \n\nPrevious experience with LiDAR, global mapper, or ArcGIS Pro is not required, but is a plus \n\nAbility to interact effectively with a variety of technical staff both in person and remotely \n\nClear, concise, timely, and accurate communication and ability to work independently, meet deadlines, and produce quality deliverables \n\nAbility to be analytical and apply problem solving skills and use critical thinking skills \n Share your talents and expertise with our efforts of enhancing our National Map by applying today and send your resume directly to Alejandro Molina: \n\n XTS, we believe in taking care of our employees as much as we take care of our clients. As a veteran-owned company, we understand the importance of community, service, and fostering a culture where each team member can thrive. Our commitment to employee well-being is reflected in the comprehensive benefits and growth opportunities we offer. We offer tailored health care plans that fit your lifestyle, along with dental and vision coverage, paid time off (PTO), and a 401K with employer matching to secure your financial future. As we push forward in the rapidly evolving field of AI, XTS is committed to providing employees with tools and opportunities to stay ahead. We are proud to offer our GeoAI scholarship to help our employees further develop their skills and expertise in this cuttin...",
+      "excerpt": "At SkySpecs , our mission is to simplify renewable asset management so that less can do more for the planet. We automate solar and wind farm operations and maintenance using advanced robotics paired with our custom-built asset...",
+      "description": "At SkySpecs , our mission is to simplify renewable asset management so that less can do more for the planet. We automate solar and wind farm operations and maintenance using advanced robotics paired with our custom-built asset performance management software, Horizon. \n SkySpecs launched the world’s first fully autonomous blade-inspection product in 2016. Since then, SkySpecs has inspected over 90% of US wind turbines and expanded globally. Through Horizon, our customers collect data, get expert analysis, and work together to manage their assets and plan repairs. \nWhat will you be getting into? \nWe build digital twins of utility-scale solar plants: a GIS map of every asset on a site, from inverters and combiner boxes down to individual strings and modules, each with its ID, make and model, and what it is wired to. Owners use these twins to run their sites, track performance, and dispatch maintenance. \nAs a Solar GIS Engineer, you turn engineering drawings into those twins. You will review each site's as-built and construction drawings, build the asset layers, check them against high-resolution drone imagery, and flag where the drawings and the field disagree. You will work with our onboarding, analysis, and drone teams in the US on portfolios of hundreds of sites. \nAs a GIS Engineer, you will: \n\nReview each site's document package (electrical, collection, civil, and racking drawings, CAD and KMZ files) and log what was received. \n\nIdentify each drawing set's status (as-built / record, IFC, draft, or scanned) and which assets it can support. \n\nFlag gaps, misfiled or duplicate documents, and sets that are not final, for the customer to resolve. \n\nBuild asset layers including: inverters, combiner boxes / LBDs, tracker rows or fixed tables, strings and modules with make, model and wattage. \n\nGeoreference PDF drawing sheets and CAD, and apply naming, string-numbering and attribute rules to match each customer's asset hierarchy. \n\nCompare asset layers against drone orthomosaics and flag items that are misaligned, out of place, missing, or extra. \n \nRequirements of the job: \n\nBachelor's degree in Geography / GIS, Civil, Electrical or Geomatics Engineering, or a related field. \n\n1+ years of hands-on GIS work (3+ years for the Engineer level). \n\nStrong QGIS and/or ArcGIS Pro skills: digitizing, georeferencing, editing attributes, topology and geometry checks. \n\nComfortable working with coordinate systems and projections (State Plane, UTM, WGS84) and fixing data that is shifted, rotated or scaled. \n\nAble to read engineering drawings, ideally electrical single-line...",
       "matchScore": 66,
       "matchTier": "strong",
       "matchReasons": [
@@ -1981,15 +1880,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5303686007",
+      "id": "esri_5303679007",
       "title": "Technical Consultant – ArcGIS Enterprise Systems | TS/SCI",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Vienna, Virginia, United States / St. Louis, MO - Globe / Redlands, CA",
-      "url": "https://www.esri.com/careers/5303686007?gh_jid=5303686007",
+      "location": "Redlands, CA / Vienna, Virginia, United States / St. Louis, MO - Globe",
+      "url": "https://www.esri.com/careers/5303679007?gh_jid=5303679007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-11-20T17:28:39Z",
+      "postedAt": "2026-11-20T17:28:36Z",
       "workType": "full_time",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -2004,8 +1903,8 @@ window.__PRELOADED_JOBS__ = {
         "Kubernetes / Cloud",
         "Esri Direct"
       ],
-      "excerpt": "Overview Combine Enterprise Systems Engineering with Hands On Customer Delivery. Join Esri`s Professional Services team and work directly with mission driven customers to design, deploy, migrate, troubleshoot, and optimize ArcGIS...",
-      "description": "Overview \n\nCombine Enterprise Systems Engineering with Hands On Customer Delivery. \n\nJoin Esri`s Professional Services team and work directly with mission driven customers to design, deploy, migrate, troubleshoot, and optimize ArcGIS Enterprise environments.&nbsp; \n\nYou`ll combine hands-on ArcGIS expertise with enterprise IT knowledge across operating systems, cloud, containers, databases, storage, authentication, security, high availability, and disaster recovery. You`ll help customers navigate complex technology environments while building scalable and resilient enterprise GIS solutions. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Vienna, VA area for this position.&nbsp; \n\n Responsibilities \n\nDesign and deploy ArcGIS Enterprise environments \n\nSupport enterprise migrations and modernization \n\nTroubleshoot complex platform and infrastructure issues \n\nWork across Windows, Linux, cloud, and containerized environments \n\nSupport high availability and disaster recovery strategies \n\nConfigure and optimize enterprise ArcGIS systems \n\nCollaborate directly with customer technical teams \n\nProvide guidance on deployment practices \n\nSupport advanced upgrades and enterprise system changes \n\nHelp customers adapt their ArcGIS environments as technical needs evolve \n\nRequirements \n\n5+ years of professional experience implementing and supporting enterprise GIS systems \n\nExperience administering ArcGIS Enterprise \n\nFamiliarity with troubleshooting technical issues in server-based systems \n\nDemonstrated ability to consistently apply a systematic, best practice driven approach to system engineering \n\nAbility to clearly communicate technical concepts to customers, executives, and technical and non technical audiences \n\nAbility to travel up to 25% \n\nUS citizenship with Active or Current (within 2 years of active) Top Secret Security Clearance with SCI eligibility \n\nBachelor's degree in geography, computer science, mathematics, Geographic Information Systems (GIS), or STEM related field \n\nRecommended Qualifications \n\nMaster's degree in geography, computer science, mathematics, Geographic Information Systems (GIS), or STEM related field \n\nKnowledge of or interest in additional ArcGIS technologies \n\nPractical experience with one or more major cloud providers \n\nExperience with scripting and/or programming languages such as shell scripting, Python, PowerShell, or similar \n\nSystem administration experience with Windows, Linux, and/or Kubernetes platforms \n\nKnowledge of or interest in networking concepts including HTTP, TCP, TLS, DNS, fi...",
+      "excerpt": "Overview Combine Enterprise Systems Engineering with Hands On Customer Delivery. Join Esri's Professional Services team and work directly with mission driven customers to design, deploy, migrate, troubleshoot, and optimize ArcGIS...",
+      "description": "Overview \n\nCombine Enterprise Systems Engineering with Hands On Customer Delivery. \n\nJoin Esri's Professional Services team and work directly with mission driven customers to design, deploy, migrate, troubleshoot, and optimize ArcGIS Enterprise environments.&nbsp; \n\nYou'll combine hands-on ArcGIS expertise with enterprise IT knowledge across operating systems, cloud, containers, databases, storage, authentication, security, high availability, and disaster recovery. You'll help customers navigate complex technology environments while building scalable and resilient enterprise GIS solutions. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position.&nbsp; \n\n Responsibilities \n\nDesign and deploy ArcGIS Enterprise environments \n\nSupport enterprise migrations and modernization \n\nTroubleshoot complex platform and infrastructure issues \n\nWork across Windows, Linux, cloud, and containerized environments \n\nSupport high availability and disaster recovery strategies \n\nConfigure and optimize enterprise ArcGIS systems \n\nCollaborate directly with customer technical teams \n\nProvide guidance on deployment practices \n\nSupport advanced upgrades and enterprise system changes \n\nHelp customers adapt their ArcGIS environments as technical needs evolve \n\nRequirements \n\n5+ years of professional experience implementing and supporting enterprise GIS systems \n\nExperience administering ArcGIS Enterprise \n\nFamiliarity with troubleshooting technical issues in server-based systems \n\nDemonstrated ability to consistently apply a systematic, best practice driven approach to system engineering \n\nAbility to clearly communicate technical concepts to customers, executives, and technical and non technical audiences \n\nAbility to travel up to 25% \n\nUS citizenship with Active or Current (within 2 years of active) Top Secret Security Clearance with SCI eligibility \n\nBachelor's degree in geography, computer science, mathematics, Geographic Information Systems (GIS), or STEM related field \n\nRecommended Qualifications \n\nMaster's degree in geography, computer science, mathematics, Geographic Information Systems (GIS), or STEM related field \n\nKnowledge of or interest in additional ArcGIS technologies \n\nPractical experience with one or more major cloud providers \n\nExperience with scripting and/or programming languages such as shell scripting, Python, PowerShell, or similar \n\nSystem administration experience with Windows, Linux, and/or Kubernetes platforms \n\nKnowledge of or interest in networking concepts including HTTP, TCP, TLS, DNS,...",
       "matchScore": 66,
       "matchTier": "strong",
       "matchReasons": [
@@ -2055,7 +1954,7 @@ window.__PRELOADED_JOBS__ = {
       "title": "Technical Consultant - System Engineering focus",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Denver, CO - Louisville / St. Louis, MO - Westport / Vienna, Virginia, United States / Redlands, CA / Charlotte, NC - Ballantyne",
+      "location": "Denver, CO - Louisville / Vienna, Virginia, United States / Redlands, CA / St. Louis, MO - Westport / Charlotte, NC - Ballantyne",
       "url": "https://www.esri.com/careers/5119380007?gh_jid=5119380007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
@@ -2085,15 +1984,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5281572007",
+      "id": "esri_5281571007",
       "title": "Sr. Product Engineer – ArcGIS Solutions Web Development",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Denver, CO - Louisville / Remote Eligible, US / Philadelphia, PA / Charlotte, NC - Arboretum / Redlands, CA / United States",
-      "url": "https://www.esri.com/careers/5281572007?gh_jid=5281572007",
+      "location": "Charlotte, NC - Arboretum / Remote Eligible, US / Philadelphia, PA / Denver, CO - Louisville / Redlands, CA / United States",
+      "url": "https://www.esri.com/careers/5281571007?gh_jid=5281571007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-11-09T20:07:31Z",
+      "postedAt": "2026-11-09T20:07:30Z",
       "workType": "full_time",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -2118,303 +2017,28 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5264458007",
-      "title": "Solution Architect – ArcGIS Enterprise | TS/SCI",
+      "id": "esri_5318816007",
+      "title": "Sr. GIS Solution Engineer - AEC",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Vienna, Virginia, United States / Redlands, CA / St. Louis, MO - Globe",
-      "url": "https://www.esri.com/careers/5264458007?gh_jid=5264458007",
+      "location": "Remote Eligible, US / Charlotte, NC - Ballantyne / Denver, CO - Louisville / United States",
+      "url": "https://www.esri.com/careers/5318816007?gh_jid=5318816007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcPy / Python",
-        "ArcGIS JS / Web GIS",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Architect Technology that Supports Critical National Security Missions Join Esri`s Professional Services organization and lead the design of secure, scalable enterprise geospatial solutions for Defense and Intelligence...",
-      "description": "Overview \n\nArchitect Technology that Supports Critical National Security Missions \n\nJoin Esri`s Professional Services organization and lead the design of secure, scalable enterprise geospatial solutions for Defense and Intelligence customers. You`ll work directly with mission partners to translate complex operational requirements into enterprise architectures spanning ArcGIS, cloud and on-prem infrastructure, integrations, security, and data. \n\nYou`ll serve as a trusted technical advisor, helping customers make critical architecture decisions, modernize existing environments, and develop long-term technology strategies. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Vienna, VA area for this position.&nbsp; \n\n Responsibilities \n\nArchitect enterprise-scale ArcGIS solutions \n\nDesign cloud, on-premises and secure deployment architectures \n\nTranslate mission requirements into technical architecture \n\nDefine integration strategies across Esri and non-Esri systems \n\nGuide modernization and migration strategies \n\nDesign for security, resilience, scalability and performance \n\nAdvise customers on enterprise architecture strategy \n\nDevelop long-term technology and GIS roadmaps \n\nProvide technical leadership and mentorship \n\nRequirements \n\n8+ years of professional experience in GIS platform architecture and solution design \n\nExperience designing and integrating high-performance computing, cloud, and edge-native architecture \n\nKnowledge implementing zero trust, cross domain services, and securing classified networks \n\nProfessional experience architecting, implementing, and administrating enterprise IT-GIS solutions/systems that leverage the ArcGIS Enterprise platform (desktop, server, and online) \n\nDemonstrated experience in platform architecture, solution design, project envisioning, planning, developing and deployment \n\nExperience with Oracle; Microsoft SQL, and/or other RDBMS and Windows, Linux, and/or other server environments \n\nProgramming and scripting experience with Python, JavaScript, and/or HTML5 (modern web frameworks) \n\nKnowledge of integration of other enterprise systems (such as ERP, EAM, CRM, SCM) \n\nExperience with current technology implementation patterns including service-oriented architectures and cloud hybrid configurations \n\nAbility to clearly communicate technical ideas to customers, executives, other technical staff or non-technical staff \n\nUS Citizenship with Active or Current (within 2 years) Top Secret Security Clearance with SCI eligibility \n\nBachelor's degree in Computer Science, Mathematics, Geog...",
-      "matchScore": 66,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+9)",
-        "GIS Admin / Enterprise Title (+20)",
-        "US Clearance Restricted (-14)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5204409007",
-      "title": "Product Test Engineer II - Feature Server",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5204409007?gh_jid=5204409007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcGIS Pro / AGOL",
-        "ArcPy / Python",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Are you a geographer, GIS/data analyst, engineer or computer scientist who has a passion for building high-quality commercial software? We are looking for individuals with a dedication to quality and software engineering...",
-      "description": "Overview \n\nAre you a geographer, GIS/data analyst, engineer or computer scientist who has a passion for building high-quality commercial software? We are looking for individuals with a dedication to quality and software engineering to join our team and help advance Esri's cutting-edge ArcGIS software. \n\nYour work will involve discovering innovative ways to improve the products we deliver to our customers worldwide, finding ways to stress our code and build, automate and maintain test scenarios. \n\nThis challenging opportunity allows you to leverage your skills to design and build innovative automated tests. You will work with a diverse group of engineers and developers to implement creative solutions to complex quality assurance problems. You will also learn best practices from individuals that have decades of combined experience building ArcGIS, a premiere GIS platform. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nWork with a team of dedicated software engineers and product engineers to design and author test cases \n\nParticipate in assessing product quality and release readiness \n\nIdentify and troubleshoot the causes of product issues and limitations \n\nLearn existing product technologies and troubleshoot production issues in current and past software platform versions \n\nTest software components and their functionality through the user interface and provide usable, informative feedback on user experience \n\nDocument software issues found during testing; reproduce bugs and work closely with Software Development Engineers to resolve these issues \n\nDesign and execute test strategies and test cases for functional requirements \n\nMonitor and analyze test results; collaborate across teams to ensure software quality and release readiness \n\nReduce manual testing efforts by building and maintaining automated test scripts using tools like Selenium, Appium or SilkTest \n\nDevelop and maintain ways to share test results and status to the wider team \n\nDevelop coding samples using public ArcGIS SDKs \n\nRequirements \n\n2+ years of software testing experience \n\nExperience using an application development language, such as C#, Java or Python \n\nStrong analytical and problem-solving skills \n\nA self-motivated team player with an interest in continuous learning and building software products \n\nBachelor’s degree in computer science, engineering, geography, GIS, mathematics, or related field \n\nRecommended Qualifications \n\nFamiliarity with ArcGIS Pro, ArcGIS Enterprise, and ArcGIS p...",
-      "matchScore": 66,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+6)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5260211007",
-      "title": "Consultant - Gas and Electric",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Charlotte, NC - Arboretum / Redlands, CA / Denver, CO - Louisville / St. Louis, MO - Westport / San Antonio, TX",
-      "url": "https://www.esri.com/careers/5260211007?gh_jid=5260211007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "Utility Network / Parcel",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview In this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new...",
-      "description": "Overview \n\nIn this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new implementation patterns. You will provide solutions and thought leadership while promoting the use of Esri technology to enable customer success and support its development and growth into new domains by working closely with industry experts throughout the company. \n\nThis team supports our Utilities clients. You will be part of a talented cross-functional team of dynamic and passionate consultants and project managers to deliver solutions that enable our customers to make a difference in communities around the world. You will be part of a delivery team that implements critical technologies that improve quality, reliability and accessibility to data and geospatial capabilities. \n\nWorking alongside industry experts at Esri, you will help utilities modernize their geospatial infrastructure, improve data quality and accessibility, and expand the impact of GIS across their organizations. \n\nAs part of Esri’s Professional Services division, you will work on high-impact projects that enable customers to improve electric and gas transmission and distribution geo-enablement supporting improved asset management practices, operational efficiency, and service reliability for electric and gas utilities around the world. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Charlotte, NC area for this position. \n\n Responsibilities \n\nHelp clients translate complex electric and gas utility challenges into practical, state-of-the-art GIS solutions, with a strong emphasis on implementing ArcGIS Enterprise, ArcGIS Utility Network, and ArcGIS Solutions \n\nCollaborate with clients to prepare enterprise geospatial strategies, including multi-year implementation and migration roadmaps \n\nCollect, organize, and present client requirements, objectives, and business workflows—including asset management, field operations, and data management - to develop actionable ArcGIS Enterprise solutions \n\nAnalyze and interpret business and technical problems specific to electric and gas utilities, delivering practical, customer-focused solutions \n\nAdvise customers on enterprise GIS strategies and product selection, with a focus on ArcGIS Enterprise and Utility Network \n\nLead project management activities, including planning, execution, and delivery of electric and gas utilities GIS projects, ensuring alignment with client goals and...",
-      "matchScore": 66,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+6)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5245908007",
-      "title": "Technical Consultant – System Engineering Focus (Mission Focused)",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA / St. Louis, MO - Globe / Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5245908007?gh_jid=5245908007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "Kubernetes / Cloud",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Join Esri's Professional Services team as a Technical Consultant focused on system engineering for ArcGIS Enterprise. In this role, you will work directly with customers to design, deploy, migrate, and support...",
-      "description": "Overview \n\nJoin Esri's Professional Services team as a Technical Consultant focused on system engineering for ArcGIS Enterprise. In this role, you will work directly with customers to design, deploy, migrate, and support enterprise-scale GIS systems, with an emphasis on advanced deployment strategies such as high availability, disaster recovery, and Kubernetes-based architectures. \n\nWorking alongside a team specializing in ArcGIS Enterprise, you will help customers navigate complex enterprise IT environments by applying system engineering practices across Windows, Linux, cloud, and containerized deployments. The work spans performance analysis, troubleshooting, and architecture evolution, supporting customers as their systems grow in scale, complexity, and criticality. \n\nThis position is ideal for someone with experience administering ArcGIS Enterprise who is motivated to deepen their expertise across multiple deployments patterns and enterprise technologies. You'll engage with areas such as cloud infrastructure, data storage, authentication, and information security while contributing to challenging, innovative work at the intersection of ArcGIS Enterprise and enterprise IT systems. \n\nEsri's ArcGIS platform provides powerful tools for mapping and spatial analysis, enabling organizations to better understand where things happen and how data, systems, and decisions are connected. Esri's Professional Services division plays a critical role in advancing the ArcGIS enterprise mapping and analytics platform by helping users succeed, expanding the influence of GIS, and continuously improving our technology.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position.&nbsp; \n\n Responsibilities \n\nParticipate in advanced Professional Services engagement types, including\n\nEnterprise migrations and architecture modernization efforts \n\nSystem challenge resolution and advanced troubleshooting \n\nSystem recovery confidence exercises and disaster recovery protection \n\nSystem proofs of concept for advanced ArcGIS Enterprise deployments \n\nAdvanced ArcGIS Enterprise and database upgrades and deployments \n\nWindows, Linux, and Kubernetes-based deployments \n\nApply working knowledge of technologies that complement ArcGIS Enterprise, including relational databases (RDBMS), NoSQL stores, object storage systems, SAN, NAS, and related enterprise data tier components \n\nApply understanding of server-side servicing stack models, enterprise authentication methods (native credentials, domain-based authentication, S...",
-      "matchScore": 66,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+6)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5251035007",
-      "title": "Support Analyst l-Infrastructure",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Charlotte, NC - Arboretum",
-      "url": "https://www.esri.com/careers/5251035007?gh_jid=5251035007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcGIS Pro / AGOL",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As a Support Analyst I, emphasizing your technical proficiency, you will delve into the fundamentals of Esri's robust Geographical Information Systems (GIS) platform and its intersections with vital IT principles like...",
-      "description": "Overview \n\nAs a Support Analyst I, emphasizing your technical proficiency, you will delve into the fundamentals of Esri's robust Geographical Information Systems (GIS) platform and its intersections with vital IT principles like networking, databases, cloud computing, and software issue resolution. Your proactive and resourceful approach will drive creative solutions to our customers' most complex challenges while thriving in a dynamic and collaborative setting. You will have the opportunity to aid our customers in utilizing the GIS platform effectively to further increase the benefits of location intelligence. Embark on a rewarding journey with Esri, where you'll be part of a team that delivers exceptional global technical support, guiding customers towards the effective and impactful usage of GIS. At Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. &nbsp; \n\n Responsibilities \n\nEmbrace innovative thinking . Provide high-quality technical support by responding in real-time to customer needs in cases submitted via email, chat, and/or phone interactions.  \n\n Empower our customers to be successful . Analyze customer issues to identify, understand, and articulate the core problem and potential solutions.  \n\n Become a technical expert . Stay current on new releases and learn multiple products to continuously expand the breadth of work supported within the Esri platform.  \n\n Fostering an environment of helpfulness and collaboration . Partner with team members to identify common patterns, align on the best path forward, and solve cases.   \n\n Understand our customers . Maintain comprehensive case documentation in our customer relationship management (CRM) system to better understand the mission and activities of our customers. &nbsp; \n\nRequirements \n\n1+ years of professional and customer service experience in a similar position, supporting similar responsibilities  \n\nAbility to learn the configuration, usage, and performance concepts of ArcGIS Online, ArcGIS Pro, and ArcGIS Enterprise to an industry context  \n\nExperience communicating with customers with varying technical aptitudes in GIS and information technology  \n\nKnowledge of information technology frameworks, including security, networking, installation, configuration, and performance  \n\nDemonstrated experience with SAML, such as Active Directory Federation Services (ADFS), Google Workspace, Okta, and Shibboleth  \n\nBe self-motivated, a proacti...",
-      "matchScore": 66,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+6)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5222666007",
-      "title": "Product Engineer I - ArcGIS Workflow Manager",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5222666007?gh_jid=5222666007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcGIS Pro / AGOL",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview In this position, you will be actively involved in ensuring the usability, quality, and functionality of ArcGIS to support realistic workflows and use cases. You will work to identify and define customer requirements and...",
-      "description": "Overview \n\nIn this position, you will be actively involved in ensuring the usability, quality, and functionality of ArcGIS to support realistic workflows and use cases. You will work to identify and define customer requirements and build and release high quality software. \n\nThis team supports the ArcGIS Workflow Manager product. You will be part of a talented cross-functional team of dynamic and passionate engineers to deliver capabilities that enable our customers to make a difference in communities around the world. You will be part of a team that influences lasting contributions for communities through desktop, web, and mobile applications. \n\nArcGIS Workflow Manager is our premiere solution for scalable work and productivity tools across the Esri product suite. We empower organizations to centralize their business processes and automate manual tasks in GIS and non-GIS work to save time and increase production efficiency. \n\nThe Professional Services division is the consulting and implementation arm of Esri. We break ground in new markets, push the technology envelope, and ultimately deliver transformational solutions to high profile clients worldwide. The Professional Services organization is comprised of nearly 1,000 talented business and technical professionals who strive every day to help our users be successful. \n\n Responsibilities \n\nAdvocate for users of the product, using your problem-solving skills to address user needs and improve software&nbsp;quality \n\nAssist in evaluating and prioritizing tasks and features \n\nContribute to our next generation product in design, testing, documentation, and demonstrations of software capabilities \n\nWork collaboratively with software developers to identify and troubleshoot the causes of product issues and limitations \n\nProvide technical assistance for the product \n\nProvide creative, logical, and practical solutions within given constraints of time and resources \n\nRequirements \n\n1+ years of experience supporting commercial software development \n\nEntrepreneurial attitude and willingness to learn \n\nYou thrive in a dynamic cross-functional team environment \n\nEnthusiasm for improving software capabilities for end users in real-world application \n\nBachelor’s degree in computer science, computer engineering, GIS, mathematics, or related field \n\nRecommended Qualifications \n\nMaster’s degree in computer science, computer engineering, GIS, mathematics, or related field \n\nExperience using ArcGIS Workflow Manager, ArcGIS Pro, or ArcGIS Enterprise \n\nExperience with complex data sets within an enterprise-level environment, in...",
-      "matchScore": 66,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "GIS Technical Role (+15)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5227152007",
-      "title": "Product Engineer I – ArcGIS Pro Sharing Team",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5227152007?gh_jid=5227152007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcGIS Pro / AGOL",
-        "ArcGIS JS / Web GIS",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As a Product Engineer on the ArcGIS Pro Sharing team, you will help shape how GIS professionals publish their work, collaborate with others, and bring authoritative content to ArcGIS Online, ArcGIS Enterprise, and...",
-      "description": "Overview \n\nAs a Product Engineer on the ArcGIS Pro Sharing team, you will help shape how GIS professionals publish their work, collaborate with others, and bring authoritative content to ArcGIS Online, ArcGIS Enterprise, and related apps. This role is a blend of product thinking, technical investigation, and hands-on validation. You will work closely with developers, product engineers, and other teams to understand real user workflows, explore edge cases, improve product quality, and help turn complex sharing scenarios into reliable, intuitive product capabilities. \n\nBring your interest in web GIS, product quality, and user-centered workflows to the ArcGIS Pro Sharing team! \n\n Responsibilities \n\nDesign, develop, and maintain automated tests for ArcGIS Pro sharing workflows, with a focus on product quality, regression coverage, and release readiness \n\nBuild test coverage for workflows that share GIS content to ArcGIS Online and ArcGIS Enterprise \n\nAnalyze customer scenarios and product requirements to identify expected behavior, edge cases, and areas where automated validation is needed \n\nInvestigate test failures and product issues, communicate findings clearly, and help drive defects to resolution \n\nWork with developers and product teams to refine sharing workflows and ensure new capabilities are testable, reliable, and ready for release \n\nSupport documentation, messaging, and user-facing workflows by validating behavior and helping clarify how users share GIS content successfully \n\nRequirements \n\n1+ years of related C# programming experience for automated test development \n\nExperience testing or troubleshooting software features in a collaborative development environment \n\nAbility to evaluate workflows from a user perspective and translate requirements into clear test plans and product feedback \n\nStrong problem-solving skills, attention to detail, and ability to investigate complex software behavior \n\nEffective written and verbal communication skills with the ability to work across engineering, design, documentation, and product teams \n\nBachelor’s degree in computer science, engineering, GIS, geography, or a related field \n\nRecommended Qualifications \n\nExperience with ArcGIS Pro, ArcGIS Online, ArcGIS Enterprise, or other GIS products \n\nFamiliarity with web GIS concepts, including web maps, services, REST APIs, or JSON \n\nExperience with automated testing frameworks, continuous integration systems, or software quality processes \n\nMaster’s degree in computer science, engineering, GIS, geography, or a related field \n\n#LI-EL1 \n\n#LI-Onsite \n\nTotal Rewards...",
-      "matchScore": 66,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "GIS Technical Role (+15)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5261717007",
-      "title": "Product Engineer II - Aviation Airports and Charting",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Denver, CO - Louisville / Redlands, CA",
-      "url": "https://www.esri.com/careers/5261717007?gh_jid=5261717007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcGIS Pro / AGOL",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview In this position, you will be actively involved in ensuring the usability, quality, and functionality of ArcGIS to support realistic workflows and use cases. You will work to identify and define customer requirements and...",
-      "description": "Overview \n\nIn this position, you will be actively involved in ensuring the usability, quality, and functionality of ArcGIS to support realistic workflows and use cases. You will work to identify and define customer requirements and build and release high quality software. \n\nThis team supports the ArcGIS Aviation product. You will be part of a talented cross-functional team of dynamic and passionate engineers to deliver capabilities that enable our customers to make a difference in communities around the world. You will be part of a team that influences lasting contributions for communities with the web and mobile applications you create. \n\nThe Professional Services division is the consulting and implementation arm of Esri. We break ground in new markets, push the technology envelope, and ultimately deliver transformational solutions to high profile clients worldwide. The Professional Services organization is comprised of nearly 1,000 talented business and technical professionals who strive every day to help our users be successful. \n\n Responsibilities \n\nContribute to product design, testing, documentation, and demonstration of new software capabilities \n\nResearch and analyze customer requests, industry standards, and specifications to help define requirements \n\nWork collaboratively with software developers to build well-designed, robust, and high-quality software \n\nRepresent Esri by providing best practices, user documentation, and technical assistance for the product \n\nWork and deliver results within given constraints of time and resources in our agile software development life-cycle \n\nCommunicate with clients and stakeholders to identify product needs and partner with product management and software development teams to build impactful products that deliver true value to our users \n\nRequirements \n\n2+ years of professional experience in a similar position supporting similar responsibilities \n\nProfessional experience supporting commercial software development \n\nDemonstrated professional experience developing, executing, and interpreting automated, functional, regression, and performance tests \n\nEnthusiasm for improving software capabilities for end users in real-world application \n\nBachelor's degree in Geographic Information Systems (GIS), geography, computer science, or STEM related field \n\nRecommended Qualifications \n\nExperience using monitoring tools in real-world scenarios \n\nExperience using ArcGIS Pro, ArcGIS Portal, ArcGIS Enterprise, and/or ArcGIS Online \n\nExperience with ArcGIS Aviation, aeronautical charting, airports, or similar products and ar...",
-      "matchScore": 66,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "GIS Technical Role (+15)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "him_1894921103",
-      "title": "Geospatial Systems Engineer",
-      "company": "Leidos",
-      "companyLogo": "https://cdn-images.himalayas.app/xvs9cfj7xl5w40ttgh25x1hxg46b",
-      "location": "Remote (United States)",
-      "url": "https://himalayas.app/companies/leidos/jobs/geospatial-systems-engineer?utm_source=api",
-      "sourceId": "himalayas",
-      "sourceName": "Himalayas Remote",
-      "postedAt": "2026-12-11T12:54:41Z",
+      "postedAt": "2026-12-10T15:26:14Z",
       "workType": "full_time",
       "remoteScope": "regional",
       "regionCategory": "remote_regional",
-      "isEsriDirect": false,
+      "isEsriDirect": true,
       "isEsriStack": true,
       "isArcGISEnterprise": false,
       "isMiddleEast": false,
-      "salary": "USD 135250 - 244400",
+      "salary": "",
       "tags": [
-        "ArcGIS Pro / AGOL",
-        "ArcPy / Python",
-        "QGIS / Open Source"
+        "Esri Direct"
       ],
-      "excerpt": "The NISC IV program at Leidos is seeking a Geospatial Systems Engineer to support the FAA Office of Airports. You will be responsible for the data side of the digital Airport Layout Plan (dALP) module within the Airport Data and...",
-      "description": "The NISC IV program at Leidos is seeking a Geospatial Systems Engineer to support the FAA Office of Airports. You will be responsible for the data side of the digital Airport Layout Plan (dALP) module within the Airport Data and Information Portal (ADIP). The role defines geospatial data requirements, builds and tests automated validation rules, and integrates airport survey data so ALP features can be checked against FAA standards inside the system. \nThe engineer works with the Senior Aviation Systems Engineer, the development team, and FAA airport survey reviewers. This role connects dALP to the FAA Airports Geographic Information System (AGIS) airport survey data collected under FAA Advisory Circular 150/5300-18 and helps modernize how airport survey and ALP data are reviewed and managed. \nPrimary Responsibilities \nGeospatial data requirements and design \n\nDefine data requirements, feature attributes, and accuracy standards for dALP features, drawing on FAA AC 150/5300-18 survey specifications. \n\nContribute to the dALP geospatial data model and schema, including how survey, obstruction, and airport feature data are stored and related. \n\nDocument current airport survey and ALP data review processes and identify steps that can be automated in dALP. \n \nData validation and integration \n\nTranslate FAA survey and data standards into automated validation rules and quality checks for dALP submittals. \n\nIntegrate AGIS airport survey data (geodetic control, runways, navigational aids, obstructions) into dALP and resolve discrepancies with FAA databases and legacy records. \n\nDevelop SQL and Python scripts to test, compare, and validate geospatial datasets. \n \nTesting and quality assurance \n\nDevelop test datasets and test cases; support system and user acceptance testing for dALP data features. \n\nPerform QA/QC of airport survey and ALP data processed through the module using ArcGIS Pro, QGIS, and imagery. \n \nDocumentation and support \n\nWrite and maintain SOPs, technical procedures, and data review guides for dALP users. \n\nSupport training for FAA staff, airport sponsors, and consultants on dALP data requirements. \n\nRecommend workflow and tool improvements based on user feedback and data review results. \n \nBasic Qualifications \n\nBachelors degree in Geography, GIS, Geospatial Science, Engineering, or an equivalent field, and 12 - 15 years of prior relevant experience or Master’s with 10 - 13 years of prior relevant experience or if no degree, additional related work experience can be substituted . \n\nProficiency with Microsoft Office. \n\n10+ years of cumulative exper...",
+      "excerpt": "Overview Bring GIS to life for our customers. As a Senior Solution Engineer on Esri’s AEC team, you’ll guide strategic customers through complex technical challenges and help shape solutions that connect ArcGIS to their...",
+      "description": "Overview \n\nBring GIS to life for our customers. As a Senior Solution Engineer on Esri’s AEC team, you’ll guide strategic customers through complex technical challenges and help shape solutions that connect ArcGIS to their enterprise priorities. Partner with Account Managers and teams across Esri to design solutions for mission-critical work and turn technical possibilities into meaningful outcomes. \n\nListen to understand using advanced problem-solving and technical expertise to uncover needs and show how GIS reveals patterns, trends, and insights. Advocate for customers, coach others, and use customer insight to influence solutions and how Esri technology evolves. At Esri, curiosity is celebrated, and a growth mindset is the standard. \n\nResponsibilities \n\nBuild relationships. Partner with the account team to present, demonstrate, and support the sale of Esri software and solutions. Build trusted relationships with enterprise technical decision-makers, lead technical meetings, and help develop and execute sales strategies for complex customer opportunities. \n\n Be an expert. Serve as a technical leader in Esri technology and the AEC industries. Be a technical visionary for your customers, anticipating their needs and the technology trends that may impact them. Apply your knowledge of customer workflows, systems, and architecture to develop complex solutions, and share your expertise to coach others. \n\n Solve problems. Proactively craft and propose solutions that demonstrate the business value of GIS and address critical challenges for large, complex customers. Lead solution strategies that connect ArcGIS with enterprise data, systems, workflows, architecture, and integrations; anticipate risks, evaluate options, and guide implementation. \n\n Tell our story . Design and deliver complex ArcGIS demonstrations for technical, non-technical, and executive audiences, connecting technology to customer outcomes. Provide configuration guidance, share best practices, and represent Esri at major conferences and executive engagements. \n\nRequirements \n\n5+ years of hands-on experience with Esri technology, including creating maps, performing spatial analysis, and configuring web applications \n\n3+ years of experience in technical consulting, solution engineering, or a related technical role designing and delivering technology solutions for complex environments across AEC, environmental consulting, or related industries \n\nUnderstanding of ArcGIS architecture and infrastructure across cloud and on-premises environments, including deployment, configuration, and troubleshootin...",
       "matchScore": 65,
       "matchTier": "strong",
       "matchReasons": [
@@ -2426,79 +2050,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "fl_40852163",
-      "title": "GIS Zoning Map Analysis -- 2",
-      "company": "Freelancer.com Client",
-      "companyLogo": "",
-      "location": "Worldwide (Remote Freelance)",
-      "url": "https://www.freelancer.com/projects/geographical-information-system/GIS-Zoning-Map-Analysis-40852163",
-      "sourceId": "freelancer",
-      "sourceName": "Freelancer.com",
-      "postedAt": "2026-12-05T19:47:40Z",
-      "workType": "freelance",
-      "remoteScope": "anywhere",
-      "regionCategory": "remote_anywhere",
-      "isEsriDirect": false,
-      "isEsriStack": false,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "USD 250 - 750 fixed",
-      "tags": [
-        "Cartography & Maps",
-        "Geospatial",
-        "Dthreejs",
-        "Data Science"
-      ],
-      "excerpt": "I need a detailed analysis of a GIS zoning map for a specific neighborhood or district. The analysis should provide a comprehensive summary of zoning categories. Requirements: - Summary of zoning categories, their land areas, and...",
-      "description": "I need a detailed analysis of a GIS zoning map for a specific neighborhood or district. The analysis should provide a comprehensive summary of zoning categories.\n\nRequirements:\n- Summary of zoning categories, their land areas, and percentage of the neighborhood\n- Include number of separate zoning areas for each category\n\nIdeal Skills and Experience:\n- Proficiency in GIS software\n- Experience with zoning analysis and land use studies\n- Strong analytical and reporting skills",
-      "matchScore": 65,
-      "matchTier": "strong",
-      "matchReasons": [
-        "Geospatial / GIS Stack (+20)",
-        "Geospatial Title (+11)",
-        "Work From Anywhere (+23)",
-        "Freelance Gig (+7)",
-        "Fresh (<7d) (+4)"
-      ]
-    },
-    {
-      "id": "fl_40852162",
-      "title": "GIS Zoning Map Analysis",
-      "company": "Freelancer.com Client",
-      "companyLogo": "",
-      "location": "Worldwide (Remote Freelance)",
-      "url": "https://www.freelancer.com/projects/geographical-information-system/GIS-Zoning-Map-Analysis",
-      "sourceId": "freelancer",
-      "sourceName": "Freelancer.com",
-      "postedAt": "2026-12-05T19:47:38Z",
-      "workType": "freelance",
-      "remoteScope": "anywhere",
-      "regionCategory": "remote_anywhere",
-      "isEsriDirect": false,
-      "isEsriStack": false,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "USD 250 - 750 fixed",
-      "tags": [
-        "Cartography & Maps",
-        "Geospatial",
-        "Dthreejs",
-        "Data Science"
-      ],
-      "excerpt": "I need a detailed analysis of a GIS zoning map for a specific neighborhood or district. The analysis should provide a comprehensive summary of zoning categories. Requirements: - Summary of zoning categories, their land areas, and...",
-      "description": "I need a detailed analysis of a GIS zoning map for a specific neighborhood or district. The analysis should provide a comprehensive summary of zoning categories.\n\nRequirements:\n- Summary of zoning categories, their land areas, and percentage of the neighborhood\n- Include number of separate zoning areas for each category\n\nIdeal Skills and Experience:\n- Proficiency in GIS software\n- Experience with zoning analysis and land use studies\n- Strong analytical and reporting skills",
-      "matchScore": 65,
-      "matchTier": "strong",
-      "matchReasons": [
-        "Geospatial / GIS Stack (+20)",
-        "Geospatial Title (+11)",
-        "Work From Anywhere (+23)",
-        "Freelance Gig (+7)",
-        "Fresh (<7d) (+4)"
-      ]
-    },
-    {
-      "id": "him_1519009657",
+      "id": "him_1756678278",
       "title": "Data Engineer / GIS Specialist – Ecological Data Visualization (5166)",
       "company": "Bennett Aerospace",
       "companyLogo": "https://cdn-images.himalayas.app/tdv6sxri4g37burqjxqne2ks2hiv",
@@ -2530,7 +2082,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_420258095",
+      "id": "him_498845018",
       "title": "Municipal Asset Management Systems Consultant (Cityworks/Maximo)",
       "company": "AlphaHire",
       "companyLogo": "https://cdn-images.himalayas.app/bylbz0l66jky8y6z9rp3z98m8syp",
@@ -2562,12 +2114,12 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5219783007",
+      "id": "esri_5219782007",
       "title": "Senior System Engineer – ArcGIS (Mission-Focused)",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Vienna, Virginia, United States / St. Louis, MO - Globe / Redlands, CA",
-      "url": "https://www.esri.com/careers/5219783007?gh_jid=5219783007",
+      "location": "St. Louis, MO - Globe / Vienna, Virginia, United States / Redlands, CA",
+      "url": "https://www.esri.com/careers/5219782007?gh_jid=5219782007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-30T13:43:20Z",
@@ -2586,7 +2138,7 @@ window.__PRELOADED_JOBS__ = {
         "Esri Direct"
       ],
       "excerpt": "Overview Join Esri`s Professional Services team and lead the design and delivery of mission critical ArcGIS deployments supporting Defense and Intelligence operations. As a Senior System Engineer, you will architect and optimize...",
-      "description": "Overview \n\nJoin Esri`s Professional Services team and lead the design and delivery of mission critical ArcGIS deployments supporting Defense and Intelligence operations. \n\nAs a Senior System Engineer, you will architect and optimize enterprise scale geospatial systems across complex, secure environments. You will guide customers on deployment strategies, high availability architectures, system performance, and integration across cloud, on-premises, and hybrid infrastructures. \n\nYou will act as a trusted technical leader, solving complex system challenges, influencing architecture decisions, and ensuring ArcGIS platforms are scalable, resilient, and aligned to mission needs.&nbsp; \n\nThis role combines deep hands-on system engineering with technical leadership in environments where performance, security, and mission impact are critical.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Washington, DC area for this position.&nbsp; \n\n Responsibilities \n\nDeploy and configure complex ArcGIS in a wide variety of environments across operation systems, cloud providers, security architectures, customer types and organizations, to meet the customer's service level agreement \n\nPlan and execute the migration of content from one ArcGIS deployment to another, encompassing different architectures, deployment strategies and software components \n\nTroubleshoot advanced ArcGIS deployments, providing guidance for platform components such as storage, networking and security \n\nWork closely with customers and partners to identify, design, and certify key GIS workflows for the ArcGIS platform \n\nCollaborate internally to help customer organizations align their technical objectives and business goals with Esri's technology platform \n\nRequirements \n\n12+ years of professional experience in a similar position supporting similar responsibilities \n\nExperience designing, implementing and/or administrating enterprise ArcGIS or other comparable IT systems (desktop, server and online) \n\nBroad system administration experience on Windows and/or Linux \n\nWorking knowledge of at least one scripting or programming language (such as Python, PowerShell, Javascript, C#) \n\nFamiliarity with network concepts and topics (such as domains, directories, DNS, HTTPS, firewalls, proxies, load-balancing) \n\nExperience with at least one RDBMS, including SQL query writing (such as SQL Server, Oracle, PostgreSQL) \n\nUS citizenship with Active or Current (within 2 years of active) Top Secret Security Clearance with SCI eligibility \n\nBachelor's degree in Computer Science...",
+      "description": "Overview \n\nJoin Esri`s Professional Services team and lead the design and delivery of mission critical ArcGIS deployments supporting Defense and Intelligence operations. \n\nAs a Senior System Engineer, you will architect and optimize enterprise scale geospatial systems across complex, secure environments. You will guide customers on deployment strategies, high availability architectures, system performance, and integration across cloud, on-premises, and hybrid infrastructures. \n\nYou will act as a trusted technical leader, solving complex system challenges, influencing architecture decisions, and ensuring ArcGIS platforms are scalable, resilient, and aligned to mission needs.&nbsp; \n\nThis role combines deep hands-on system engineering with technical leadership in environments where performance, security, and mission impact are critical.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the St. Louis, MO area for this position.&nbsp; \n\n Responsibilities \n\nDeploy and configure complex ArcGIS in a wide variety of environments across operation systems, cloud providers, security architectures, customer types and organizations, to meet the customer's service level agreement \n\nPlan and execute the migration of content from one ArcGIS deployment to another, encompassing different architectures, deployment strategies and software components \n\nTroubleshoot advanced ArcGIS deployments, providing guidance for platform components such as storage, networking and security \n\nWork closely with customers and partners to identify, design, and certify key GIS workflows for the ArcGIS platform \n\nCollaborate internally to help customer organizations align their technical objectives and business goals with Esri's technology platform \n\nRequirements \n\n12+ years of professional experience in a similar position supporting similar responsibilities \n\nExperience designing, implementing and/or administrating enterprise ArcGIS or other comparable IT systems (desktop, server and online) \n\nBroad system administration experience on Windows and/or Linux \n\nWorking knowledge of at least one scripting or programming language (such as Python, PowerShell, Javascript, C#) \n\nFamiliarity with network concepts and topics (such as domains, directories, DNS, HTTPS, firewalls, proxies, load-balancing) \n\nExperience with at least one RDBMS, including SQL query writing (such as SQL Server, Oracle, PostgreSQL) \n\nUS citizenship with Active or Current (within 2 years of active) Top Secret Security Clearance with SCI eligibility \n\nBachelor's degree in Computer Science,...",
       "matchScore": 65,
       "matchTier": "strong",
       "matchReasons": [
@@ -2597,7 +2149,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_152373471",
+      "id": "him_1693625309",
       "title": "Jr. Geospatial Research Analyst",
       "company": "SOSi",
       "companyLogo": "",
@@ -2630,6 +2182,79 @@ window.__PRELOADED_JOBS__ = {
         "E2E Admin Workflows (+6)",
         "Geospatial Title (+11)",
         "Remote (Region-Specific) (+13)"
+      ]
+    },
+    {
+      "id": "esri_5264798007",
+      "title": "Software Development Engineer (Build & DevOps)",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "New Delhi, Delhi, India",
+      "url": "https://www.esri.com/careers/5264798007?gh_jid=5264798007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "Enterprise GeoDB / SDE",
+        "ArcPy / Python",
+        "Kubernetes / Cloud",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Esri is the world leader in geographic information systems (GIS) and the developer of ArcGIS, the leading mapping and analytics platform used by organizations worldwide. Our teams build highly scalable, secure, and...",
+      "description": "Overview \n\nEsri is the world leader in geographic information systems (GIS) and the developer of ArcGIS, the leading mapping and analytics platform used by organizations worldwide. Our teams build highly scalable, secure, and reliable ArcGIS Enterprise capabilities for on-premises and cloud environments. \n\nAs a Build and DevOps Engineer, you will help design, automate, and maintain the systems that build, test, package, deploy, and operate ArcGIS Enterprise software. You will work closely with software developers, product engineers, release engineers to improve build reliability, release velocity, system stability, and operational excellence across global development environments. \n\n Responsibilities \n\nDesign, develop, and maintain reliable build, packaging, and release automation for ArcGIS Enterprise \n\nAutomate software delivery, infrastructure provisioning, configuration management, and environment lifecycle operations \n\nDevelop automation using Python, PowerShell, Shell, or other scripting languages \n\nManage build artifacts, dependencies, versioning, configuration, and release metadata across development and delivery pipelines \n\nCollaborate with development and QA teams to improve application testability, build performance, and release readiness \n\nMonitor pipeline health, infrastructure stability, system performance, and deployment outcomes \n\nInvestigate and resolve build, deployment, infrastructure, and environment-related issues \n\nCommunicate effectively with distributed teams and help drive alignment across engineering, release, and IT organizations \n\nRequirements \n\n2+ years of experience in build engineering, DevOps, release engineering, system administration, or a related field \n\nExperience developing and maintaining CI/CD pipelines and software delivery automation using Jenkins and/or GitHub Actions \n\nProficiency with Python, PowerShell, Shell or another scripting language \n\nHands-on experience with Docker and Kubernetes or similar container orchestration technologies \n\nUnderstanding of software build, packaging, deployment, and release processes \n\nExperience troubleshooting complex software, infrastructure, and automation issues \n\nFundamental understanding of REST APIs, networking, and distributed systems \n\nAbility to work effectively with cross-functional and geographically distributed teams \n\nBachelor’s degree in computer science, information technology, engineering, or a related field \n\nRecommended Qualifications \n\nExperience designing infrastructure-as-code solutions using Terraform, CloudFormation \n\nExperience with configuration-managemen...",
+      "matchScore": 64,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+9)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5033525007",
+      "title": "Product Test Engineer II - Geodatabase",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5033525007?gh_jid=5033525007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "Portal / Server",
+        "Enterprise GeoDB / SDE",
+        "ArcGIS Pro / AGOL",
+        "Utility Network / Parcel",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Are you a geographer, GIS/data analyst, engineer or computer scientist who has a passion for building high-quality commercial software? We are looking for individuals with a dedication to quality and software engineering...",
+      "description": "Overview \n\nAre you a geographer, GIS/data analyst, engineer or computer scientist who has a passion for building high-quality commercial software? We are looking for individuals with a dedication to quality and software engineering to join our team and help advance Esri's cutting-edge ArcGIS software. \n\nYour work will involve discovering innovative ways to improve the products we deliver to our customers worldwide, finding ways to stress our code and build, automate and maintain test scenarios. \n\nThis challenging opportunity allows you to leverage your skills to design and build innovative automated tests. You will work with a diverse group of engineers and developers to implement creative solutions to complex quality assurance problems. You will also learn best practices from individuals that have decades of combined experience building ArcGIS, a premiere GIS platform. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nWork with a team of dedicated software engineers and product engineers to design and author test cases \n\nCollaborate with software engineers, product engineers, and other stakeholders to test ArcGIS Pro and ArcGIS Enterprise functionality related to Data Management including Geodatabase, Enterprise Databases and Data Store, as well as data management services such as: Utility Network service; Feature service; Network Diagram service; Version Management service; Geodata service; WFS service, and more \n\nParticipate in assessing product quality and release readiness \n\nIdentify and troubleshoot the causes of product issues and limitations \n\nLearn existing product technologies and troubleshoot production issues in current and past software platform versions \n\nTest software components and their functionality through the user interface and provide usable, informative feedback on user experience \n\nDocument software issues found during testing; reproduce bugs and work closely with Software Development Engineers to resolve these issues \n\nDesign and execute test strategies and test cases for functional requirements \n\nMonitor and analyze test results; collaborate across teams to ensure software quality and release readiness \n\nReduce manual testing efforts by building and maintaining automated test scripts using tools like Selenium, Appium or SilkTest \n\nDevelop and maintain ways to share test results and status to the wider team \n\nDevelop coding samples using public ArcGIS SDKs \n\nRequirements \n\n2+ years of software testing experience \n\nExperience using an...",
+      "matchScore": 64,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+9)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
       ]
     },
     {
@@ -2701,7 +2326,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1120568941",
+      "id": "him_27925597",
       "title": "Systems Administrator 3",
       "company": "NANOSOFT CONSULTING TALENT PAGE",
       "companyLogo": "https://cdn-images.himalayas.app/imh6qzs6ea5hw3u2smk6qn29hthe",
@@ -2735,15 +2360,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5291772007",
+      "id": "esri_5291841007",
       "title": "Sr. Web Developer - AEC Integration",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Redlands, CA / Ottawa, CA",
-      "url": "https://www.esri.com/careers/5291772007?gh_jid=5291772007",
+      "location": "Ottawa, CA / Redlands, CA",
+      "url": "https://www.esri.com/careers/5291841007?gh_jid=5291841007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-11-17T21:10:21Z",
+      "postedAt": "2026-11-17T21:12:05Z",
       "workType": "full_time",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -2760,7 +2385,7 @@ window.__PRELOADED_JOBS__ = {
         "Esri Direct"
       ],
       "excerpt": "Overview AEC firms and infrastructure owner/operators increasingly demand seamless integration between GIS data and BIM models to improve all aspects of asset design, construction, and operation. The global demand for housing and...",
-      "description": "Overview \n\nAEC firms and infrastructure owner/operators increasingly demand seamless integration between GIS data and BIM models to improve all aspects of asset design, construction, and operation. The global demand for housing and the need for roads, energy, and water to support them requires innovative workflows that help owners, engineers, planners, and stakeholders collaborate. Esri is working in partnership with Autodesk and other firms to help our customers design, build, and operate the sustainable infrastructure of the future more rapidly, at lower cost, and in compliance with complex regulatory landscapes.&nbsp; \n\nProviding this integration requires innovative software engineering to ensure reliable, secure, seamless, and scalable access to this information in ways that are user- and industry-focused while adapting to evolving global standards for BIM and GIS, such as IFC, 3D Tiles, and Esri i3s. In this role, you will be the crucial resource in the design and implementation of this integration. Join us in helping define the future of GIS-AEC integration in collaboration with the product owner, product engineers, and software engineering peers on a multi-disciplinary team. \n\nLearn more about what the team is working on: ArcGIS GeoBIM \n\n Responsibilities \n\nDesign and implement:\n\nIntegration between the ArcGIS geospatial cloud and cloud-based BIM systems such as Autodesk Docs, Autodesk Platform Services, Autodesk Forma, and other information systems \n\nPublic and internal RESTful APIs to integrate the above platforms \n\nTypescript components and widgets compatible with ArcGIS Experience Builder \n\nGeoprocessing tools to automate the linking and data migration of BIM data to ArcGIS \n\nCommunicate with industry developers on best practices for extending ArcGIS to the AEC and BIM industries \n\nDesign real-time and batch data pipelines for synchronizing versioned BIM data with GIS \n\nConstruct complex micro-service pipelines for large BIM datasets&nbsp; \n\nRequirements \n\n5+ years of software product development experience \n\nDemonstrated experience developing cloud infrastructure, backend services, and data pipelines \n\nExceptional understanding at least two of the following languages and tools: TypeScript, JavaScript, NodeJS, Bootstrap, React, Angular, and other responsive web frameworks or extensive experience with C++, .NET and/or Python \n\nKnowledge of Agile software engineering processes and proficiency with git \n\nExcellent problem-solving and debugging skills \n\nBachelor's degree in computer science or computer engineering, or related field&nbsp; \n\nRecomme...",
+      "description": "Overview \n\nAEC firms and infrastructure owner/operators increasingly demand seamless integration between GIS data and BIM models to improve all aspects of asset design, construction, and operation. The global demand for housing and the need for roads, energy, and water to support them requires innovative workflows that help owners, engineers, planners, and stakeholders collaborate. Esri is working in partnership with Autodesk and other firms to help our customers design, build, and operate the sustainable infrastructure of the future more rapidly, at lower cost, and in compliance with complex regulatory landscapes. \n\nProviding this integration requires innovative software engineering to ensure reliable, secure, seamless, and scalable access to this information in ways that are user- and industry-focused while adapting to evolving global standards for BIM and GIS, such as IFC, 3D Tiles, and Esri i3s. In this role, you will be the crucial resource in the design and implementation of this integration. Join us in helping define the future of GIS-AEC integration in collaboration with the product owner, product engineers, and software engineering peers on a multi-disciplinary team. \n\nLearn more about what the team is working on: ArcGIS GeoBIM \n\n Responsibilities \n\nDesign and implement:\n\nIntegration between the ArcGIS geospatial cloud and cloud-based BIM systems such as Autodesk Docs, Autodesk Platform Services, Autodesk Forma, and other information systems \n\nPublic and internal RESTful APIs to integrate the above platforms \n\nTypescript components and widgets compatible with ArcGIS Experience Builder \n\nGeoprocessing tools to automate the linking and data migration of BIM data to ArcGIS \n\nCommunicate with industry developers on best practices for extending ArcGIS to the AEC and BIM industries \n\nDesign real-time and batch data pipelines for synchronizing versioned BIM data with GIS \n\nConstruct complex micro-service pipelines for large BIM datasets \n\nRequirements \n\n5+ years of software product development experience \n\nDemonstrated experience developing cloud infrastructure, backend services, and data pipelines \n\nExceptional understanding at least two of the following languages and tools: TypeScript, JavaScript, NodeJS, Bootstrap, React, Angular, and other responsive web frameworks or extensive experience with C++, .NET and/or Python \n\nKnowledge of Agile software engineering processes and proficiency with git. \n\nExcellent problem-solving and debugging skills \n\nBachelor's degree in computer science or computer engineering, or related field \n\nRecommended Qualificatio...",
       "matchScore": 63,
       "matchTier": "strong",
       "matchReasons": [
@@ -2838,12 +2463,12 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5095108007",
-      "title": "Consultant - Natural Resources",
+      "id": "esri_5156819007",
+      "title": "Solution Architect- ArcGIS",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Vienna, Virginia, United States / Redlands, CA",
-      "url": "https://www.esri.com/careers/5095108007?gh_jid=5095108007",
+      "location": "St. Louis, MO - Globe / Vienna, Virginia, United States / Redlands, CA",
+      "url": "https://www.esri.com/careers/5156819007?gh_jid=5156819007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -2857,56 +2482,53 @@ window.__PRELOADED_JOBS__ = {
       "salary": "",
       "tags": [
         "ArcGIS Enterprise",
-        "ArcGIS Pro / AGOL",
         "Esri Direct"
       ],
-      "excerpt": "Overview Work with us as we enable organizations to make meaningful decisions by leveraging location intelligence. The people you will support work across many industries, including governments (state, regional, and local...",
-      "description": "Overview \n\nWork with us as we enable organizations to make meaningful decisions by leveraging location intelligence. The people you will support work across many industries, including governments (state, regional, and local communities), NGO groups, private consultancies, environmental engineering, utilities, commercial, and others. Your work will empower people to make meaningful decision by leveraging location intelligence as it relates to environmental management, natural resources, land-use planning, and geo-design. The team you will work with is collaborative and forward leaning. They are problem solvers, listeners, facilitators, guides, and trusted advisors to thousands of ArcGIS users making a difference. We will benefit from the experience of working together as part of an extensive network of industry and technology experts.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position.&nbsp; \n\n Responsibilities \n\nHelp clients translate real-world needs into practical, state-of-the-art solutions \n\nRecommend relevant strategies, architectures, and solutions for customer requirements and work with customers to prepare implementations, change management, and migration activities \n\nManage projects and support customers throughout the entire project life-cycle, including requirements, analysis, design, build, and implementation \n\nLead the scope, cost, schedule, and contractual deliverables through planning, tracking, quality assurance, change control, and risk management \n\nEstablish, develop, and expand relationships with customers, partners, and distributors \n\nWork with our marketing and sales teams to develop business into new markets \n\nRequirements \n\n5+ years of experience supporting the design, implementation, and administration of enterprise geospatial technology (ArcGIS Online, ArcGIS Pro, ArcGIS Enterprise, and/or ArcGIS Platform) \n\nAbility to clearly communicate technical ideas to technical peers, project managers, and customers \n\nDemonstrated ability to translate a customer’s business goals, objectives, and strategies into technical solutions \n\nProfessional experience winning new work in collaboration with sales and business development teams including proposal management experience preparing executive summaries, solution definition, scope of work, staffing, and pricing \n\nExperience leveraging Esri’s software capabilities including, mapping, field operations, spatial analysis and data science, 3D visualization and analytics, data management, and developer APIs \n\nEntreprene...",
+      "excerpt": "Overview As a Solution Architect, you will design, implement, and integrate advanced and mission critical ArcGIS deployments. You will partner directly with customers to share best practices on advanced ArcGIS Enterprise...",
+      "description": "Overview \n\nAs a Solution Architect, you will design, implement, and integrate advanced and mission critical ArcGIS deployments. You will partner directly with customers to share best practices on advanced ArcGIS Enterprise deployment architecture and integration topics. The team you will be on supports Defense and Intel clients. You will be part of a talented cross-functional team of dynamic and passionate staff to deliver capabilities that enable our customers to make a difference in communities around the world. You will be part of a team that influences lasting contributions for communities with the solutions you provide. \n\nThe Professional Services division at Esri is the consulting and implementation arm. We break ground in new markets, push the technology envelope and ultimately deliver transformational solutions to high profile clients worldwide. The Professional Services organization is comprised of nearly 1,000 talented business and technical professionals who strive every day to help our users be successful. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the St. Louis, MO area for this position.&nbsp; \n\n Responsibilities \n\nDesign and implement innovative and impactful ArcGIS platform-based strategies and solutions to meet unique and complex Professional Services customer requirements \n\nDefine business continuity for both on premise and cloud deployments following industry standards for security, governance, publication strategy and custom application architecture \n\nDefine best practices for deploying ArcGIS platform and design systems, including integration to non-Esri platforms, to meet business needs \n\nTranslate customer system requirements into software architecture and design specifications \n\nExercising excellent judgement, advise customers on innovative, effective, and creative solutions using Esri technology and content to help them make better decisions \n\nRecommend relevant strategies, architectures, and solutions and work with customers to prepare Esri software implementation and migration strategies \n\nWork closely and actively with Professional Services customers and partners to identify, design, and certify key GIS workflows for the ArcGIS enterprise platform and non-Esri platforms \n\nDevelop organizational level multi-year IT/GIS strategies to assist with technology change and budgetary planning \n\nAct as a mentor and provide guidance to colleagues with less experience and other technical staff \n\nAct as a lead, and empower the team by strategically leading all stages of the implementation process...",
       "matchScore": 63,
       "matchTier": "strong",
       "matchReasons": [
         "ArcGIS Enterprise Core (+40)",
-        "E2E Admin Workflows (+3)",
-        "Esri Direct Opening (+9)",
+        "E2E Admin Workflows (+6)",
+        "Geospatial Title (+11)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5167784007",
-      "title": "Sr. Product Engineer - Network Diagrams",
-      "company": "Esri",
+      "id": "him_1442217898",
+      "title": "GIS Specialist - Entry Level",
+      "company": "Xcellent Technology Solutions",
       "companyLogo": "",
-      "location": "Paris, FR",
-      "url": "https://www.esri.com/careers/5167784007?gh_jid=5167784007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
+      "location": "Remote (United States)",
+      "url": "https://himalayas.app/companies/xcellent-technology-solutions/jobs/gis-specialist-entry-level?utm_source=api",
+      "sourceId": "himalayas",
+      "sourceName": "Himalayas Remote",
+      "postedAt": "2026-12-05T20:34:14Z",
       "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": false,
       "isEsriStack": true,
       "isArcGISEnterprise": false,
       "isMiddleEast": false,
-      "salary": "",
+      "salary": "USD 38000 - 40000",
       "tags": [
-        "ArcPy / Python",
-        "Utility Network / Parcel",
-        "Esri Direct"
+        "ArcGIS Pro / AGOL",
+        "Imagery / Remote Sensing"
       ],
-      "excerpt": "Overview Join the Network Diagram team and help shape advanced network visualization and analysis capabilities across ArcGIS. We’re looking for a Senior Product Engineer who combines strong analytical skills, domain curiosity,...",
-      "description": "Overview \n\nJoin the Network Diagram team and help shape advanced network visualization and analysis capabilities across ArcGIS. We’re looking for a Senior Product Engineer who combines strong analytical skills, domain curiosity, and a passion for building high-quality, user-centered software. \n\nIn this role, you will play a key part in defining, validating, and communicating Network Diagram capabilities, with a strong focus on integration with Utility Network workflows. You will collaborate closely with development teams to refine requirements, influence product design, and ensure a seamless and effective user experience. You will also contribute to the quality of the product through thoughtful validation, exploratory testing, and real-world scenario analysis. \n\nThis is a highly collaborative role that blends product thinking, domain expertise, and hands-on investigation to deliver meaningful value to our users. \n\n Responsibilities \n\nBuild deep expertise in Network Diagrams and Utility Network workflows, contributing to product direction and design decisions \n\nCollaborate with engineering teams to refine requirements, scenarios, and expected system behavior \n\nUse domain knowledge and AI-assisted analysis to explore workflows, identify gaps, and improve user experience \n\nValidate capabilities through exploratory, scenario-based, and data-driven approaches grounded in real-world use cases \n\nApply sound testing practices and use scripting and AI-assisted techniques to improve coverage and efficiency \n\nIdentify, reproduce, and help resolve issues in collaboration with development teams \n\nInvestigate customer-reported issues using real workflows and AI-assisted analysis to accelerate understanding and resolution \n\nEvaluate product behavior using utility and network scenarios to drive meaningful improvements \n\nContribute to best practices that support successful customer adoption of Network Diagram capabilities \n\nCreate clear, high-quality documentation, guidance, and examples that support user success \n\nCommunicate complex technical concepts effectively across teams and to users \n\nLeverage AI-assisted tools to improve clarity, consistency, and efficiency in content and communication \n\nRequirements \n\n5+ years of experience in a GIS, software development, or related technical environment \n\nExperience with network visualization, diagrams, or schematics \n\nExperience with utility or telecommunications networks and their data models and workflows \n\nExperience with Python for scripting and automation&nbsp; \n\nStrong analytical and problem-solving skills, with the abi...",
-      "matchScore": 63,
+      "excerpt": "GIS Specialist (United States Geological Survey) Launch your career in the geospatial field by displaying your passion for the world around you in an interactive role that allows you to perform the hands-on geospatial science and...",
+      "description": "GIS Specialist (United States Geological Survey) \n\nLaunch your career in the geospatial field by displaying your passion for the world around you in an interactive role that allows you to perform the hands-on geospatial science and cartographic work that's involved in the continuous development of The National Map.\n\nAs a GIS Specialist, you will be joining XTS’s highly capable and collaborative Geospatial Technical Services team supporting the United States Geological Survey (USGS) and their Seamless 1 Meter (S1M) Digital Elevation Model development efforts. In this fully remote, entry-level role, you will be applying your strong knowledge of geospatial and cartographic concepts and data, receive professional hands-on experience with the ArcGIS software suite, and be an adaptable teammate in a collaborative work environment.\n\n Required Skills and Qualifications \n\n To be considered for this position, the desired candidate must demonstrate: \n\nBachelor’s degree in a related field and 0-2 years of relevant work experience \n\nKnowledge of GIS and cartographic concepts \n\nIncludes geospatial data, coordinate systems, spatial databases, geoprocessing, etc. \n\nIncludes scale, features, data integration, symbolization, etc. \n\nPrevious experience with LiDAR, global mapper, or ArcGIS Pro is not required, but is a plus \n\nAbility to interact effectively with a variety of technical staff both in person and remotely \n\nClear, concise, timely, and accurate communication and ability to work independently, meet deadlines, and produce quality deliverables \n\nAbility to be analytical and apply problem solving skills and use critical thinking skills \n Share your talents and expertise with our efforts of enhancing our National Map by applying today and send your resume directly to Alejandro Molina: \n\n XTS, we believe in taking care of our employees as much as we take care of our clients. As a veteran-owned company, we understand the importance of community, service, and fostering a culture where each team member can thrive. Our commitment to employee well-being is reflected in the comprehensive benefits and growth opportunities we offer. We offer tailored health care plans that fit your lifestyle, along with dental and vision coverage, paid time off (PTO), and a 401K with employer matching to secure your financial future. As we push forward in the rapidly evolving field of AI, XTS is committed to providing employees with tools and opportunities to stay ahead. We are proud to offer our GeoAI scholarship to help our employees further develop their skills and expertise in this cuttin...",
+      "matchScore": 62,
       "matchTier": "strong",
       "matchReasons": [
         "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+6)",
         "GIS Technical Role (+15)",
-        "Esri Direct Ecosystem (+8)"
+        "Remote (Region-Specific) (+13)"
       ]
     },
     {
-      "id": "him_1929212359",
+      "id": "him_1660522660",
       "title": "GIS Consultant",
       "company": "Net4s",
       "companyLogo": "https://cdn-images.himalayas.app/86755c8n1174v9gidc21hd7zsjo7",
@@ -2935,72 +2557,40 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5219780007",
-      "title": "Sr. Technical Consultant - Defense (ArcGIS)",
-      "company": "Esri",
+      "id": "him_517393512",
+      "title": "Senior Geospatial Engineer (Permanent AU Dayshift, Remote/WFH Philippines)",
+      "company": "Scale-X Solutions",
       "companyLogo": "",
-      "location": "Quantico Base, Virginia, United States",
-      "url": "https://www.esri.com/careers/5219780007?gh_jid=5219780007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview In this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new...",
-      "description": "Overview \n\nIn this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new implementation patterns. You will provide solutions and thought leadership while promoting the use of Esri technology to enable customer success and support its development and growth into new domains by working closely with industry experts throughout the company. \n\nThe contributions you make will support our Defense and Intel customers. The work you do will enable customers to make meaningful decisions by leveraging location intelligence. \n\nThe teams you will work with are collaborative and forward leaning. They are problem solvers, listeners, facilitators, guides, and trusted advisers to thousands of ArcGIS users making a difference. We will benefit from the experience of working together as part of an extensive network of industry and technology experts. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Quantico, VA area for this position. This position would be onsite with a customer at Quantico. \n\n Responsibilities \n\nWork closely with customers and partners to identify, design, and certify key GIS workflows for the ArcGIS platform \n\nProvide platform configuration guidance and best practices to customers regarding innovative solutions using Esri technology and content to help them make better decisions \n\nIdentify the value of location within customer workflows and drive substantial return on their investment in Esri's enterprise platform and services \n\nDevelop and present complex GIS technical demonstrations to various levels of staff in a diverse range of customer organizations \n\nCollaborate with customer IT organizations to align their technical objectives and business goals with Esri's technology enterprise&nbsp; \n\nWork independently and as a team to execute project tasks, deliver services, and implement solutions \n\nGrow expertise in broad range of ArcGIS software components and business contexts \n\nRequirements \n\n8+ years of professional experience in a similar position, supporting similar responsibilities \n\nEagerness to work closely with customers to solve interesting problems \n\nProfessional experience designing, implementing, and/or administrating enterprise GIS solutions/systems that leverage the ArcGIS platform (desktop, server, and on-line) \n\nProven experience leveraging Esri's software capabilities including mapping, field operations, spatial analysis and data science, 3D v...",
-      "matchScore": 62,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5220679007",
-      "title": "Sr. Adobe Experience Platform (AEP) Engineer",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Remote Eligible, US",
-      "url": "https://www.esri.com/careers/5220679007?gh_jid=5220679007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
+      "location": "Remote (Philippines)",
+      "url": "https://himalayas.app/companies/scale-x-solutions/jobs/senior-geospatial-engineer-permanent-au-dayshift-remote-wfh-philippines?utm_source=api",
+      "sourceId": "himalayas",
+      "sourceName": "Himalayas Remote",
+      "postedAt": "2026-12-12T06:07:16Z",
       "workType": "full_time",
       "remoteScope": "regional",
       "regionCategory": "remote_regional",
-      "isEsriDirect": true,
-      "isEsriStack": true,
+      "isEsriDirect": false,
+      "isEsriStack": false,
       "isArcGISEnterprise": false,
       "isMiddleEast": false,
-      "salary": "",
+      "salary": "AUD 15 - 15",
       "tags": [
-        "ArcGIS JS / Web GIS",
-        "Esri Direct"
+        "Imagery / Remote Sensing"
       ],
-      "excerpt": "Overview We are seeking a highly skilled Adobe Experience Platform (AEP) Engineer to support, enhance, and scale our existing implementation of Adobe Experience Platform and Real-Time CDP. This role focuses on data collection...",
-      "description": "Overview \n\nWe are seeking a highly skilled Adobe Experience Platform (AEP) Engineer to support, enhance, and scale our existing implementation of Adobe Experience Platform and Real-Time CDP. \n\nThis role focuses on data collection architecture, platform optimization, data quality, and governance across our digital ecosystem. The ideal candidate brings strong hands-on experience with Adobe Experience Platform configuration and management, Customer Journey Analytics(B2B), Adobe Web SDK and Adobe Experience Platform Data Collection, and will play a key role in ensuring reliable data flow, accurate reporting, and scalable solutions. \n\nThis role will also collaborate closely across the broader Adobe Experience Cloud ecosystem, including Adobe Experience Manager, Adobe Journey Optimizer, and Adobe Marketo Engage to enable end-to-end customer data activation and insights. \n\n Responsibilities \n\nOwn and support enterprise implementations of Adobe Experience Platform and Real-Time CDP, ensuring scalability, stability, and performance \n\nDesign and manage end-to-end data collection architecture using Adobe Web SDK, Edge Network, and datastreams \n\nArchitect and govern XDM schemas, datasets, identity namespaces, and merge policies to ensure accurate profile stitching and audience qualification \n\nDevelop and maintain tagging solutions via Adobe Experience Platform Data Collection across multi-domain environments \n\nDevelop, troubleshoot and deploy Data Connections and Data Views in CJA \n\nMonitor, troubleshoot, and resolve data ingestion, identity, and cross-platform discrepancies (AEP, Analytics, CJA B2B, downstream systems) \n\nImplement data quality frameworks, validation processes, and Query Service-based checks \n\nDefine and enforce scalable, event-driven data layer standards (ACDL/EDDL) \n\nEnable audience segmentation and activation, and integrate datasets into Customer Journey Analytics for cross-channel insights \n\nImplement and manage consent and privacy frameworks (GDPR, CCPA), including integration with OneTrust \n\nPartner with stakeholders to translate business requirements into scalable technical solutions; support documentation, governance, and team enablement \n\nRequirements \n\n5+ years of experience in digital analytics implementation and data collection architecture \n\nStrong hands-on experience with:\n\nAdobe Experience Platform (AEP) \n\nAEP Data Collection (Adobe Launch) \n\nAdobe Web SDK \n\nExperience implementing or supporting Real-Time CDP solutions \n\nExperience working with Customer Journey Analytics (CJA) \n\nStrong proficiency in JavaScript, HTML, and CSS for web...",
-      "matchScore": 62,
+      "excerpt": "Category: Engineering Location: PERMANENT AU DAYSHIFT, REMOTE/WFH PHILIPPINESPOSITION TITLE: SENIOR GEOSPATIAL ENGINEER / LiDAR & REMOTE SENSING SPECIALIST Type: FULL TIME Rate: 15 AUD/HR POSITION PURPOSE The Commercial Manager...",
+      "description": "Category: Engineering \nLocation: \nPERMANENT AU DAYSHIFT, REMOTE/WFH PHILIPPINESPOSITION TITLE: SENIOR GEOSPATIAL ENGINEER / LiDAR & REMOTE SENSING SPECIALIST \nType: FULL TIME \nRate: 15 AUD/HR \nPOSITION PURPOSE \nThe Commercial Manager is responsible for leading the commercial function across the full project lifecycle — from bid strategy through to project close-out. This includes developing and implementing commercial strategies, managing post-contract commercial activities, delivering sound profit and loss results across the project portfolio, and coaching the commercial and project delivery teams to embed commercial disciplines at all levels of the business. \nABOUT THE ROLE \nWe are seeking a highly experienced Senior Geospatial Engineer / LiDAR & Remote Sensing Specialist to take full ownership of an Australian company's technical data processing and customer deliverables, while helping establish and develop its technical processing capabilities in the Philippines. \nThe successful candidate will be responsible for managing the entire geospatial data processing lifecycle, from raw drone-captured data through to final technical reports and customer deliverables. \nThis role requires a strong technical background in geospatial engineering, surveying, LiDAR, photogrammetry and remote sensing, particularly within mining, energy, infrastructure or industrial surveying environments. \nThe ideal candidate is technically proficient, detail-oriented, capable of working independently and passionate about leveraging emerging technologies, including AI and automation, to improve processing efficiency and accuracy. \nKEY RESPONSIBILITIES \n1. Geospatial Data Processing and Analysis \n\nProcess drone-captured LiDAR, thermal imagery and aerial imagery. \n\nProcess, classify and analyse point cloud datasets. \n\nDeliver GIS mapping, photogrammetry and 3D modelling outputs. \n\nPerform stockpile volume calculations, terrain modelling and change detection. \n\nProcess and analyse asset inspection data across mining, oil and gas, renewable energy and electricity networks. \n \n2. Customer Deliverables and Technical Reporting \n\nTake full ownership of technical deliverables, from raw drone data through to final customer reports. \n\nProduce high-quality technical reports, maps and data visualisations. \n\nWork closely with Australian field teams to ensure data accuracy, quality and timely delivery. \n\nEnsure geospatial outputs meet required technical and quality standards. \n \n3. Innovation and Technical Capability Building \n\nLeverage AI and emerging technologies to automate data processing work...",
+      "matchScore": 61,
       "matchTier": "strong",
       "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
+        "Geospatial / GIS Stack (+20)",
         "E2E Admin Workflows (+6)",
-        "Esri Direct Opening (+9)",
-        "Remote (Region-Specific) (+13)"
+        "GIS Technical Role (+15)",
+        "Remote (Region-Specific) (+13)",
+        "Fresh (<7d) (+4)"
       ]
     },
     {
-      "id": "him_1355655596",
+      "id": "him_1070722610",
       "title": "Technical Project Manager",
       "company": "VertiGIS GmbH",
       "companyLogo": "https://cdn-images.himalayas.app/f95c3hctal2s1cs1hgp76ee8rm26",
@@ -3031,7 +2621,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_137725177",
+      "id": "him_1315929586",
       "title": "Copy of Geospatial Research & Analysis Experts",
       "company": "Lifted (an Upwork Company)",
       "companyLogo": "",
@@ -3064,7 +2654,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_2030189787",
+      "id": "him_1537119037",
       "title": "Geospatial Research & Analysis Experts",
       "company": "Lifted (an Upwork Company)",
       "companyLogo": "",
@@ -3162,7 +2752,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_208513377",
+      "id": "him_2069566620",
       "title": "Esri Ireland Future Job Opportunities - GIS Contractor",
       "company": "Helyx",
       "companyLogo": "https://cdn-images.himalayas.app/o5umhnqcksfsft39yk1w3jsqr135",
@@ -3223,7 +2813,280 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_985818336",
+      "id": "esri_5204409007",
+      "title": "Product Test Engineer II - Feature Server",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5204409007?gh_jid=5204409007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcGIS Pro / AGOL",
+        "ArcPy / Python",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Are you a geographer, GIS/data analyst, engineer or computer scientist who has a passion for building high-quality commercial software? We are looking for individuals with a dedication to quality and software engineering...",
+      "description": "Overview \n\nAre you a geographer, GIS/data analyst, engineer or computer scientist who has a passion for building high-quality commercial software? We are looking for individuals with a dedication to quality and software engineering to join our team and help advance Esri's cutting-edge ArcGIS software. \n\nYour work will involve discovering innovative ways to improve the products we deliver to our customers worldwide, finding ways to stress our code and build, automate and maintain test scenarios. \n\nThis challenging opportunity allows you to leverage your skills to design and build innovative automated tests. You will work with a diverse group of engineers and developers to implement creative solutions to complex quality assurance problems. You will also learn best practices from individuals that have decades of combined experience building ArcGIS, a premiere GIS platform. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nWork with a team of dedicated software engineers and product engineers to design and author test cases \n\nParticipate in assessing product quality and release readiness \n\nIdentify and troubleshoot the causes of product issues and limitations \n\nLearn existing product technologies and troubleshoot production issues in current and past software platform versions \n\nTest software components and their functionality through the user interface and provide usable, informative feedback on user experience \n\nDocument software issues found during testing; reproduce bugs and work closely with Software Development Engineers to resolve these issues \n\nDesign and execute test strategies and test cases for functional requirements \n\nMonitor and analyze test results; collaborate across teams to ensure software quality and release readiness \n\nReduce manual testing efforts by building and maintaining automated test scripts using tools like Selenium, Appium or SilkTest \n\nDevelop and maintain ways to share test results and status to the wider team \n\nDevelop coding samples using public ArcGIS SDKs \n\nRequirements \n\n2+ years of software testing experience \n\nExperience using an application development language, such as C#, Java or Python \n\nStrong analytical and problem-solving skills \n\nA self-motivated team player with an interest in continuous learning and building software products \n\nBachelor’s degree in computer science, engineering, geography, GIS, mathematics, or related field \n\nRecommended Qualifications \n\nFamiliarity with ArcGIS Pro, ArcGIS Enterprise, and ArcGIS p...",
+      "matchScore": 61,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+6)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5251035007",
+      "title": "Support Analyst l-Infrastructure",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Charlotte, NC - Arboretum",
+      "url": "https://www.esri.com/careers/5251035007?gh_jid=5251035007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcGIS Pro / AGOL",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As a Support Analyst I, emphasizing your technical proficiency, you will delve into the fundamentals of Esri's robust Geographical Information Systems (GIS) platform and its intersections with vital IT principles like...",
+      "description": "Overview \n\nAs a Support Analyst I, emphasizing your technical proficiency, you will delve into the fundamentals of Esri's robust Geographical Information Systems (GIS) platform and its intersections with vital IT principles like networking, databases, cloud computing, and software issue resolution. Your proactive and resourceful approach will drive creative solutions to our customers' most complex challenges while thriving in a dynamic and collaborative setting. You will have the opportunity to aid our customers in utilizing the GIS platform effectively to further increase the benefits of location intelligence. Embark on a rewarding journey with Esri, where you'll be part of a team that delivers exceptional global technical support, guiding customers towards the effective and impactful usage of GIS. At Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. &nbsp; \n\n Responsibilities \n\nEmbrace innovative thinking . Provide high-quality technical support by responding in real-time to customer needs in cases submitted via email, chat, and/or phone interactions.  \n\n Empower our customers to be successful . Analyze customer issues to identify, understand, and articulate the core problem and potential solutions.  \n\n Become a technical expert . Stay current on new releases and learn multiple products to continuously expand the breadth of work supported within the Esri platform.  \n\n Fostering an environment of helpfulness and collaboration . Partner with team members to identify common patterns, align on the best path forward, and solve cases.   \n\n Understand our customers . Maintain comprehensive case documentation in our customer relationship management (CRM) system to better understand the mission and activities of our customers. &nbsp; \n\nRequirements \n\n1+ years of professional and customer service experience in a similar position, supporting similar responsibilities  \n\nAbility to learn the configuration, usage, and performance concepts of ArcGIS Online, ArcGIS Pro, and ArcGIS Enterprise to an industry context  \n\nExperience communicating with customers with varying technical aptitudes in GIS and information technology  \n\nKnowledge of information technology frameworks, including security, networking, installation, configuration, and performance  \n\nDemonstrated experience with SAML, such as Active Directory Federation Services (ADFS), Google Workspace, Okta, and Shibboleth  \n\nBe self-motivated, a proacti...",
+      "matchScore": 61,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+6)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5227152007",
+      "title": "Product Engineer I – ArcGIS Pro Sharing Team",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5227152007?gh_jid=5227152007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcGIS Pro / AGOL",
+        "ArcGIS JS / Web GIS",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As a Product Engineer on the ArcGIS Pro Sharing team, you will help shape how GIS professionals publish their work, collaborate with others, and bring authoritative content to ArcGIS Online, ArcGIS Enterprise, and...",
+      "description": "Overview \n\nAs a Product Engineer on the ArcGIS Pro Sharing team, you will help shape how GIS professionals publish their work, collaborate with others, and bring authoritative content to ArcGIS Online, ArcGIS Enterprise, and related apps. This role is a blend of product thinking, technical investigation, and hands-on validation. You will work closely with developers, product engineers, and other teams to understand real user workflows, explore edge cases, improve product quality, and help turn complex sharing scenarios into reliable, intuitive product capabilities. \n\nBring your interest in web GIS, product quality, and user-centered workflows to the ArcGIS Pro Sharing team! \n\n Responsibilities \n\nDesign, develop, and maintain automated tests for ArcGIS Pro sharing workflows, with a focus on product quality, regression coverage, and release readiness \n\nBuild test coverage for workflows that share GIS content to ArcGIS Online and ArcGIS Enterprise \n\nAnalyze customer scenarios and product requirements to identify expected behavior, edge cases, and areas where automated validation is needed \n\nInvestigate test failures and product issues, communicate findings clearly, and help drive defects to resolution \n\nWork with developers and product teams to refine sharing workflows and ensure new capabilities are testable, reliable, and ready for release \n\nSupport documentation, messaging, and user-facing workflows by validating behavior and helping clarify how users share GIS content successfully \n\nRequirements \n\n1+ years of related C# programming experience for automated test development \n\nExperience testing or troubleshooting software features in a collaborative development environment \n\nAbility to evaluate workflows from a user perspective and translate requirements into clear test plans and product feedback \n\nStrong problem-solving skills, attention to detail, and ability to investigate complex software behavior \n\nEffective written and verbal communication skills with the ability to work across engineering, design, documentation, and product teams \n\nBachelor’s degree in computer science, engineering, GIS, geography, or a related field \n\nRecommended Qualifications \n\nExperience with ArcGIS Pro, ArcGIS Online, ArcGIS Enterprise, or other GIS products \n\nFamiliarity with web GIS concepts, including web maps, services, REST APIs, or JSON \n\nExperience with automated testing frameworks, continuous integration systems, or software quality processes \n\nMaster’s degree in computer science, engineering, GIS, geography, or a related field \n\n#LI-EL1 \n\n#LI-Onsite \n\nTotal Rewards...",
+      "matchScore": 61,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5264456007",
+      "title": "Solution Architect – ArcGIS Enterprise | TS/SCI",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "St. Louis, MO - Globe / Redlands, CA / Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5264456007?gh_jid=5264456007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcPy / Python",
+        "ArcGIS JS / Web GIS",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Architect Technology that Supports Critical National Security Missions Join Esri`s Professional Services organization and lead the design of secure, scalable enterprise geospatial solutions for Defense and Intelligence...",
+      "description": "Overview \n\nArchitect Technology that Supports Critical National Security Missions \n\nJoin Esri`s Professional Services organization and lead the design of secure, scalable enterprise geospatial solutions for Defense and Intelligence customers. You`ll work directly with mission partners to translate complex operational requirements into enterprise architectures spanning ArcGIS, cloud and on-prem infrastructure, integrations, security, and data. \n\nYou`ll serve as a trusted technical advisor, helping customers make critical architecture decisions, modernize existing environments, and develop long-term technology strategies. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the St. Louis, MO area for this position.&nbsp; \n\n Responsibilities \n\nArchitect enterprise-scale ArcGIS solutions \n\nDesign cloud, on-premises and secure deployment architectures \n\nTranslate mission requirements into technical architecture \n\nDefine integration strategies across Esri and non-Esri systems \n\nGuide modernization and migration strategies \n\nDesign for security, resilience, scalability and performance \n\nAdvise customers on enterprise architecture strategy \n\nDevelop long-term technology and GIS roadmaps \n\nProvide technical leadership and mentorship \n\nRequirements \n\n8+ years of professional experience in GIS platform architecture and solution design \n\nExperience designing and integrating high-performance computing, cloud, and edge-native architecture \n\nKnowledge implementing zero trust, cross domain services, and securing classified networks \n\nProfessional experience architecting, implementing, and administrating enterprise IT-GIS solutions/systems that leverage the ArcGIS Enterprise platform (desktop, server, and online) \n\nDemonstrated experience in platform architecture, solution design, project envisioning, planning, developing and deployment \n\nExperience with Oracle; Microsoft SQL, and/or other RDBMS and Windows, Linux, and/or other server environments \n\nProgramming and scripting experience with Python, JavaScript, and/or HTML5 (modern web frameworks) \n\nKnowledge of integration of other enterprise systems (such as ERP, EAM, CRM, SCM) \n\nExperience with current technology implementation patterns including service-oriented architectures and cloud hybrid configurations \n\nAbility to clearly communicate technical ideas to customers, executives, other technical staff or non-technical staff \n\nUS Citizenship with Active or Current (within 2 years) Top Secret Security Clearance with SCI eligibility \n\nBachelor's degree in Computer Science, Mathematics, G...",
+      "matchScore": 61,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+9)",
+        "GIS Admin / Enterprise Title (+20)",
+        "US Clearance Restricted (-14)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5260740007",
+      "title": "Product Engineer II - Aviation Airports and Charting",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA / Denver, CO - Louisville",
+      "url": "https://www.esri.com/careers/5260740007?gh_jid=5260740007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcGIS Pro / AGOL",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview In this position, you will be actively involved in ensuring the usability, quality, and functionality of ArcGIS to support realistic workflows and use cases. You will work to identify and define customer requirements and...",
+      "description": "Overview \n\nIn this position, you will be actively involved in ensuring the usability, quality, and functionality of ArcGIS to support realistic workflows and use cases. You will work to identify and define customer requirements and build and release high quality software. \n\nThis team supports the ArcGIS Aviation product. You will be part of a talented cross-functional team of dynamic and passionate engineers to deliver capabilities that enable our customers to make a difference in communities around the world. You will be part of a team that influences lasting contributions for communities with the web and mobile applications you create. \n\nThe Professional Services division is the consulting and implementation arm of Esri. We break ground in new markets, push the technology envelope, and ultimately deliver transformational solutions to high profile clients worldwide. The Professional Services organization is comprised of nearly 1,000 talented business and technical professionals who strive every day to help our users be successful. \n\n Responsibilities \n\nContribute to product design, testing, documentation, and demonstration of new software capabilities \n\nResearch and analyze customer requests, industry standards, and specifications to help define requirements \n\nWork collaboratively with software developers to build well-designed, robust, and high-quality software \n\nRepresent Esri by providing best practices, user documentation, and technical assistance for the product \n\nWork and deliver results within given constraints of time and resources in our agile software development life-cycle \n\nCommunicate with clients and stakeholders to identify product needs and partner with product management and software development teams to build impactful products that deliver true value to our users \n\nRequirements \n\n2+ years of professional experience in a similar position supporting similar responsibilities \n\nProfessional experience supporting commercial software development \n\nDemonstrated professional experience developing, executing, and interpreting automated, functional, regression, and performance tests \n\nEnthusiasm for improving software capabilities for end users in real-world application \n\nBachelor's degree in Geographic Information Systems (GIS), geography, computer science, or STEM related field \n\nRecommended Qualifications \n\nExperience using monitoring tools in real-world scenarios \n\nExperience using ArcGIS Pro, ArcGIS Portal, ArcGIS Enterprise, and/or ArcGIS Online \n\nExperience with ArcGIS Aviation, aeronautical charting, airports, or similar products and ar...",
+      "matchScore": 61,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5260237007",
+      "title": "Consultant - Gas and Electric",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Vienna, Virginia, United States / Minneapolis, MN / Olympia, WA / Redlands, CA / Denver, CO - Louisville / Charlotte, NC - Arboretum",
+      "url": "https://www.esri.com/careers/5260237007?gh_jid=5260237007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "Utility Network / Parcel",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview In this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new...",
+      "description": "Overview \n\nIn this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new implementation patterns. You will provide solutions and thought leadership while promoting the use of Esri technology to enable customer success and support its development and growth into new domains by working closely with industry experts throughout the company. \n\nThis team supports our Utilities clients. You will be part of a talented cross-functional team of dynamic and passionate consultants and project managers to deliver solutions that enable our customers to make a difference in communities around the world. You will be part of a delivery team that implements critical technologies that improve quality, reliability and accessibility to data and geospatial capabilities. \n\nWorking alongside industry experts at Esri, you will help utilities modernize their geospatial infrastructure, improve data quality and accessibility, and expand the impact of GIS across their organizations. \n\nAs part of Esri’s Professional Services division, you will work on high-impact projects that enable customers to improve electric and gas transmission and distribution geo-enablement supporting improved asset management practices, operational efficiency, and service reliability for electric and gas utilities around the world. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Washington, DC area for this position. \n\n Responsibilities \n\nHelp clients translate complex electric and gas utility challenges into practical, state-of-the-art GIS solutions, with a strong emphasis on implementing ArcGIS Enterprise, ArcGIS Utility Network, and ArcGIS Solutions \n\nCollaborate with clients to prepare enterprise geospatial strategies, including multi-year implementation and migration roadmaps \n\nCollect, organize, and present client requirements, objectives, and business workflows—including asset management, field operations, and data management - to develop actionable ArcGIS Enterprise solutions \n\nAnalyze and interpret business and technical problems specific to electric and gas utilities, delivering practical, customer-focused solutions \n\nAdvise customers on enterprise GIS strategies and product selection, with a focus on ArcGIS Enterprise and Utility Network \n\nLead project management activities, including planning, execution, and delivery of electric and gas utilities GIS projects, ensuring alignment with client goals an...",
+      "matchScore": 61,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+6)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5245949007",
+      "title": "Technical Consultant – System Engineering Focus (Mission Focused)",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "St. Louis, MO - Globe / Redlands, CA / Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5245949007?gh_jid=5245949007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "Kubernetes / Cloud",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Join Esri's Professional Services team as a Technical Consultant focused on system engineering for ArcGIS Enterprise. In this role, you will work directly with customers to design, deploy, migrate, and support...",
+      "description": "Overview \n\nJoin Esri's Professional Services team as a Technical Consultant focused on system engineering for ArcGIS Enterprise. In this role, you will work directly with customers to design, deploy, migrate, and support enterprise-scale GIS systems, with an emphasis on advanced deployment strategies such as high availability, disaster recovery, and Kubernetes-based architectures. \n\nWorking alongside a team specializing in ArcGIS Enterprise, you will help customers navigate complex enterprise IT environments by applying system engineering practices across Windows, Linux, cloud, and containerized deployments. The work spans performance analysis, troubleshooting, and architecture evolution, supporting customers as their systems grow in scale, complexity, and criticality. \n\nThis position is ideal for someone with experience administering ArcGIS Enterprise who is motivated to deepen their expertise across multiple deployments patterns and enterprise technologies. You'll engage with areas such as cloud infrastructure, data storage, authentication, and information security while contributing to challenging, innovative work at the intersection of ArcGIS Enterprise and enterprise IT systems. \n\nEsri's ArcGIS platform provides powerful tools for mapping and spatial analysis, enabling organizations to better understand where things happen and how data, systems, and decisions are connected. Esri's Professional Services division plays a critical role in advancing the ArcGIS enterprise mapping and analytics platform by helping users succeed, expanding the influence of GIS, and continuously improving our technology.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the St. Louis, MO area for this position.&nbsp; \n\n Responsibilities \n\nParticipate in advanced Professional Services engagement types, including\n\nEnterprise migrations and architecture modernization efforts \n\nSystem challenge resolution and advanced troubleshooting \n\nSystem recovery confidence exercises and disaster recovery protection \n\nSystem proofs of concept for advanced ArcGIS Enterprise deployments \n\nAdvanced ArcGIS Enterprise and database upgrades and deployments \n\nWindows, Linux, and Kubernetes-based deployments \n\nApply working knowledge of technologies that complement ArcGIS Enterprise, including relational databases (RDBMS), NoSQL stores, object storage systems, SAN, NAS, and related enterprise data tier components \n\nApply understanding of server-side servicing stack models, enterprise authentication methods (native credentials, domain-based authentication,...",
+      "matchScore": 61,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+6)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5222666007",
+      "title": "Product Engineer I - ArcGIS Workflow Manager",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5222666007?gh_jid=5222666007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcGIS Pro / AGOL",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview In this position, you will be actively involved in ensuring the usability, quality, and functionality of ArcGIS to support realistic workflows and use cases. You will work to identify and define customer requirements and...",
+      "description": "Overview \n\nIn this position, you will be actively involved in ensuring the usability, quality, and functionality of ArcGIS to support realistic workflows and use cases. You will work to identify and define customer requirements and build and release high quality software. \n\nThis team supports the ArcGIS Workflow Manager product. You will be part of a talented cross-functional team of dynamic and passionate engineers to deliver capabilities that enable our customers to make a difference in communities around the world. You will be part of a team that influences lasting contributions for communities through desktop, web, and mobile applications. \n\nArcGIS Workflow Manager is our premiere solution for scalable work and productivity tools across the Esri product suite. We empower organizations to centralize their business processes and automate manual tasks in GIS and non-GIS work to save time and increase production efficiency. \n\nThe Professional Services division is the consulting and implementation arm of Esri. We break ground in new markets, push the technology envelope, and ultimately deliver transformational solutions to high profile clients worldwide. The Professional Services organization is comprised of nearly 1,000 talented business and technical professionals who strive every day to help our users be successful. \n\n Responsibilities \n\nAdvocate for users of the product, using your problem-solving skills to address user needs and improve software&nbsp;quality \n\nAssist in evaluating and prioritizing tasks and features \n\nContribute to our next generation product in design, testing, documentation, and demonstrations of software capabilities \n\nWork collaboratively with software developers to identify and troubleshoot the causes of product issues and limitations \n\nProvide technical assistance for the product \n\nProvide creative, logical, and practical solutions within given constraints of time and resources \n\nRequirements \n\n1+ years of experience supporting commercial software development \n\nEntrepreneurial attitude and willingness to learn \n\nYou thrive in a dynamic cross-functional team environment \n\nEnthusiasm for improving software capabilities for end users in real-world application \n\nBachelor’s degree in computer science, computer engineering, GIS, mathematics, or related field \n\nRecommended Qualifications \n\nMaster’s degree in computer science, computer engineering, GIS, mathematics, or related field \n\nExperience using ArcGIS Workflow Manager, ArcGIS Pro, or ArcGIS Enterprise \n\nExperience with complex data sets within an enterprise-level environment, in...",
+      "matchScore": 61,
+      "matchTier": "strong",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "him_613864181",
       "title": "IT Support Specialist 1",
       "company": "NANOSOFT CONSULTING TALENT PAGE",
       "companyLogo": "https://cdn-images.himalayas.app/imh6qzs6ea5hw3u2smk6qn29hthe",
@@ -3254,40 +3117,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5322195007",
-      "title": "Sr. GIS Solution Engineer - AEC",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Charlotte, NC - Ballantyne / Denver, CO - Louisville / Remote Eligible, US / United States",
-      "url": "https://www.esri.com/careers/5322195007?gh_jid=5322195007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-12-10T15:26:10Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Bring GIS to life for our customers. As a Senior Solution Engineer on Esri’s AEC team, you’ll guide strategic customers through complex technical challenges and help shape solutions that connect ArcGIS to their...",
-      "description": "Overview \n\nBring GIS to life for our customers. As a Senior Solution Engineer on Esri’s AEC team, you’ll guide strategic customers through complex technical challenges and help shape solutions that connect ArcGIS to their enterprise priorities. Partner with Account Managers and teams across Esri to design solutions for mission-critical work and turn technical possibilities into meaningful outcomes. \n\nListen to understand using advanced problem-solving and technical expertise to uncover needs and show how GIS reveals patterns, trends, and insights. Advocate for customers, coach others, and use customer insight to influence solutions and how Esri technology evolves. At Esri, curiosity is celebrated, and a growth mindset is the standard. \n\nResponsibilities \n\nBuild relationships. Partner with the account team to present, demonstrate, and support the sale of Esri software and solutions. Build trusted relationships with enterprise technical decision-makers, lead technical meetings, and help develop and execute sales strategies for complex customer opportunities. \n\n Be an expert. Serve as a technical leader in Esri technology and the AEC industries. Be a technical visionary for your customers, anticipating their needs and the technology trends that may impact them. Apply your knowledge of customer workflows, systems, and architecture to develop complex solutions, and share your expertise to coach others. \n\n Solve problems. Proactively craft and propose solutions that demonstrate the business value of GIS and address critical challenges for large, complex customers. Lead solution strategies that connect ArcGIS with enterprise data, systems, workflows, architecture, and integrations; anticipate risks, evaluate options, and guide implementation. \n\n Tell our story . Design and deliver complex ArcGIS demonstrations for technical, non-technical, and executive audiences, connecting technology to customer outcomes. Provide configuration guidance, share best practices, and represent Esri at major conferences and executive engagements. \n\nRequirements \n\n5+ years of hands-on experience with Esri technology, including creating maps, performing spatial analysis, and configuring web applications \n\n3+ years of experience in technical consulting, solution engineering, or a related technical role designing and delivering technology solutions for complex environments across AEC, environmental consulting, or related industries \n\nUnderstanding of ArcGIS architecture and infrastructure across cloud and on-premises environments, including deployment, configuration, and troubleshootin...",
-      "matchScore": 60,
-      "matchTier": "strong",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)",
-        "Fresh (<7d) (+4)"
-      ]
-    },
-    {
-      "id": "him_873088442",
+      "id": "him_1777419826",
       "title": "Developer 4",
       "company": "NANOSOFT CONSULTING TALENT PAGE",
       "companyLogo": "https://cdn-images.himalayas.app/imh6qzs6ea5hw3u2smk6qn29hthe",
@@ -3457,15 +3287,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5224640007",
+      "id": "esri_5302828007",
       "title": "Security Operations Center Analyst",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Vienna, Virginia, United States / Redlands, CA",
-      "url": "https://www.esri.com/careers/5224640007?gh_jid=5224640007",
+      "location": "Redlands, CA / Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5302828007?gh_jid=5302828007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-11-20T00:54:02Z",
+      "postedAt": "2026-11-20T00:54:56Z",
       "workType": "full_time",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -3523,208 +3353,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5096282007",
-      "title": "Product Engineer II – ArcGIS Arcade",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Cardiff, UK",
-      "url": "https://www.esri.com/careers/5096282007?gh_jid=5096282007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Pro / AGOL",
-        "QGIS / Open Source",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Bring your enthusiasm and knowledge of GIS customization to help build and test advancements to ArcGIS Arcade. Arcade is used by organisations around the world to customize their workflows, QA/QC data input, and create...",
-      "description": "Overview \n\nBring your enthusiasm and knowledge of GIS customization to help build and test advancements to ArcGIS Arcade. Arcade is used by organisations around the world to customize their workflows, QA/QC data input, and create cutting edge visualisations. This is a fantastic opportunity to become part of the product development team and support the delivery of regular, high-quality releases in a fast-paced, dynamic environment. \n\nHelp us improve our Arcade functional capabilities, test routines, and documentation as part of the ArcGIS Pro development team developing Arcade. You’ll also collaborate with engineers on other products to ensure seamless integration across ArcGIS. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Cardiff, UK area for this position. Check out more details of the Esri R&D Center – Cardiff! \n\n Responsibilities \n\nApply curious, independent thought, and attention to detail to explore and understand the challenges that ArcGIS users face and provide usable, informative feedback on user experience \n\nBuild rich and varied GIS datasets and maps, sample applications and articles that can be used to highlight product capabilities, explain scripting functions, and guide scripting best practices \n\nWork with your development team, and teams across Esri, to design, create, and validate the newest datasets and GIS workflows to support visualisation, map labelling, pop-ups, attribute rules and verify the functionality meets user workflows and is consistent with Esri ecosystem \n\nDescribe GIS best practices and demonstrate how to apply these GIS workflows in internal team meetings, on product forums and websites, with customers, at Esri events, or in publications like the ArcGIS Blog \n\nLearn about and collaborate in AI code generation experiences to explore issues, investigate problems, and design and prototype enhancements \n\nBuild focused test code to represent complex situations for investigation and regression testing \n\nAdminister, automate, and manage online and database GIS systems and services to support the development of new product features and ongoing product releases \n\nRequirements \n\n2+ years of GIS experience (such as modeling, analyzing, or presenting geospatial data in a scientific, engineering, governmental, or post graduate academic environment) \n\nProficiency with mapping, spatial data or GIS platforms such as ArcGIS or QGIS \n\nStrong problem-solving and analytic skills \n\nProven initiative and creativity to find ways to explore, investigate, test and validate software behavior \n\nExperience...",
-      "matchScore": 60,
-      "matchTier": "strong",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "GIS Technical Role (+15)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5218068007",
-      "title": "Sr. Product Engineer - National Imagery",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5218068007?gh_jid=5218068007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Pro / AGOL",
-        "ArcPy / Python",
-        "Imagery / Remote Sensing",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Help lead the way in developing advanced image analysis solutions for the defense and intelligence community. You see the big picture, understand how subsystems fit together, and enjoy mentoring others. You will design,...",
-      "description": "Overview \n\nHelp lead the way in developing advanced image analysis solutions for the defense and intelligence community. You see the big picture, understand how subsystems fit together, and enjoy mentoring others. You will design, test, document, and deploy innovative software solutions for the defense and intelligence communities that apply scientific principles in photogrammetry, remote sensing, and AI into innovative geospatial software capabilities. You thrive on defining critical functionality, shaping user experiences, and ensuring quality at every stage. \n\n Responsibilities \n\nDesign, document, and test industry leading software solutions for imagery products supporting common defense and intelligence formats such as NITF, GeoTIFF, CADRG and MISB compliant video (FMV) \n\nCollaborate with software developers to integrate and test community analytical toolkits and libraries into ArcGIS \n\nOrchestrate and document results from defense and intelligence holistic lab testing \n\nCollaborate with software developers on software project teams designing and building new software and planning for future releases \n\nDefine, document, and prioritize user requirements and develop best practices for using GIS software in various real-world remote sensing scenarios \n\nPotentially lead the design, development, and documentation of automated QA plans and tests (Standard Operating Procedures (SOPs), image quality metric evaluations and regression testing) \n\nRequirements \n\n5+ years of engineering experience working on COTS or GOTS software products \n\nAdvanced experience in remote sensing, image processing, photogrammetry, or image analysis \n\nProven ability to lead major testing or design efforts and mentor others \n\nStrong skills in preparing and automating test strategies and cases \n\nExperience managing project timelines and dependencies \n\nExcellent written and verbal communication skills \n\nAble to work with controlled unclassified information (CUI) \n\nBachelor’s degree in geography, engineering, remote sensing, photogrammetry, or a related field \n\nU.S. citizenship with the ability to obtain a U.S. Top Secret clearance with SCI access \n\nRecommended Qualifications \n\nMaster’s degree in geography, engineering, remote sensing, photogrammetry, or a related field \n\nExperience in the defense and/or intelligence communities \n\nProficiency in modern programming languages (Python, C#, etc.) for validation and sample development \n\nFamiliarity with NITF format and multiple image modalities \n\nExperience with ArcGIS Pro, ENVI, Socet GXP, Erdas, or RemoteView \n\nExperience as a Scrum Master...",
-      "matchScore": 60,
-      "matchTier": "strong",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "GIS Technical Role (+15)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5181330007",
-      "title": "Product Engineer - Geospatial Data Science",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "New Delhi, Delhi, India",
-      "url": "https://www.esri.com/careers/5181330007?gh_jid=5181330007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Esri is the world leader in geographic information systems (GIS) and developer of ArcGIS, the leading mapping and analytics software used in 75 percent of Fortune 500 companies. At the Esri R&D Center-New Delhi, we are...",
-      "description": "Overview \n\nEsri is the world leader in geographic information systems (GIS) and developer of ArcGIS, the leading mapping and analytics software used in 75 percent of Fortune 500 companies. At the Esri R&D Center-New Delhi, we are applying cutting-edge AI and deep learning techniques to revolutionize geospatial analysis and derive insight from imagery and location data. We are passionate about applying data science and artificial intelligence to solve some of the world’s biggest challenges. \n\nOur team develops tools, APIs, and AI models for geospatial analysts and data scientists, enabling them to leverage the latest research in spatial data science, AI, and geospatial deep learning. Our product engineers provide a strong technical voice in the product development process and use the best tools available to build highly reliable, sustained, and evolutionary software. \n\nAs a Product Engineer, you will play a key role in ensuring the quality and usability of our geospatial AI tools, models, and libraries. You will design and implement test plans, write test code, and validate software, SDKs, and AI models to help deliver robust, high-quality products to our customers. This will also include performing, documenting, and teaching a wide variety of technical tasks, developing best practices, creating tutorials and documentation, and gathering requirements. If you are passionate about geospatial AI, have a deep understanding of the product and customer needs, and communicate effectively via writing and presentations, this is the place to be! \n\n Responsibilities \n\nDevelop and implement test plans and test cases, write test code, verify code changes, bug fixes for the relevant and related products to maintain product quality \n\nReview and analyse test results; report status on software quality and stability; test and certify software, SDK, and AI model quality \n\nTroubleshoot and triage customer issues, analyse user feedback to identify areas for improvement \n\nCollaborate with data scientists and engineers on the testing, documentation and release of tools, APIs and pretrained models for geospatial AI \n\nDevelop samples, tutorials, documentation, blog posts and presentation of product features \n\nDevelop pre-trained geospatial AI models for imagery, 3D datasets and text \n\nRequirements \n\n2 to 6 years of industry experience in a software development or QA environment, preferably in product-based or geospatial consulting companies \n\nHands-on experience in QA processes, implementing test plans, developing or managing test automation, and product certification \n\nProficien...",
-      "matchScore": 60,
-      "matchTier": "strong",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "GIS Technical Role (+15)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5095106007",
-      "title": "Sr. Consultant - Natural Resources",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Vienna, Virginia, United States / Redlands, CA",
-      "url": "https://www.esri.com/careers/5095106007?gh_jid=5095106007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "ArcGIS Pro / AGOL",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Work with us as we enable organizations to make meaningful decisions by leveraging location intelligence. The people you will support work across many industries, including governments (state, regional, and local...",
-      "description": "Overview \n\nWork with us as we enable organizations to make meaningful decisions by leveraging location intelligence. The people you will support work across many industries, including governments (state, regional, and local communities), NGO groups, private consultancies, environmental engineering, utilities, commercial, and others. Your work will empower people to make meaningful decision by leveraging location intelligence as it relates to environmental management, natural resources, land-use planning, and geodesign. The team you will work with is collaborative and forward leaning. They are problem solvers, listeners, facilitators, guides, and trusted advisors to thousands of ArcGIS users making a difference. We will benefit from the experience of working together as part of an extensive network of industry and technology experts.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position.&nbsp; \n\n Responsibilities \n\nWork with marketing and sales teams to develop new business \n\nManage complex projects and programs \n\nSupport customers with developing meaningful strategies that have long-term business \n\nSupport novel approaches to implementing Esri’s software in support of our customers across multiple industries as the capabilities of the software evolves \n\nFoster a sense of community among our customers, distributors, and partners \n\nInfluence key business processes that can be optimized by leveraging our technology \n\nLead project teams during the entire project lifecycle, including requirements, analysis, design, build, and implementation; collect and organize client requirements, objectives, and business workflows to translate into meaningful and actionable strategies and plans \n\nCreate and manage the scope, cost, schedule, and contractual deliverables through planning, tracking, quality assurance, change control, and risk management \n\nEstablish, develop, and expand relationships with customers, partners, and distributors to drive next-gen solutions \n\nWork with our marketing and sales teams to develop business into new markets \n\nLead innovative proposals and win work that showcases forward-leaning solutions; mitigate challenges through proper escalation to achieve project and program completion \n\nSupport the development of others though our network of organizational teams and professional communities \n\nRequirements \n\n8+ years of experience supporting the design, implementation, and administration of enterprise geospatial technology (ArcGIS Online, ArcGIS Pro, ArcGIS Enterprise, a...",
-      "matchScore": 60,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5128319007",
-      "title": "Technical Consultant – Integrated Support",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5128319007?gh_jid=5128319007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": true,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Enterprise",
-        "Enterprise GeoDB / SDE",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview A Technical Consultant will work directly with customers to support and implement ArcGIS enterprise systems through integrated support and premium support activities. A Technical Consultant will work closely with...",
-      "description": "Overview \n\nA Technical Consultant will work directly with customers to support and implement ArcGIS enterprise systems through integrated support and premium support activities. A Technical Consultant will work closely with enterprise customers to establish technical solutions, provide ongoing support, and help customers maximize their investment in GIS technology. This role focuses on technical troubleshooting, system administration, and customer success through hands-on enterprise system support. The position requires strong customer-facing skills and the ability to learn quickly while supporting complex enterprise implementations. \n\nJoin a team that is dedicated to fulfilling deep technical missions and providing tailored solutions that enhance customer experience and drive long term success across diverse industries and customer environments. \n\nThe Professional Services division is the consulting and implementation arm of Esri. We break ground in new markets, push the technology envelope and ultimately deliver transformational solutions to high profile clients worldwide. The Professional Services organization is comprised of nearly 1,000 talented business and technical professionals who strive every day to help our users be successful. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nProvide technical support and guidance for ArcGIS Enterprise implementations and ongoing system administration for strategic customers. Support integrated support and premium support programs by troubleshooting complex technical issues and providing customer-facing technical consultation \n\nWork directly with enterprise geodatabases, including configuration, optimization, and troubleshooting across various database platforms \n\nAssist customers with ArcGIS Enterprise system requirements, design recommendations, and implementation best practices \n\nDe-escalate technical support situations and translate complex technical concepts into clear, understandable solutions for customers \n\nCollaborate with internal technical teams and support organizations to resolve customer issues and improve service delivery \n\nParticipate in customer onboarding activities and provide technical guidance during system setup and configuration \n\nSupport Linux-based system administration tasks and provide foundational system-level support \n\nLearn and adapt quickly to new technologies and support methodologies as customer needs evolve \n\nDocument technical solutions and contribute to knowledge base for tea...",
-      "matchScore": 60,
-      "matchTier": "strong",
-      "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5225435007",
-      "title": "Product Engineer II - Defense Solutions",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA / Remote Eligible, US / Denver, CO - Louisville / Philadelphia, PA / Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5225435007?gh_jid=5225435007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Pro / AGOL",
-        "ArcPy / Python",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview ArcGIS Solutions are industry-specific configurations of ArcGIS designed to improve operations and enhance services. Our team’s mission is to develop solutions that help agencies maximize their investment in...",
-      "description": "Overview \n\n ArcGIS Solutions are industry-specific configurations of ArcGIS designed to improve operations and enhance services. Our team’s mission is to develop solutions that help agencies maximize their investment in location-based data and technology. As the Product Engineer – Defense Solutions, you will collaborate with customers, industry teams, and other product development team members to design, develop, and support the right geospatial solutions for defense agencies. Your desire to create simple, yet impactful, solutions to complex issues would be satisfied here. Your motivation to gather business needs, actively seek feedback, and deliver high-quality work would contribute to your team’s success. Small ideas can grow into something big, and well-built solutions can change an entire industry. We welcome you to Esri where you’ll find room for innovation, respect for your subject matter expertise, and an expectation to help our customers \n\n Responsibilities \n\nDiscover customer needs and craft geospatial solutions that cater to the defense industry \n\nConfigure ArcGIS apps, tools, and information models for industry-specific uses \n\nProvide input into product design aspects to assure our products are simple to use and provide a great experience for our customers \n\nWork closely with customers, software development, business development, and professional services teams to define and develop solutions \n\nDraft and review ArcGIS Solutions product briefs, presentations, and documentation \n\nDesign and author test cases for functionality, performance, scalability, and durability; execute both manual and automated tests, analyze test results, and report results \n\nContinually assess product quality, release readiness, and maintain existing ArcGIS Solutions \n\nPresent and evangelize solutions to internal and external audiences \n\nRequirements \n\n2+ years of professional experience in the defense industry along with experience in applying ArcGIS to support specific industry workflows \n\nDemonstrated ability to document and build GIS workflows \n\nCreative problem solver and a team player \n\nExcellent written and verbal communication skills \n\nBachelor’s degree in geography or related field \n\nRecommended Qualifications \n\nKnowledge of defense and intelligence workflows \n\nProgramming experience with scripting languages, such as Python or Arcade \n\nExperience with configuring web-based GIS applications \n\nExperience with ArcGIS Pro&nbsp; \n\n#LI-Ad1 \n\n#LI-Onsite \n\nTotal Rewards \n\nEsri’s competitive total rewards strategy includes industry-leading health and welfare benefits: m...",
-      "matchScore": 60,
-      "matchTier": "strong",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "GIS Technical Role (+15)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "him_976401861",
+      "id": "him_1784700781",
       "title": "Senior Full Stack Developer",
       "company": "First Resources Management Group",
       "companyLogo": "",
@@ -3759,34 +3388,34 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_729090425",
-      "title": "Digital Twin Lead (Remote - US)",
-      "company": "ICF",
-      "companyLogo": "https://cdn-images.himalayas.app/jduduh5ao9nkg59dqaxj2d0yvx2g",
-      "location": "Remote (United States)",
-      "url": "https://himalayas.app/companies/icf/jobs/digital-twin-lead-remote-us?utm_source=api",
-      "sourceId": "himalayas",
-      "sourceName": "Himalayas Remote",
-      "postedAt": "2026-11-19T16:49:04Z",
+      "id": "esri_5282912007",
+      "title": "Incident Response Product Security Engineer II",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Remote Eligible, US / Redlands, CA",
+      "url": "https://www.esri.com/careers/5282912007?gh_jid=5282912007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-11-03T14:04:50Z",
       "workType": "full_time",
       "remoteScope": "regional",
       "regionCategory": "remote_regional",
-      "isEsriDirect": false,
-      "isEsriStack": false,
-      "isArcGISEnterprise": true,
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
       "isMiddleEast": false,
-      "salary": "USD 119323 - 202850",
+      "salary": "",
       "tags": [
-        "ArcGIS Enterprise",
-        "BIM / GIS"
+        "Esri Direct"
       ],
-      "excerpt": "**We are open to supporting 100% remote work anywhere within the U.S.** ICF is seeking a skilled Digital Twin Lead for our work across government, commercial, and non-profit sectors to guide the technical strategy, development,...",
-      "description": "**We are open to supporting 100% remote work anywhere within the U.S.** \n\n ICF is seeking a skilled Digital Twin Lead for our work across government, commercial, and non-profit sectors to guide the technical strategy, development, and integration of digital twin solutions. This role combines technical leadership with hands-on delivery, helping clients translate operational, planning, and asset-management needs into practical solutions that connect BIM, GIS, asset information, and other enterprise systems. \nThe ideal candidate will have real-world experience using AutoCAD, BIM modeling software, GIS, coding, and technology applications to develop and integrate digital twin solutions. They will help establish technical direction, identify opportunities for innovation, and evaluate how artificial intelligence and other emerging techniques can improve future digital twin capabilities. Additionally, the ideal candidate should be detail-oriented, analytical, and possess strong communication skills. \n\n Travel: Must be able to travel up to 10% to meet with clients and stakeholders as needed for project and program support. \n\nWhat you will be doing: \n\nWork with clients and project leadership to define digital twin objectives, prioritize use cases, and develop implementation roadmaps that account for data readiness, integration needs, cost, and long-term maintenance. \n\nLead technical delivery of digital twin solutions by coordinating the management and integration of BIM models, GIS, and asset data, establishing quality standards, and reviewing deliverables for accuracy, completeness, and alignment with client requirements. \n\nDefine technical approaches for connecting digital models with enterprise GIS, databases, asset-management systems, and operational data sources, addressing interoperability, scalability, and information maintenance. \n\nSupport, develop, update, and review AutoCAD drawings and BIM models using Revit, ensuring model geometry, asset attributes, and required levels of development and information are accurate and complete for their intended use. \n\nUse coding, scripts, APIs, and automation to process models, transform and validate data, and connect BIM/CAD models with GIS, databases, asset information, and technology applications. \n\nEvaluate and pilot innovative techniques, including AI and machine learning, to improve model development, data integration, quality review, and predictive analysis. Assess their accuracy, data requirements, security, cost, and practical value, and recommend where they should be incorporated into future digital twin dev...",
+      "excerpt": "Overview Join Esri’s Software Security and Privacy team and play a critical role in protecting the technology that powers how organizations around the world understand and use geographic information. As an Incident Response...",
+      "description": "Overview \n\nJoin Esri’s Software Security and Privacy team and play a critical role in protecting the technology that powers how organizations around the world understand and use geographic information. As an Incident Response Product Security Engineer, you’ll sit at the intersection of software security, privacy, engineering, and product development. You'll help turn complex security challenges into meaningful improvements across Esri’s products and the ArcGIS platform. \n\nThis is an opportunity to make a visible impact in a highly collaborative, fast-moving environment where your technical perspective will help shape how Esri identifies, understands, and responds to emerging security and privacy risks. You’ll work alongside talented engineers, security professionals, product teams, and customers, bringing curiosity, sound technical judgment, and a continuous-improvement mindset to some of the most important challenges in software security. \n\nIf you enjoy digging into complex problems, connecting technical findings to real-world risk, and influencing how teams build more secure software, this role offers the opportunity to make a meaningful difference at global scale. \n\n Responsibilities \n\nUse FIRST PSIRT Framework to implement and advance the Incident Response Lifecycle \n\nValidate, research, and translate identified security and privacy findings into concise issues \n\nEffectively communicate the outcomes of vulnerability investigations \n\nFacilitate red-teaming exercises to evaluate application security \n\nIdentify common patterns of vulnerability and privacy risk exposure \n\nEffectively communicate and present software security and privacy risk metrics \n\nWrite and maintain SOPs, processes, best practices, and procedural documents \n\nCollaborate with development teams and contribute to security best-practice technical papers, security advisories, and blogs \n\nRequirements \n\n2+ years of experience with CSIRT, CIRT, or PSIRT functions in an enterprise-scale environment \n\nSolid grasp of FIRST, OWASP top 10, SANS Top 25, CVE, and other frameworks \n\nExperience with BURP Suite or similar automated security testing tools \n\nDeep knowledge of Windows, Linux, cloud computing, and networking concepts \n\nDeep understanding of common security weaknesses and attack/defense methodologies \n\nStrong written and verbal communication skills, proven attention to detail \n\nAbility to track, lead, and set priorities for numerous parallel projects and tasks \n\nBachelor’s degree in computer science, engineering, information systems, data science, or related field \n\nVisa sponsorship is no...",
       "matchScore": 59,
       "matchTier": "good",
       "matchReasons": [
-        "ArcGIS Enterprise Core (+40)",
+        "Esri / ArcGIS Stack (+31)",
         "E2E Admin Workflows (+3)",
+        "Esri Direct Opening (+9)",
         "Remote (Region-Specific) (+13)"
       ]
     },
@@ -3822,7 +3451,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_171584166",
+      "id": "him_1026866146",
       "title": "Esri Ireland Future Job Opportunities - Sales",
       "company": "Helyx",
       "companyLogo": "https://cdn-images.himalayas.app/o5umhnqcksfsft39yk1w3jsqr135",
@@ -3851,7 +3480,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_2076949001",
+      "id": "him_2065211762",
       "title": "Esri Ireland Future Job Opportunities - Professional Services",
       "company": "Helyx",
       "companyLogo": "https://cdn-images.himalayas.app/o5umhnqcksfsft39yk1w3jsqr135",
@@ -3877,6 +3506,142 @@ window.__PRELOADED_JOBS__ = {
         "Esri / ArcGIS Stack (+31)",
         "Geospatial Title (+11)",
         "Remote (Region-Specific) (+13)"
+      ]
+    },
+    {
+      "id": "esri_5167784007",
+      "title": "Sr. Product Engineer - Network Diagrams",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Paris, FR",
+      "url": "https://www.esri.com/careers/5167784007?gh_jid=5167784007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcPy / Python",
+        "Utility Network / Parcel",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Join the Network Diagram team and help shape advanced network visualization and analysis capabilities across ArcGIS. We’re looking for a Senior Product Engineer who combines strong analytical skills, domain curiosity,...",
+      "description": "Overview \n\nJoin the Network Diagram team and help shape advanced network visualization and analysis capabilities across ArcGIS. We’re looking for a Senior Product Engineer who combines strong analytical skills, domain curiosity, and a passion for building high-quality, user-centered software. \n\nIn this role, you will play a key part in defining, validating, and communicating Network Diagram capabilities, with a strong focus on integration with Utility Network workflows. You will collaborate closely with development teams to refine requirements, influence product design, and ensure a seamless and effective user experience. You will also contribute to the quality of the product through thoughtful validation, exploratory testing, and real-world scenario analysis. \n\nThis is a highly collaborative role that blends product thinking, domain expertise, and hands-on investigation to deliver meaningful value to our users. \n\n Responsibilities \n\nBuild deep expertise in Network Diagrams and Utility Network workflows, contributing to product direction and design decisions \n\nCollaborate with engineering teams to refine requirements, scenarios, and expected system behavior \n\nUse domain knowledge and AI-assisted analysis to explore workflows, identify gaps, and improve user experience \n\nValidate capabilities through exploratory, scenario-based, and data-driven approaches grounded in real-world use cases \n\nApply sound testing practices and use scripting and AI-assisted techniques to improve coverage and efficiency \n\nIdentify, reproduce, and help resolve issues in collaboration with development teams \n\nInvestigate customer-reported issues using real workflows and AI-assisted analysis to accelerate understanding and resolution \n\nEvaluate product behavior using utility and network scenarios to drive meaningful improvements \n\nContribute to best practices that support successful customer adoption of Network Diagram capabilities \n\nCreate clear, high-quality documentation, guidance, and examples that support user success \n\nCommunicate complex technical concepts effectively across teams and to users \n\nLeverage AI-assisted tools to improve clarity, consistency, and efficiency in content and communication \n\nRequirements \n\n5+ years of experience in a GIS, software development, or related technical environment \n\nExperience with network visualization, diagrams, or schematics \n\nExperience with utility or telecommunications networks and their data models and workflows \n\nExperience with Python for scripting and automation&nbsp; \n\nStrong analytical and problem-solving skills, with the abi...",
+      "matchScore": 58,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+6)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5024160007",
+      "title": "Consultant - Natural Resources",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA / Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5024160007?gh_jid=5024160007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcGIS Pro / AGOL",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Work with us as we enable organizations to make meaningful decisions by leveraging location intelligence. The people you will support work across many industries, including governments (state, regional, and local...",
+      "description": "Overview \n\nWork with us as we enable organizations to make meaningful decisions by leveraging location intelligence. The people you will support work across many industries, including governments (state, regional, and local communities), NGO groups, private consultancies, environmental engineering, utilities, commercial, and others. Your work will empower people to make meaningful decision by leveraging location intelligence as it relates to environmental management, natural resources, land-use planning, and geo-design. The team you will work with is collaborative and forward leaning. They are problem solvers, listeners, facilitators, guides, and trusted advisors to thousands of ArcGIS users making a difference. We will benefit from the experience of working together as part of an extensive network of industry and technology experts.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position.&nbsp; \n\n Responsibilities \n\nHelp clients translate real-world needs into practical, state-of-the-art solutions \n\nRecommend relevant strategies, architectures, and solutions for customer requirements and work with customers to prepare implementations, change management, and migration activities \n\nManage projects and support customers throughout the entire project life-cycle, including requirements, analysis, design, build, and implementation \n\nLead the scope, cost, schedule, and contractual deliverables through planning, tracking, quality assurance, change control, and risk management \n\nEstablish, develop, and expand relationships with customers, partners, and distributors \n\nWork with our marketing and sales teams to develop business into new markets \n\nRequirements \n\n5+ years of experience supporting the design, implementation, and administration of enterprise geospatial technology (ArcGIS Online, ArcGIS Pro, ArcGIS Enterprise, and/or ArcGIS Platform) \n\nAbility to clearly communicate technical ideas to technical peers, project managers, and customers \n\nDemonstrated ability to translate a customer’s business goals, objectives, and strategies into technical solutions \n\nProfessional experience winning new work in collaboration with sales and business development teams including proposal management experience preparing executive summaries, solution definition, scope of work, staffing, and pricing \n\nExperience leveraging Esri’s software capabilities including, mapping, field operations, spatial analysis and data science, 3D visualization and analytics, data management, and developer APIs \n\nEntreprene...",
+      "matchScore": 58,
+      "matchTier": "good",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "E2E Admin Workflows (+3)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "him_216296872",
+      "title": "Cultural Resources Specialist / Archaeological Technical Writer",
+      "company": "KFS",
+      "companyLogo": "https://cdn-images.himalayas.app/tp9gvufibkhdgmhgj9hj069369dg",
+      "location": "Remote (United States)",
+      "url": "https://himalayas.app/companies/kfs/jobs/cultural-resources-specialist-archaeological-technical-writer?utm_source=api",
+      "sourceId": "himalayas",
+      "sourceName": "Himalayas Remote",
+      "postedAt": "2026-12-12T15:20:15Z",
+      "workType": "contract",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": false,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "USD 60000 - 80000",
+      "tags": [
+        "ArcGIS Pro / AGOL",
+        "Esri Web & Field Apps"
+      ],
+      "excerpt": "Overview KFS , LLC is seeking an experienced, highly detail-oriented Temporary Cultural Resources Specialist with exceptional technical writing, editing, data interpretation, and document production skills to support an ongoing...",
+      "description": "Overview \n KFS , LLC is seeking an experienced, highly detail-oriented Temporary Cultural Resources Specialist with exceptional technical writing, editing, data interpretation, and document production skills to support an ongoing cultural resources project. This is a temporary position with an anticipated duration of up to 6 months. The assignment may end earlier based on organizational needs but is not expected to exceed 6 months. This role is time-limited and does not guarantee continued or permanent employment. This position primarily focuses on archaeological technical writing, site and isolated find documentation, interpretation of digitally collected archaeological field data, technical editing, report formatting, and quality assurance. The successful candidate will translate complex archaeological field data into accurate, comprehensive, and professionally written technical deliverables. Candidates must have demonstrated experience interpreting digitally collected field records and spatial data, maps, attribute tables, and associated documentation using ArcGIS Pro or comparable GIS software. The successful candidate will work independently within established reporting frameworks while maintaining accuracy and consistency across a substantial volume of deliverables. Primary Responsibilities • Prepare detailed archaeological site descriptions, isolated find documentation, site evaluations, and associated technical narratives.• Interpret digital field records, artifact inventories, photographs, spatial data, maps, and supporting documentation, including records collected through ArcGIS Field Maps, Survey123, or comparable digital data collection applications.• Use ArcGIS Pro or comparable GIS software to review archaeological spatial data and attribute information, including site boundaries, survey coverage, feature locations, and artifact distributions.• Reconcile spatial data, field records, artifact inventories, photographs, and technical narratives; resolve discrepancies with appropriate project personnel.• Draft, edit, revise, and format cultural resources technical reports and associated deliverables, ensuring accuracy, clarity, consistency, and adherence to established reporting standards.• Follow established client templates, style guides, formatting requirements, and reporting workflows.• Perform thorough quality assurance and quality control (QA/QC) reviews; verify references, citations, cross-references, figure and table numbering, and supporting documentation.• Incorporate client and internal reviewer comments accurately and efficiently.•...",
+      "matchScore": 57,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Remote (Region-Specific) (+13)",
+        "Contract / Part-Time (+6)",
+        "Fresh (<7d) (+4)"
+      ]
+    },
+    {
+      "id": "him_2140635000",
+      "title": "Ingeniero/a Senior en Recursos Hídricos",
+      "company": "KINEDRIK",
+      "companyLogo": "https://cdn-images.himalayas.app/d1dh9vkrk6iucd5haepqr9p90tm7",
+      "location": "Remote (Spain)",
+      "url": "https://himalayas.app/companies/kinedrik/jobs/ingeniero-a-senior-en-recursos-hidricos?utm_source=api",
+      "sourceId": "himalayas",
+      "sourceName": "Himalayas Remote",
+      "postedAt": "2026-12-12T00:38:43Z",
+      "workType": "contract",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": false,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcPy / Python",
+        "QGIS / Open Source"
+      ],
+      "excerpt": "En KINEDRIK creemos que la mejor formación nace de quienes han enfrentado los retos reales de la industria. Los recursos hídricos no se gestionan desde la teoría. Se gestionan desde los datos que no cuadran, el modelo que hay que...",
+      "description": "En KINEDRIK creemos que la mejor formación nace de quienes han enfrentado los retos reales de la industria. \nLos recursos hídricos no se gestionan desde la teoría. Se gestionan desde los datos que no cuadran, el modelo que hay que recalibrar, la conducción que falla en el peor momento o el cauce que se desborda con un caudal que “no debía” llegar. Quienes han estado ahí saben que la ingeniería del agua es, sobre todo, criterio. Y ese criterio es justo lo que queremos que llegue a las aulas. \nBuscamos ingenieros especialistas que hayan diseñado, modelado, calculado y defendido soluciones en proyectos reales, y que les apasione la enseñanza y la docencia. \nSi llevas años trabajando en estudios hidrológicos, en diseño de redes y conducciones, en obras hidráulicas o en la gestión integrada de recursos hídricos, y sientes que tu conocimiento puede aportar más allá de tus proyectos, esta invitación es para ti. Formar a otros profesionales también es una forma de posicionar tu nombre, consolidar tu marca profesional y dejar huella en la próxima generación de ingenieros del agua. \nComo parte de nuestra red internacional de expertos podrás participar en: \n\nClases virtuales en directo con profesionales de distintos países. \n\nDesarrollo de contenidos y casos prácticos basados en proyectos reales. \n\nTutorías y acompañamiento de proyectos aplicados. \n\nWebinars y sesiones especializadas. \n\nProyectos de innovación académica y actualización de contenidos. \n \n¿Qué perfil encaja? \n\nTitulación universitaria en Ingeniería Civil, de Caminos, Hidráulica, Sanitaria, Ambiental o afín. Un máster o posgrado relacionado es un plus. \n\nMás de 5 años de experiencia profesional en el sector del agua. \n\nDominio de 2 o más herramientas como: HEC-HMS, HEC-RAS, Iber, EPANET, SWMM, MODFLOW, ArcGIS/QGIS, WaterGEMS, SewerGEMS, Python y R . \n \n¿Qué ofrecemos? \n\nColaborar con una institución de formación con proyección internacional, junto a profesionales de distintos países. \n\nTotal flexibilidad: colaboración por convocatoria, sin horario fijo y sin exclusividad, compatible con tu actividad profesional. \n\nTrabajo 100 % remoto, desde donde estés. \n\nParticipación en proyectos formativos de alto impacto para el sector. \n\nVisibilidad y fortalecimiento de tu marca profesional como referente técnico. \n\nAcceso a una red internacional de expertos con quienes compartir conocimiento y oportunidades. \n \nSi tu experiencia en el sector del agua tiene historias, decisiones y lecciones que merecen ser contadas, queremos conocerte . Postúlate y súmate a la red de expertos de KINEDRIK . \nOriginally posted on...",
+      "matchScore": 57,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Remote (Region-Specific) (+13)",
+        "Contract / Part-Time (+6)",
+        "Fresh (<7d) (+4)"
       ]
     },
     {
@@ -3947,37 +3712,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1102168445",
-      "title": "GEOSPATIAL DEVELOPER",
-      "company": "Vexcel",
-      "companyLogo": "",
-      "location": "Remote (United States)",
-      "url": "https://himalayas.app/companies/vexcel/jobs/geospatial-developer?utm_source=api",
-      "sourceId": "himalayas",
-      "sourceName": "Himalayas Remote",
-      "postedAt": "2026-11-30T17:11:37Z",
-      "workType": "full_time",
-      "remoteScope": "regional",
-      "regionCategory": "remote_regional",
-      "isEsriDirect": false,
-      "isEsriStack": false,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [],
-      "excerpt": "Geospatial Developer Job Description Vexcel Imaging US Inc. is a technology company that manufactures market-leading aerial survey cameras. In addition, the Vexcel Data Program brings world class imagery to internet-scale cloud...",
-      "description": "Geospatial Developer Job Description \n\n Vexcel Imaging US Inc. is a technology company that manufactures market-leading aerial survey cameras. In addition, the Vexcel Data Program brings world class imagery to internet-scale cloud services with our imagery acquisition program. \n\nWe are imaging the world for companies to use the highest quality data to manage their businesses more efficiently. Our backbone is the best-in-class UltraCam hardware and software, our job is to work with worldwide partners to take this aerial imagery and build a scaled-out cloud service that supports commercial and government agencies. We are building on leading imagery and cloud technologies. If you are passionate about mapping and a high growth business this role is for you. \n\n Summary of Responsibilities : \n\nDevelop and maintain software packages for aerial mapping activities, data analysis tools, QC, and report generation. \n\nManager of People? No \n\nManager of Process? Yes, flight QA and QC Process \n\nStar Qualities: \n\nDetail oriented. Demonstrate confidence & professionalism. Energetic and self-motivated. Able to work independently to complete all necessary actions. \n\nEssential Functions: \n\nDevelop and maintain software tools for supporting aerial image acquisition activities \n\nDevelop and maintain software tools for supporting GIS analysis \n\nMaintain servers and services that support Vexcel s’s Aerial Operations \n\nPrepare performance reports for internal consumption \n\nFollow design documentation and requirements to implement solutions using best coding practices for maintainability and greatest flexibility for future enhancements \n\nWork directly with Engineering Managers, Project Managers, UX designers, Directors, other developers, QA and Automation engineers to complete tasks quickly and correctly \n\nWrite unit tests to verify code quality and prevent regressions \n\nEstimate implementation times based on designs and requirements \n\nSuggest product improvements \n\nImprove overall efficiency and performance of application \n\nRead through defect descriptions to find and correct defects \n\nParticipate in designing, estimating, coding, testing, debugging, configuring, and documenting software \n\nParticipate in code reviews \n\nActively participate in team communication (via JIRA, Slack, email, etc) \n\nMove, comment on, and be proactive about JIRA cards and the JIRA board \n\nIdentify, measure, and resolve performance issues in the code and product \n\nTest and write software programs according to specifications and documentation \n\nParticipates in planning meetings, retrospectives, daily stan...",
-      "matchScore": 57,
-      "matchTier": "good",
-      "matchReasons": [
-        "Geospatial / GIS Stack (+20)",
-        "E2E Admin Workflows (+6)",
-        "GIS Technical Role (+15)",
-        "Remote (Region-Specific) (+13)"
-      ]
-    },
-    {
-      "id": "him_1833788865",
+      "id": "him_372064922",
       "title": "Geospatial Machine Learning Software Develope",
       "company": "Vexcel",
       "companyLogo": "",
@@ -4011,7 +3746,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_977163468",
+      "id": "him_652096495",
       "title": "Arquitecto",
       "company": "We are Tims",
       "companyLogo": "https://cdn-images.himalayas.app/6xwxa1x9sjzl2etxbkqzp9tfyflf",
@@ -4075,7 +3810,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_914215352",
+      "id": "him_2039874030",
       "title": "Scientific Computing & Geospatial Engineer",
       "company": "Lynker Corporation",
       "companyLogo": "https://cdn-images.himalayas.app/0y7vxaojcb7oaajpuvuz8ckjfdje",
@@ -4140,12 +3875,12 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5063291007",
-      "title": "Product Engineer II - 3D Reality Mapping (m/f/d)",
+      "id": "esri_5219780007",
+      "title": "Sr. Technical Consultant - Defense (ArcGIS)",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Stuttgart, DE",
-      "url": "https://www.esri.com/careers/5063291007?gh_jid=5063291007",
+      "location": "Quantico Base, Virginia, United States",
+      "url": "https://www.esri.com/careers/5219780007?gh_jid=5219780007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -4154,58 +3889,58 @@ window.__PRELOADED_JOBS__ = {
       "regionCategory": "global_onsite",
       "isEsriDirect": true,
       "isEsriStack": true,
-      "isArcGISEnterprise": false,
+      "isArcGISEnterprise": true,
       "isMiddleEast": false,
       "salary": "",
       "tags": [
-        "Imagery / Remote Sensing",
+        "ArcGIS Enterprise",
         "Esri Direct"
       ],
-      "excerpt": "Overview Are you an investigative character — someone who truly wants to understand mechanics through data analysis? 3D reality capture and models unlock the power of the geospatial industry. Are you passionate about improving...",
-      "description": "Overview \n\nAre you an investigative character — someone who truly wants to understand mechanics through data analysis? 3D reality capture and models unlock the power of the geospatial industry.  Are you passionate about improving the user experience and translating customers’ needs into technical requirements? An eye for detail empowers user success through testing and structured validation. Do you enjoy training people personally and in written form? Our user documentation and presentations make complex topics simple to understand. Join us in developing the leading photogrammetry software worldwide! \n\nWe are on a mission to develop cutting-edge software solutions that empower users to harness the full potential of 3D data. You'll have the opportunity to work with a diverse group of talented individuals who are committed to pushing boundaries and driving advancements in the geospatial industry. Together, we create software that meets the needs of our users and contributes to social and environmental progress. Your expertise will help shape the future of our products and the experiences of our growing community of users. \n\n Our culture values curiosity, growth, and collaboration.  Let's embark on this exciting journey together! \n\n What we offer \n\nResponsibility and impact \n\n Passionate and supportive working culture \n\n Flat hierarchies \n\n Emphasis on team and personal growth through personal coaching and staff development events \n\n Strong focus on company culture: appreciative, compassionate communication, enabling and embracing diversity \n\n High-profile team that is driven by the pursuit of excellent results \n\n Active ambition to become a technology leader in 3D reconstruction technology \n\n Well-appointed office environment and equipment in the center of Stuttgart \n\n Part of Esri, a global organization based in California focused on GIS and spatial analytics to enable global change \n\n Attractive compensation including benefits like public transport, leased e-bikes, and fitness \n\nWho we are \n\n We are an international team of young and enthusiastic individuals passionate about creating professional photogrammetry software and providing value for our customers. Embracing a high diversity of skills and cultures, curiosity and an urge for excellence drive us. Municipalities and leading companies in the mapping industry use our unique technology for countrywide data production. We have built a strong reputation in the market for us, this is just the beginning. Facing an evolving market and many fascinating technological challenges, we need your expertise to he...",
+      "excerpt": "Overview In this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new...",
+      "description": "Overview \n\nIn this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new implementation patterns. You will provide solutions and thought leadership while promoting the use of Esri technology to enable customer success and support its development and growth into new domains by working closely with industry experts throughout the company. \n\nThe contributions you make will support our Defense and Intel customers. The work you do will enable customers to make meaningful decisions by leveraging location intelligence. \n\nThe teams you will work with are collaborative and forward leaning. They are problem solvers, listeners, facilitators, guides, and trusted advisers to thousands of ArcGIS users making a difference. We will benefit from the experience of working together as part of an extensive network of industry and technology experts. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Quantico, VA area for this position. This position would be onsite with a customer at Quantico. \n\n Responsibilities \n\nWork closely with customers and partners to identify, design, and certify key GIS workflows for the ArcGIS platform \n\nProvide platform configuration guidance and best practices to customers regarding innovative solutions using Esri technology and content to help them make better decisions \n\nIdentify the value of location within customer workflows and drive substantial return on their investment in Esri's enterprise platform and services \n\nDevelop and present complex GIS technical demonstrations to various levels of staff in a diverse range of customer organizations \n\nCollaborate with customer IT organizations to align their technical objectives and business goals with Esri's technology enterprise&nbsp; \n\nWork independently and as a team to execute project tasks, deliver services, and implement solutions \n\nGrow expertise in broad range of ArcGIS software components and business contexts \n\nRequirements \n\n8+ years of professional experience in a similar position, supporting similar responsibilities \n\nEagerness to work closely with customers to solve interesting problems \n\nProfessional experience designing, implementing, and/or administrating enterprise GIS solutions/systems that leverage the ArcGIS platform (desktop, server, and on-line) \n\nProven experience leveraging Esri's software capabilities including mapping, field operations, spatial analysis and data science, 3D v...",
       "matchScore": 57,
       "matchTier": "good",
       "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "GIS Technical Role (+15)",
+        "ArcGIS Enterprise Core (+40)",
+        "Geospatial Title (+11)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5225737007",
-      "title": "Sr. Systems Engineer",
+      "id": "esri_5220679007",
+      "title": "Sr. Adobe Experience Platform (AEP) Engineer",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5225737007?gh_jid=5225737007",
+      "location": "Remote Eligible, US",
+      "url": "https://www.esri.com/careers/5220679007?gh_jid=5220679007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
       "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
       "isEsriDirect": true,
       "isEsriStack": true,
       "isArcGISEnterprise": false,
       "isMiddleEast": false,
       "salary": "",
       "tags": [
-        "Kubernetes / Cloud",
+        "ArcGIS JS / Web GIS",
         "Esri Direct"
       ],
-      "excerpt": "Overview Seeking a technical professional with strong credentials in Systems Engineering and Cyber Security. You will have the unique opportunity to be part of a team, solving complex problems in a DEVOPS environment....",
-      "description": "Overview \n\nSeeking a technical professional with strong credentials in Systems Engineering and Cyber Security. You will have the unique opportunity to be part of a team, solving complex problems in a DEVOPS environment. \n\n Responsibilities \n\nProvides technical expertise to design, build, configure, and maintain information systems \n\nSupport systems engineering activities in Windows and Linux environments \n\nMake recommendations based on knowledge of customer requirements and industry best practices \n\nCollaborate with colleagues in a dynamic DevOps environment \n\nAssume lead on assigned projects \n\nCreate and maintain technical documentation \n\nResponsible for providing purchase justifications and project benefit analysis \n\nForecasts costs for project related equipment and software \n\nRequirements \n\n5+ years of practical, service-oriented experience in the IT field \n\nActive USG TS SCI security clearance with CI Polygraph \n\nHave working knowledge and experience with ICD 503, NIST 800-53r4/5 controls, NIST 800-171R2, NIST Risk Management Framework, NISPOM Chapter 8, DCSA DAAPM 2.2 \n\nExperience in performing a wide variety of security tasks to include vulnerability scanning, compliance audits, and IT security program management support activities \n\nExtensive experience with USG Assessment and Authorization process \n\nAbility to build environments utilizing Windows and Linux products \n\nAbility to resolve difficult technical issues including those across multiple operating systems \n\nStrong foundation using cyber security tools, applications, and enterprise-wide services such as, vSphere, Active Directory Administration, SSSD, IIS, Windows Firewall/ Firewalld, Certificate Authority, WSUS, Yum/Satellite \n\nFamiliarity with network storage \n\nExperience evaluating the security controls of complex networks and systems \n\nExperience automating routine administrative tasks \n\nCapable of writing proposals, procedures, and technical documentation \n\nStrong communication, organizational, and time management skills \n\nTeam player who can also work independently and has the ability to thrive in an environment that changes often \n\nIncorporate appropriate security and data privacy safeguards into work activities, communications and deliverables to protect sensitive, confidential and regulated information. \n\nBachelor's degree in Information Security, Computer Science, Software Engineering or a related STEM field \n\nRecommended Qualifications \n\nSecurity Certification (such as Security+, CISSP) \n\nTechnical certifications (such as RHEL or Microsoft) \n\nSome experience with Cisco IOS/NX-OS c...",
+      "excerpt": "Overview We are seeking a highly skilled Adobe Experience Platform (AEP) Engineer to support, enhance, and scale our existing implementation of Adobe Experience Platform and Real-Time CDP. This role focuses on data collection...",
+      "description": "Overview \n\nWe are seeking a highly skilled Adobe Experience Platform (AEP) Engineer to support, enhance, and scale our existing implementation of Adobe Experience Platform and Real-Time CDP. \n\nThis role focuses on data collection architecture, platform optimization, data quality, and governance across our digital ecosystem. The ideal candidate brings strong hands-on experience with Adobe Experience Platform configuration and management, Customer Journey Analytics(B2B), Adobe Web SDK and Adobe Experience Platform Data Collection, and will play a key role in ensuring reliable data flow, accurate reporting, and scalable solutions. \n\nThis role will also collaborate closely across the broader Adobe Experience Cloud ecosystem, including Adobe Experience Manager, Adobe Journey Optimizer, and Adobe Marketo Engage to enable end-to-end customer data activation and insights. \n\n Responsibilities \n\nOwn and support enterprise implementations of Adobe Experience Platform and Real-Time CDP, ensuring scalability, stability, and performance \n\nDesign and manage end-to-end data collection architecture using Adobe Web SDK, Edge Network, and datastreams \n\nArchitect and govern XDM schemas, datasets, identity namespaces, and merge policies to ensure accurate profile stitching and audience qualification \n\nDevelop and maintain tagging solutions via Adobe Experience Platform Data Collection across multi-domain environments \n\nDevelop, troubleshoot and deploy Data Connections and Data Views in CJA \n\nMonitor, troubleshoot, and resolve data ingestion, identity, and cross-platform discrepancies (AEP, Analytics, CJA B2B, downstream systems) \n\nImplement data quality frameworks, validation processes, and Query Service-based checks \n\nDefine and enforce scalable, event-driven data layer standards (ACDL/EDDL) \n\nEnable audience segmentation and activation, and integrate datasets into Customer Journey Analytics for cross-channel insights \n\nImplement and manage consent and privacy frameworks (GDPR, CCPA), including integration with OneTrust \n\nPartner with stakeholders to translate business requirements into scalable technical solutions; support documentation, governance, and team enablement \n\nRequirements \n\n5+ years of experience in digital analytics implementation and data collection architecture \n\nStrong hands-on experience with:\n\nAdobe Experience Platform (AEP) \n\nAEP Data Collection (Adobe Launch) \n\nAdobe Web SDK \n\nExperience implementing or supporting Real-Time CDP solutions \n\nExperience working with Customer Journey Analytics (CJA) \n\nStrong proficiency in JavaScript, HTML, and CSS for web...",
       "matchScore": 57,
       "matchTier": "good",
       "matchReasons": [
         "Esri / ArcGIS Stack (+31)",
         "E2E Admin Workflows (+6)",
         "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
+        "Remote (Region-Specific) (+13)"
       ]
     },
     {
-      "id": "him_1657065712",
+      "id": "him_276987929",
       "title": "Brazil - Remote: Full Stack/Scientific Developer (Python) (Rio de Janeiro, RJ, B",
       "company": "Halliburton",
       "companyLogo": "https://cdn-images.himalayas.app/9huzmlcr5qknpmffg3okr3l9wy96",
@@ -4304,7 +4039,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1526617754",
+      "id": "him_1110987639",
       "title": "Senior Backend Engineer (Python/GIS)",
       "company": "Gilytics AG",
       "companyLogo": "https://cdn-images.himalayas.app/96wx7l2r9fw14x2m94elbskidv9m",
@@ -4339,7 +4074,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_101010414",
+      "id": "him_1203590850",
       "title": "Account Executive, Government (US Candidates only)",
       "company": "Magnasoft",
       "companyLogo": "https://cdn-images.himalayas.app/4u098zbe4up6xlk25q3qcdyqyfji",
@@ -4405,15 +4140,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5239173007",
+      "id": "esri_5291368007",
       "title": "GIS Solution Engineer - Defense",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Vienna, Virginia, United States / Denver, CO - Louisville",
-      "url": "https://www.esri.com/careers/5239173007?gh_jid=5239173007",
+      "location": "Denver, CO - Louisville / Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5291368007?gh_jid=5291368007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-11-10T19:16:41Z",
+      "postedAt": "2026-11-10T19:17:58Z",
       "workType": "full_time",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -4439,7 +4174,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_2003312718",
+      "id": "him_525254274",
       "title": "Support Specialist II",
       "company": "3-GIS",
       "companyLogo": "https://cdn-images.himalayas.app/da8wer88xhlzgfgdt0cqy96t3dcs",
@@ -4572,912 +4307,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5020156007",
-      "title": "Sr. C++Software Development Engineer - ArcGIS Pro 3D Analysis",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5020156007?gh_jid=5020156007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Pro / AGOL",
-        "Imagery / Remote Sensing",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Bring your 2D/3D programming expertise to a team that’s building tools with real-world impact. We're enhancing the 3D analytic capabilities of&nbsp;ArcGIS, the world’s leading geospatial platform, and we’re looking for...",
-      "description": "Overview \n\nBring your 2D/3D programming expertise to a team that’s building tools with real-world impact. We're enhancing the 3D analytic capabilities of&nbsp;ArcGIS, the world’s leading geospatial platform, and we’re looking for developers who are passionate about writing clean, efficient code and solving complex spatial challenges. \n\nIn this role, you’ll contribute to a modular, high-performance codebase that supports advanced 3D visualization and analysis for professionals across industries—including urban planning, architecture, and engineering. You’ll design and implement robust data structures, apply advanced algorithms, and help shape a platform used by millions worldwide. \n\nWe value strong problem-solving skills, a collaborative mindset, and a commitment to continuous learning. If you're excited about building scalable software that makes a difference, we’d love to connect with you. \n\nCheck out what this team is working on: https://www.esri.com/en-us/arcgis/products/arcgis-3d-analyst/overview \n\n Responsibilities \n\nBuild C++ software components that follow industry-standard design patterns, development methodologies, and deployment models \n\nWork closely with product engineers to implement requirements and create application architectures and API to meet product goals \n\nCreate solutions for spatial data access and management of large datasets that are stored in a spatial database or file system \n\nDesign and develop stable software that includes automated test validation \n\nDevelop reusable components and libraries for use internally and as open source \n\nWork within agile processes for short cycle, fast-paced delivery \n\nDrive high-impact initiatives that challenge conventional boundaries and deliver breakthrough results \n\nSolve and articulate complex problems through application design, development, and exemplary user experiences \n\nRequirements \n\n5+ years of experience working with Modern C++ \n\nExperience with 3D graphics APIs such as WebGPU, OpenGL, or DirectX \n\nUnderstanding of algorithms, data structures, and design patterns \n\nStrong math skills and expertise in computational geometry, topology, and data modeling for terrain and surface analysis \n\nExperience working with large datasets of vector and terrain/lidar data as well as data structures for storing, manipulating, and visualizing 3D data \n\nExperience with workflow computing, for example UI programming, scripting, and test authoring \n\nKnowledge of Agile development methodologies and test-driven development processes \n\nPrior experience with the development and release of commercial software...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5192404007",
-      "title": "Software Developer II - Indoor GIS AI and Reality",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5192404007?gh_jid=5192404007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcPy / Python",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Join our Indoor GIS team and help shape the future of how people understand, navigate, and interact with the built environment. We are building AI-powered capabilities that bring intelligence to indoor spaces, extracting...",
-      "description": "Overview \n\nJoin our Indoor GIS team and help shape the future of how people understand, navigate, and interact with the built environment. We are building AI-powered capabilities that bring intelligence to indoor spaces, extracting meaning from 3D scans, floor plans, imagery, and spatial data to automate workflows and unlock new possibilities for our customers.&nbsp; \n\nThis role sits at the intersection of computer vision, AI/ML, 3D graphics, and geospatial software. Depending on the problem, your work may span applied research and prototyping, production engineering, or integration with other Esri teams. You will help define what's possible and figure out the best path to get there.&nbsp; \n\nIf you are energized by ambiguous, high-impact problems and want to work across a wide technology surface, from LLMs and Gaussian Splatting to image processing and semantic search, this team offers a uniquely broad and forward-looking challenge.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nResearch, prototype, and develop AI-powered features across a diverse problem space, including:&nbsp; \n\nDevelop software components and tools for indoor feature extraction, Gaussian Splatting, PDF floor plan extraction, indoor reality workflows, and AI-assisted validation \n\nPrototype and integrate algorithms for image/video analysis, geometric calculations and transformations, model evaluation, semantic search, and visual positioning under guidance from senior engineers \n\nWrite clean C++, .NET/C#, and Python code to process spatial data, imagery, video frames, floor plan geometry, and user-reviewed AI/ML outputs \n\nContribute to experiments with LLMs, computer vision models, embeddings/vector search, and AI coding workflows, documenting results and limitations clearly \n\nCollaborate with cross-functional engineering and product teams across Esri \n\nParticipate in code reviews and software quality processes \n\nLearn and apply GIS concepts, floor-aware mapping patterns, ArcGIS data models, and indoor facility workflows to ensure features solve real user problems \n\nPresent prototypes, demos, and findings to the team and incorporate feedback into iterative development \n\nParticipate as an individual contributor to a Scrum software development team \n\nRequirements \n\n2+ years of professional software development experience&nbsp; \n\nProficiency in Python and working knowledge of C++ or .NET/C#; willingness to deepen expertise in all three as required by product work \n\nExperience prototyp...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5263612007",
-      "title": "GIS Industry Solutions Manager - Transportation, Roads & Highways",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5263612007?gh_jid=5263612007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Develop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the transportation domain, and specifically the discipline of roads and highways. Your objective is to...",
-      "description": "Overview \n\nDevelop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the transportation domain, and specifically the discipline of roads and highways. Your objective is to drive awareness and demand in target markets by positioning Esri GIS technology as uniquely suited to address existing and emerging industry challenges and opportunities. You will collaborate closely with teams in business development, corporate marketing, professional services, solutions, and software development to align industry trends with Esri technology for current and future demand. \n\n Responsibilities \n\nRepresent Esri as the subject matter expert in the road and highways market (This should include knowledge in all phases of the highway infrastructure lifecycle for example) \n\nForecast and evaluate industry trends using a variety of data and proactively develop solutions and messages to address key business issues, drivers, and growth opportunities \n\nDevelop, manage, and execute comprehensive industry marketing strategies and programs, both short and long range, to support the GIS user community and grow the use of GIS in the transportation industry \n\nShare knowledge about competition and customer requirements to enable our Business Development teams to be more effective \n\nResearch, analyze, and monitor financial, technological, and market factors in the transportation industry to capitalize on service and market opportunities in the domain \n\nInvestigate, understand, and develop new business in areas undeserved or not currently served with GIS applications in the roads and highways market \n\nDevelop and recommend product/industry positioning, marketing collateral generation, and pricing strategies to support sales and revenue objectives \n\nWork with Product Development as a customer advocate for needs of the roads and highways market, providing industry feedback based on discussions with transportation customers \n\nWork closely with the sales staff, international division regional managers, and Esri international distributors to provide domain expertise, contacts, support, and guidance for working within the roads and highways community \n\nCollaborate with the Esri business partner group to recruit, develop, and maintain partners and partner channels to ensure the delivery of solutions to the transportation sectors \n\nRepresent and manage Esri's presence at roads and highways industry-related conferences, associations, trade shows, seminars, and other events domestically and internationally \n\nBuild and maintain a strong GIS use...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5052575007",
-      "title": "GIS Industry Solutions Manager - Telecommunications",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5052575007?gh_jid=5052575007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As an established thought leader in the telecommunications industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur...",
-      "description": "Overview \n\nAs an established thought leader in the telecommunications industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams to solve common problems in more sophisticated ways. You understand how global telecommunications organizations work and how they are more successful when using GIS. \n\nWe welcome you to join Esri where you can be an industry thought leader who explains the value of GIS in current workflows and how GIS can transform organizations. You will develop industry messaging across global markets and collaborate with industry experts, marketing professionals, and external organizations to drive awareness and demand. \n\n Responsibilities \n\nDeliver thought leadership through regular cadence of content (for example: webinars, case studies, collateral, social media programs, videos, and event plans) that demonstrate the value of ArcGIS to telecommunications organizations \n\nResearch, analyze, and monitor relevant industry and technological trends to capitalize on market opportunities \n\nSupport strategic opportunities as a subject matter expert and work with account managers to drive penetration in key accounts \n\nWork in a team of industry and marketing professionals to support tactical and strategic messaging globally \n\nStay current on the competitive landscape and participate in joint value messaging to industry executives \n\nLeverage industry knowledge in discussions with technology teams to ensure fit for purpose tools in ArcGIS \n\nRequirements \n\n8+ years of demonstrated leadership and practical experience working in telecommunications or closely related organizations \n\nDemonstrated geospatial innovation and advanced use of software technology \n\nProven executive leadership experience with the ability to strategize, inspire, and achieve goals \n\nStrong experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nWidely known, respected, and influential in your industry \n\nDemonstrated excellence in written communication and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel internationally \n\nBachelor's degree in geography, GIS, business administration or related field \n\nRecommended Qualifications \n\nMaster's degree in geography, GIS, business administration or related field \n\n#LI-MJ1 \n\nTotal Rewards \n\nEsri’s competitive total rewards strategy includes industry-leading health and welfare b...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5052573007",
-      "title": "GIS Industry Solutions Manager - Renewable Energy",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5052573007?gh_jid=5052573007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As an established thought leader in the renewable energy industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables...",
-      "description": "Overview \n\nAs an established thought leader in the renewable energy industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams to solve common business problems in more sophisticated ways. You understand how global renewables energy organizations work and how they are more successful when using GIS. \n\nWe welcome you to join Esri where you can be an industry thought leader who explains the value of GIS in current workflows and how GIS can transform organizations. You will develop industry messaging across global markets and collaborate with industry experts, marketing professionals, and external organizations to drive geospatial awareness and demand. \n\n Responsibilities \n\nDeliver thought leadership through regular cadence of content (for example: webinars, seminars, case studies, collateral, social media programs, videos, and event plans) that demonstrate the value of ArcGIS to renewable energy organizations expanding their wind, solar, geothermal, hydrogen, and CCS portfolios \n\nResearch, analyze, and monitor relevant industry and technological trends to capitalize on market opportunities \n\nSupport strategic opportunities as a subject matter expert and work with account managers to drive penetration in key accounts \n\nWork with a team of industry and marketing professionals to support tactical and strategic messaging globally \n\nProvide knowledge about competition and customers to renewables sales team and participate in joint value messaging to industry executives \n\nStay current on the competitive landscape and participate in joint value messaging to industry executives \n\nLeverage industry knowledge in discussions with technology teams to ensure fit for purpose tools in ArcGIS \n\nRequirements \n\n8+ years of experience at renewable energy or closely related organizations with demonstrated geospatial innovation and advanced use of software technology \n\nExecutive leadership experience with the ability to strategize, inspire, and achieve goals \n\nStrong experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nWidely known, respected, and influential in your industry \n\nDemonstrated excellence in written communication and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel both domestically and internationally as needed \n\nBachelor's degree in geography, business or similar field \n\nRecommended Qualificati...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5263600007",
-      "title": "GIS Industry Solutions Manager - Ports",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5263600007?gh_jid=5263600007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As an established thought leader within the transportation - ports and maritime industry, you are motivated to make connections that enable others to work smarter with higher impact inside their organizations. You...",
-      "description": "Overview \n\nAs an established thought leader within the transportation - ports and maritime industry, you are motivated to make connections that enable others to work smarter with higher impact inside their organizations. You understand how organizations are more successful when using Esri's technology and data and know how to see that replicated elsewhere. \n\nAs an Industry Manager, you will develop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the transportation domain, and specifically the discipline of ports and maritime. Your objective is to drive awareness and demand in target markets by positioning Esri GIS technology as uniquely suited to address existing and emerging industry challenges and opportunities. You will collaborate closely with teams in business development, corporate marketing, professional services, solutions, and software development to align industry trends with Esri technology for current and future demand. \n\n Responsibilities \n\nRepresent Esri as the subject matter expert in the ports and maritime market. This should include knowledge in all aspects of ports and maritime practices, including port and terminal operations, berth planning and scheduling, vessel traffic management systems, environmental compliance and management, security management, dredging and inter-agency coordination, and port business systems, and more \n\nPosition Esri as a thought leader in the port and maritime industry. This includes participation in industry association committees, and presentations at association conferences \n\nForecast and evaluate industry trends using a variety of data and proactively develop solutions and messages to address key business issues, drivers, and growth opportunities \n\nDevelop, manage, and execute a comprehensive global marketing strategy for the port and maritime domain \n\nDevelop and execute comprehensive industry marketing plans and programs, both short and long range, to support the GIS user community and grow the use of GIS in the transportation industry \n\nShare knowledge about competition and customer requirements to enable Business Development teams to be more effective \n\nResearch, analyze, and monitor financial, technological, and market factors in the transportation industry to capitalize on service and market opportunities in the domain \n\nInvestigate, understand, and develop new business in areas undeserved or not currently served with GIS applications in the port and maritime market \n\nDevelop and recommend product/industry positioning, marketing collateral g...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5052557007",
-      "title": "GIS Industry Solutions Manager - Oil & Gas / Integrated Energy",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5052557007?gh_jid=5052557007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As an established thought leader in the oil & gas / integrated energy industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things...",
-      "description": "Overview \n\nAs an established thought leader in the oil & gas / integrated energy industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams to solve common problems in more sophisticated ways. You understand how global oil & gas organizations work and how they are more successful when using GIS. \n\nWe welcome you to join Esri where you can be an industry thought leader who explains the value of GIS in current workflows and how GIS can transform organizations. You will develop industry messaging across global markets and collaborate with industry experts, marketing professionals, and external organizations to drive awareness and demand. \n\n Responsibilities \n\nDeliver thought leadership through regular cadence of content (for example: webinars, case studies, collateral, social media programs, videos, and event plans) that demonstrate the value of ArcGIS to oil & gas / integrated energy organizations \n\nResearch, analyze, and monitor relevant industry and technological trends to capitalize on market opportunities \n\nSupport strategic opportunities as a subject matter expert and work with account managers to drive penetration in key accounts \n\nWork and manage a team of industry and marketing professionals to support tactical and strategic messaging globally (such as through marketing campaigns) \n\nStrive to build and support a sense of community amongst Esri clients, such that we can better serve their interests \n\nStay current on the competitive landscape and participate in joint value messaging to industry executives \n\nLeverage industry knowledge in discussions with technology teams to ensure fit for purpose tools in ArcGIS \n\nRequirements \n\n8+ years of experience at key oil & gas or large integrated energy organizations \n\nDemonstrated geospatial innovation and advanced use of software technology \n\nExecutive leadership experience with the ability to strategize, inspire, and achieve goals \n\nStrong experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nWidely known, respected, and influential in your industry \n\nDemonstrated excellence in written communication and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel both domestically and internationally \n\nBachelor's degree in geography, geology/earth science or related field \n\nRecommended Qualifications \n\nMaster's degree in geography, geology/earth scien...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5057481007",
-      "title": "GIS Industry Solutions Manager, Nonprofit",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5057481007?gh_jid=5057481007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As an established thought leader in the nonprofit industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams...",
-      "description": "Overview \n\nAs an established thought leader in the nonprofit industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams to solve common problems in more sophisticated ways. You understand how global nonprofit organizations work and how they are more successful when using GIS. \n\nWe welcome you to join Esri where you can be an industry thought leader who explains the value of GIS in current workflows and how GIS can transform organizations. You will develop industry messaging across global markets and collaborate with industry experts, marketing professionals, and external organizations to drive awareness and demand. \n\n Responsibilities \n\nDeliver thought leadership through regular cadence of content (for example: webinars, case studies, collateral, social media programs, videos, and event plans) that demonstrate the value of ArcGIS to nonprofit organizations \n\nResearch, analyze, and monitor relevant industry and technological trends to capitalize on market opportunities \n\nSupport strategic opportunities as a subject matter expert and work with account managers to drive penetration in key accounts \n\nWork in a team of industry and marketing professionals to support tactical and strategic messaging globally \n\nStay current on the competitive landscape and participate in joint value messaging to industry executives \n\nLeverage industry knowledge in discussions with technology teams to ensure fit for purpose tools in ArcGIS \n\nRequirements \n\n8+ years of experience working in nonprofit or closely related organizations \n\nBachelor's degree in geography, business, or related field \n\nDemonstrated geospatial innovation and advanced use of software technology \n\n5+ years of executive leadership experience with the ability to strategize, inspire, and achieve goals \n\n5+ years of experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nDemonstrated excellence in written communication and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel internationally \n\nRecommended Qualifications \n\nRecognized as a respected and influential leader within your industry \n\n#LI-MJ1 \n\nTotal Rewards \n\nEsri’s competitive total rewards strategy includes industry-leading health and welfare benefits: medical, dental, vision, basic and supplemental life insurance for employees (and their families), 401(k) and profit-sharing programs, minim...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5248321007",
-      "title": "Sr. Account Manager - State Government (Northeast)",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Remote Eligible, US / United States",
-      "url": "https://www.esri.com/careers/5248321007?gh_jid=5248321007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "regional",
-      "regionCategory": "remote_regional",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview We invite you to bring your experience and passion for the public sector coupled with an understanding of applying geospatial technology to become an integral part of Esri’s State and Local Government team. We’re looking...",
-      "description": "Overview \n\nWe invite you to bring your experience and passion for the public sector coupled with an understanding of applying geospatial technology to become an integral part of Esri’s State and Local Government team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps our new and existing state government customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for large, complex organizations. Create new opportunities within high-level accounts and deepen relationships. Participate in and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate advanced industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers within organizations and gain access to executive, enterprise-level decision makers. Understand complex customer budgeting and acquisition processes. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to the state government market Consistently conduct research and pursue professional development to ensure competitive knowledge. Use your innovative whiteboarding and presentation skills to support visual storytelling. \n\n Deliver results. Proactively execute the account management and sales processes for all opportunities in order to meet revenue goals. Continually evaluate work in terms of its contribution to meeting customer needs. \n\n Collaborate with others. Lead account strategies by consistently collaborating with teams across Esri and Esri business partners. Actively share knowledge and support/mentor team members. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n5+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience managing the sales cycle, creating partnerships, and establishing yourself as a trusted advisor with large customers \n\nPossess financial and business acumen to build compelling account growth strategies \n\nAdvanced knowledge of state...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Esri Direct Opening (+9)",
-        "Remote (Region-Specific) (+13)"
-      ]
-    },
-    {
-      "id": "esri_5052443007",
-      "title": "GIS Industry Solutions Manager - K-12",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5052443007?gh_jid=5052443007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As an established thought leader in education, you get excited about making connections that enable others to work smarter. You know that analyzing where things occur enables teams to solve common problems in more...",
-      "description": "Overview \n\nAs an established thought leader in education, you get excited about making connections that enable others to work smarter. You know that analyzing where things occur enables teams to solve common problems in more sophisticated ways. You understand how educational institutions are more successful when using GIS and desire to see that replicated elsewhere. We welcome you to join Esri where you can evangelize the value of a geographic approach across global markets and collaborate with marketing and sales professionals to drive demand and new business. \n\n Responsibilities \n\nDevelop and execute comprehensive industry marketing strategies to support business objectives in the K-12 education industry \n\nDeliver thought leadership through regular cadence of content such as webinars, case studies, collateral, social media programs, videos, and event plans, that demonstrate the value of ArcGIS \n\nSynchronize and integrate marketing and sales plans into annual global business development plans to coordinate resourcing and execution \n\nResearch, analyze, and monitor relevant industry, technological, and financial trends to capitalize on market opportunities \n\nServe as the industry expert and advocate with other departments, teams, and groups \n\nSupport strategic business opportunities as a subject matter expert and work with account managers to drive adoption in key accounts \n\nRequirements \n\n8+ years of experience at key education organizations with demonstrated geospatial innovation and advanced use of software technology \n\nExecutive leadership experience with the ability to strategize, inspire, and achieve goals \n\nStrong experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nWidely known, respected, and influential in your industry \n\nDemonstrated excellence in written and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel domestically and internationally \n\nBachelor's degree in geography, education, business, or similar field \n\nRecommended Qualifications \n\nMaster's degree or higher in geography, education, business, or similar field \n\nUnderstanding of Esri software \n\n#LI-MJ1 \n\nTotal Rewards \n\nEsri’s competitive total rewards strategy includes industry-leading health and welfare benefits: medical, dental, vision, basic and supplemental life insurance for employees (and their families), 401(k) and profit-sharing programs, minimum accrual of 80 hours of vacation leave, twelve paid holidays throughout the...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5266066007",
-      "title": "GIS Industry Solutions Manager - Geospatial Authorities",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5266066007?gh_jid=5266066007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As a GIS Industry Solutions Manager for Geospatial Authorities at Esri, you are a recognized industry thought leader who understands how GIS technology enables better decisions, more effective workflows, and delivers...",
-      "description": "Overview \n\nAs a GIS Industry Solutions Manager for Geospatial Authorities at Esri, you are a recognized industry thought leader who understands how GIS technology enables better decisions, more effective workflows, and delivers transformational outcomes for government through a modern spatial data infrastructure (SDI). You want to see this success replicated in government agencies around the world as they build their own National Spatial Data Infrastructure (NSDI) and modernize the way they collect, produce, and manage spatial data. \n\nIn this role you will shape industry messaging and the go-to-market (GTM) strategy across global markets for national mapping and charting, official statistics, and land administration agencies. Your objective is to drive awareness and demand in these markets by positioning Esri GIS technology as uniquely suited to address existing and emerging industry challenges and opportunities. You will collaborate closely with teams in business development, corporate marketing, professional services, solutions, and software development to align industry trends with Esri technology for current and future demand. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nServe as the industry thought leader and public face of Esri, representing the company at conferences, tradeshows, seminars, webinars, and user group meetings \n\nDevelop and deliver a regular cadence of thought leadership content including webinars, case studies, blogs, social media, videos, and event programming to build awareness, demand, and an engaged user community \n\nEstablish and maintain relationships with trade associations, user groups, and other industry thought leaders that further Esri’s mission \n\nResearch, analyze, and monitor industry, technology, and market trends to identify opportunities and inform strategic positioning of ArcGIS and Esri solutions \n\nDevelop and support industry messaging and go‑to‑market strategies that clearly articulate the value of Esri technology in addressing industry‑specific challenges \n\nCollaborate cross‑functionally with marketing, sales, product development, professional services, partners, and international distributors to align strategy, campaigns, and execution \n\nEngage with customers, partners, and industry influencers to promote customer success stories, strengthen relationships, and grow the global user community \n\nProvide industry insight a...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5057511007",
-      "title": "GIS Industry Solutions Manager - Forestry",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5057511007?gh_jid=5057511007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As an established thought leader in the forestry industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams...",
-      "description": "Overview \n\nAs an established thought leader in the forestry industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams to solve common business problems in more sophisticated ways. You understand how global forestry organizations work and how they are more successful when using GIS. \n\nWe welcome you to join Esri where you can be an industry thought leader who explains the value of GIS in current workflows and how GIS can transform organizations. You will develop industry messaging across global markets and collaborate with industry experts, marketing professionals, and external organizations to drive geospatial awareness and demand. \n\n Responsibilities \n\nDeliver thought leadership through regular cadence of content (such as webinars, case studies, collateral, social media programs, videos, and event plans) that demonstrate the value of ArcGIS to forestry organizations \n\nResearch, analyze, and monitor relevant industry and technological trends to capitalize on market opportunities \n\nSupport strategic opportunities as a subject matter expert and work with account managers to drive penetration in key accounts \n\nWork with a team of industry and marketing professionals to support tactical and strategic messaging globally \n\nProvide knowledge about competition and customers to forestry accounts team and participate in joint value messaging to industry executives \n\nStay current on the competitive landscape and participate in joint value messaging to industry executives \n\nLeverage industry knowledge in discussions with technology teams to ensure fit for purpose tools in ArcGIS \n\nRequirements \n\nRecognized as a respected and influential leader within your industry \n\n8+ years of experience at key forestry or closely related organizations with demonstrated geospatial innovation and advanced use of software technology \n\nExecutive leadership experience with the ability to strategize, inspire, and achieve goals \n\nStrong experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nDemonstrated excellence in written communication and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel both domestically and internationally \n\nBachelor's degree in forestry, geography, or business \n\nRecommended Qualifications \n\nMaster's degree in forestry, geography, or business \n\n#LI-MJ1 \n\nTotal Rewards \n\nEsri’s competitive total rewa...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5243009007",
-      "title": "Sr. Account Manager - Construction",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Remote Eligible, US / United States",
-      "url": "https://www.esri.com/careers/5243009007?gh_jid=5243009007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "regional",
-      "regionCategory": "remote_regional",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview We invite you to bring your experience and passion for the construction industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s AEC team. We’re looking for an...",
-      "description": "Overview \n\nWe invite you to bring your experience and passion for the construction industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s AEC team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys prospecting for new opportunities in an emerging market and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps our new and existing construction customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for large, complex organizations. Create new opportunities within high-level accounts and deepen relationships. Participate in and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate advanced industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers within organizations and gain access to executive, enterprise-level decision makers. Understand complex customer budgeting and acquisition processes. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to the construction industry. Consistently conduct research and pursue professional development to ensure competitive knowledge. Use your innovative whiteboarding and presentation skills to support visual storytelling. \n\n Deliver results. Proactively execute the account management and sales processes for all opportunities in order to meet revenue goals. Continually evaluate work in terms of its contribution to meeting customer needs. \n\n Collaborate with others. Lead account strategies by consistently collaborating with teams across Esri and Esri business partners. Actively share knowledge and support/mentor team members. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n5+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience managing the sales cycle, creating partnerships, and establishing yourself as a trusted advisor with large customers \n\nPossess financial and business acumen to build compelling account growth strategies \n\nAdv...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Esri Direct Opening (+9)",
-        "Remote (Region-Specific) (+13)"
-      ]
-    },
-    {
-      "id": "esri_5052406007",
-      "title": "GIS Industry Solutions Manager - Electric and Gas",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5052406007?gh_jid=5052406007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Develop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the Electric Industry. Your objective is to be the Industry thought leader, drive awareness and demand in...",
-      "description": "Overview \n\nDevelop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the Electric Industry. Your objective is to be the Industry thought leader, drive awareness and demand in target markets, and inspire the community by positioning Esri GIS technology to address existing and emerging industry challenges and opportunities. You will collaborate closely with teams in Business Development, Marketing, Professional Services, Solutions, and Software Development to align industry trends with Esri technology for current and future demand. \n\n Responsibilities \n\nRepresent Esri as the subject matter expert in the Electric Industry \n\nPosition Esri as a thought leader in the Electric Industry \n\nForecast and evaluate industry trends using a variety of data; proactively develop solutions and messages to address key business issues, drivers, and growth opportunities \n\nDevelop, manage, and execute a comprehensive global marketing strategy for the Electric, Generation, Transmission and Distribution domains \n\nCreate thought leadership content in technical papers, webinars, blogs and customer success stories to demonstrate business value of GIS in the Electric Industry \n\nDevelop and execute comprehensive industry marketing plans, programs, both short and long range, to support the GIS user community and grow the use of GIS in the Electric Industry community \n\nShare knowledge about competition and customer requirements to enable Business Development teams to be more effective \n\nResearch, analyze, and monitor technological, and market factors in the Electric Industry to capitalize on service and market opportunities in the domain \n\nInvestigate, understand, and develop new business in areas underserved or not currently served with GIS applications across an Electric Utility \n\nDevelop and recommend product/industry positioning, collateral generation, and support sales and revenue objectives \n\nWork with Product Development as a customer advocate for needs of the Electric Industry \n\nWork closely with sales staff, international division regional managers, and Esri distributors to provide domain expertise, contacts, support, and guidance for working with the Electric community \n\nCollaborate with the business partner group to recruit, develop, and maintain partners and partner channels to ensure the delivery of solutions to the Electric Industry \n\nRepresent and manage Esri’s presence at industry-related conferences, trade shows, seminars, and other events domestically and internationally \n\nBuild and maintain a strong GIS user c...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5259884007",
-      "title": "Sr. Account Manager - AEC",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Remote Eligible, US / United States",
-      "url": "https://www.esri.com/careers/5259884007?gh_jid=5259884007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "regional",
-      "regionCategory": "remote_regional",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview We invite you to bring your experience and passion for the Architecture, Engineering, and Construction (AEC) industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s...",
-      "description": "Overview \n\nWe invite you to bring your experience and passion for the Architecture, Engineering, and Construction (AEC) industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s AEC team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps our new and existing AEC customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for large, complex organizations. Create new opportunities within high-level accounts and deepen relationships. Participate in and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate advanced industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers within organizations and gain access to executive, enterprise-level decision makers. Understand complex customer budgeting and acquisition processes. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to the AEC industry. Consistently conduct research and pursue professional development to ensure competitive knowledge. Use your innovative whiteboarding and presentation skills to support visual storytelling. \n\n Deliver results. Proactively execute the account management and sales processes for all opportunities in order to meet revenue goals. Continually evaluate work in terms of its contribution to meeting customer needs. \n\n Collaborate with others. Lead account strategies by consistently collaborating with teams across Esri and Esri business partners. Actively share knowledge and support/mentor team members. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n5+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience managing the sales cycle, creating partnerships, and establishing yourself as a trusted advisor with large customers \n\nPossess financial and business acumen to build compelling account growth strategies \n\nAdvanced knowledge of the AE...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Esri Direct Opening (+9)",
-        "Remote (Region-Specific) (+13)"
-      ]
-    },
-    {
-      "id": "esri_5251047007",
-      "title": "Sr. GIS Solution Engineer - Logistics",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5251047007?gh_jid=5251047007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview GIS Solution Engineers on our Logistics team are highly technical, trusted advisors to customers across the National Government team. They inspire customers supporting mission-critical work pushing GIS to new heights....",
-      "description": "Overview \n\nGIS Solution Engineers on our Logistics team are highly technical, trusted advisors to customers across the National Government team. They inspire customers supporting mission-critical work pushing GIS to new heights. Not only do they create innovative solutions, they talk about solutions in ways that get others excited about the power of GIS technology. \n\nSolution Engineers collaborate across Esri and advise customers on their most complex business challenges. Leveraging problem-solving and critical listening skills, they demonstrate the value of GIS finding unique patterns, trends, and understanding. Each day poses new challenges and new discoveries with ArcGIS. At Esri, your ideas and curiosity are celebrated, and a growth mindset isn’t just encouraged – it’s the standard. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert in Logistics. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology, creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n3+ years of experience in the logistics space \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in&nbsp;technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troubleshoot client issues related to Esri application deployment and&nbsp;system architecture...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5091077007",
-      "title": "Sr. GIS Solution Engineer - Infrastructure",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Singapore, SG",
-      "url": "https://www.esri.com/careers/5091077007?gh_jid=5091077007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited...",
-      "description": "Overview \n\nAs a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited about the power of GIS technology. Join our international business development team for infrastructure to advise our distributors, partners and customers on how to solve some of the industry’s most complex business challenges using ArcGIS Leverage your problem-solving skills to demonstrate the value of GIS and how it finds unique patterns, trends, and understanding. \n\n&nbsp;At Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert water, electric, gas and/or telecommunications. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n3+ years of experience in water, electric, gas and/or telecommunications \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in&nbsp;technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troublesho...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5255820007",
-      "title": "Product Manager - ArcGIS Velocity",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5255820007?gh_jid=5255820007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Organizations across every industry are using real-time data to monitor operations, improve situational awareness, and respond quickly to changing conditions. ArcGIS Velocity helps customers ingest, analyze, and act on...",
-      "description": "Overview \n\nOrganizations across every industry are using real-time data to monitor operations, improve situational awareness, and respond quickly to changing conditions. ArcGIS Velocity helps customers ingest, analyze, and act on high-volume streaming data from sensors, devices, vehicles, and operational systems at scale. \n\nJoin Esri's Real-Time GIS team to help guide the evolution of ArcGIS Velocity. You will work with customers, engineers, designers, and business leaders to identify emerging market opportunities. Your work will influence how organizations detect incidents, automate workflows, and make operational decisions using real-time location intelligence. \n\nIf you're excited about solving customer problems, understanding emerging technologies, and turning market opportunities into successful products, we'd love to have you help drive the next generation of real-time GIS capabilities. \n\n Responsibilities \n\nIdentify and prioritize customer needs, market opportunities, and industry trends through customer engagement, research, and competitive analysis \n\nCollaborate with Product Development on product planning, release planning, and feature prioritization based on customer and market requirements \n\nManage product lifecycle activities for ArcGIS Velocity, including roadmap planning, release execution, and launch readiness \n\nPartner with other Product Managers to ensure consistent workflows, messaging, and integration across the ArcGIS system \n\nCollaborate with Product Marketing to support value proposition development, product positioning, go-to-market activities, and release communications \n\nEngage with customers, Professional Services, partners, and internal stakeholders to validate product direction and identify opportunities to expand the value of real-time GIS \n\nShare product expertise through customer briefings, product demonstrations, webinars, conferences, and industry events \n\nSupport sales, technical support, training, and customer success teams to ensure successful product adoption and release readiness \n\nRequirements \n\n2+ years of experience in product management or a related role supporting commercial software products \n\nExperience gathering customer feedback and translating business needs into product requirements and priorities \n\nExperience with Internet of Things (IoT), streaming data platforms, event processing, or operational analytics systems \n\nAbility to collaborate effectively with engineering, UX, and cross-functional stakeholders throughout the product lifecycle \n\nStrong written and verbal communication skills, including the abi...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5272391007",
-      "title": "Sr. GIS Solution Engineer - Electric, Gas, Telecommunications, Rail",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA / Denver, CO - Louisville / Philadelphia, PA / Charlotte, NC - Ballantyne",
-      "url": "https://www.esri.com/careers/5272391007?gh_jid=5272391007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Enterprise GeoDB / SDE",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited...",
-      "description": "Overview \n\nAs a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited about the power of GIS technology. Join an account team and advise customers on their most complex business challenges. Leverage your problem-solving skills to demonstrate the value of GIS and how it finds unique patterns, trends, and understanding. \n\n&nbsp;At Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert of electric, gas and/or telecommunications. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n3+ years of experience in electric, gas and/or telecommunications \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in&nbsp;technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troubleshoot client issues related to Esri application deployment and&nbsp;system architecture \n\nExperience with&nbsp;geodatabases and under...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5262794007",
-      "title": "GIS Solution Engineer - Civilian Sciences",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5262794007?gh_jid=5262794007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Enterprise GeoDB / SDE",
-        "Kubernetes / Cloud",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview GIS Solution Engineers on our Civilian Sciences team are highly technical, trusted advisors to customers across USDA, DOI, DOT, and the tribal community. They inspire customers supporting mission-critical work pushing...",
-      "description": "Overview \n\nGIS Solution Engineers on our Civilian Sciences team are highly technical, trusted advisors to customers across USDA, DOI, DOT, and the tribal community. They inspire customers supporting mission-critical work pushing GIS to new heights. Not only do they create innovative solutions, they talk about solutions in ways that get others excited about the power of GIS technology. \n\nSolution Engineers collaborate across Esri and advise customers on their most complex business challenges. Leveraging problem-solving and critical listening skills, they demonstrate the value of GIS finding unique patterns, trends, and understanding. Each day poses new challenges and new discoveries with ArcGIS. At Esri, your ideas and curiosity are celebrated, and a growth mindset isn’t just encouraged – it’s the standard. \n\n&nbsp; \n\n Responsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Support your team as you help plan and execute sales strategies. \n\n Be an expert. Become a subject matter expert of Civilian Sciences as well as a technical expert of ArcGIS. Speak confidently with customers about Esri technologies and thoroughly communicate the Esri message. Be a visionary for your customers anticipating their needs and the technology trends that may impact them. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver strategies to customers that align Esri technology with their&nbsp;business. \n\n Tell our story. Present technical demonstrations of proposed solutions to customers. Successfully design presentations for technical and non-technical customers. Provide best practices related to the use, deployment, and administration of Esri technology. Present at conferences and trade shows. \n\nRequirements \n\n2+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n1+ years of experience in Civilian Sciences \n\nUnderstanding of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nExperience in&nbsp;technical consulting and conceptual solution design as well as an understanding of sales and business development processes \n\nExperience with&nbsp;geodatabases and underlying DBMS technology \n\nKnowledge of&nbsp;cloud computing concepts and environments (Microsoft Azure or AWS) \n\nRemarkable presentation, interpersonal, a...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5078855007",
-      "title": "Sr. Software Developer - C#/WPF for UI/UX Development",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Remote Eligible, US",
-      "url": "https://www.esri.com/careers/5078855007?gh_jid=5078855007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "regional",
-      "regionCategory": "remote_regional",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Pro / AGOL",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview This is a great opportunity to join a fast-paced agile team that works with the latest technologies and patterns, asynchronous programming, and MVVM to design and develop next-gen Esri software. We are focused on...",
-      "description": "Overview \n\nThis is a great opportunity to join a fast-paced agile team that works with the latest technologies and patterns, asynchronous programming, and MVVM to design and develop next-gen Esri software.  We are focused on designing and developing solutions for working with raster and imagery in ArcGIS Pro. Our tools support complex real-life workflows in 2D & 3D for raster / image processing and analysis. If you are excited about user interaction and user interface development, then join our creative engineering team at Esri to build something unique! \n\n Responsibilities \n\nDevelop user interface components for Imagery and Raster Support in ArcGIS Pro \n\nFollow industry-standard design patterns and development methodologies using C#, WPF, and C++ to build software components \n\nCollaborate on implementation designs with team members and across other teams \n\nDesign, develop, and build software components, frameworks and SDKs for other engineering teams and external developers consuming our API \n\nWork with product engineers to diagnose and resolve root causes for incorrect software behavior and failures \n\nBuild and ship timely software by working effectively with colleagues across software and product development \n\nWork in agile environment to deliver software of the highest quality \n\nRequirements \n\n5+ years of experience building commercial software using C#, WPF, and C++ \n\nExperience in asynchronous programming using the Task Parallel Library \n\nFirm understanding of object-oriented design, data structures, and design patterns \n\nAbility to clearly describe and analyze a problem and to articulate a solution \n\nGood sense of designing intuitive user interfaces that allow users to solve problems faster and easier \n\nAbility to collaborate with software developers, product engineers, and documentation writers to release quality software \n\nAbility to work productively in a fast-paced and evolving agile environment \n\nStrong time management, prioritization, teamwork, and interpersonal communication skills \n\nBachelor’s degree in computer science, engineering, mathematics, or related field \n\nRecommended Qualifications \n\nInterest in being a full stack developer who can build full feature functionality \n\nKnowledge of MVVM application design pattern \n\nExperience designing and developing UI / UX that simplify complex workflows, while keeping designs flexible for handling unknown scenarios \n\nExperience with C++11 and modern C++ style and idioms \n\nExperience working with large code bases \n\nExperience writing testable software \n\nFamiliarity with ArcObjects (especially the...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Esri Direct Opening (+9)",
-        "Remote (Region-Specific) (+13)"
-      ]
-    },
-    {
-      "id": "esri_5252528007",
-      "title": "GIS Solution Engineer – Electric, Gas, Telecommunications, Rail",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Denver, CO - Louisville / Redlands, CA / Philadelphia, PA / Charlotte, NC - Ballantyne",
-      "url": "https://www.esri.com/careers/5252528007?gh_jid=5252528007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Enterprise GeoDB / SDE",
-        "Kubernetes / Cloud",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited...",
-      "description": "Overview \n\nAs a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited about the power of GIS technology. Join an account team and advise customers on their most complex business challenges. Leverage your problem-solving skills to demonstrate the value of GIS and how it finds unique patterns, trends, and understanding. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Support your team as you help plan and execute sales strategies. \n\n Be an expert. Become a subject matter expert of electric, gas and/or telecommunications as well as a technical&nbsp;expert of ArcGIS. Speak confidently with customers about Esri technologies and thoroughly communicate the Esri message. Be a visionary for your customers anticipating their needs and the technology trends that may impact them. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver strategies to customers that align Esri technology with their&nbsp;business. \n\n Tell our story. Present technical demonstrations of proposed solutions to customers. Successfully design presentations for technical and non-technical customers. Provide best practices related to the use, deployment, and administration of Esri technology. Present at conferences and trade shows. \n\nRequirements \n\n2+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n1+ years of experience in electric, gas and/or telecommunications \n\nUnderstanding of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nExperience in&nbsp;technical consulting and conceptual solution design as well as an understanding of sales and business development processes \n\nExperience with&nbsp;geodatabases and underlying DBMS technology \n\nKnowledge of&nbsp;cloud computing concepts and environments (Microsoft Azure or AWS) \n\nRemarkable presentation, interpersonal, and listening skills \n\nAbility to travel domestically or internationally 25-50% \n\nB...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5192377007",
-      "title": "Sr. Software Development Engineer - Indoors GIS AI and Reality",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5192377007?gh_jid=5192377007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcPy / Python",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Join our Indoor GIS team as a Senior Software Developer and help shape the future of how people understand, navigate, and interact with the built environment. You will lead the development of advanced Indoor GIS...",
-      "description": "Overview \n\nJoin our Indoor GIS team as a Senior Software Developer and help shape the future of how people understand, navigate, and interact with the built environment. You will lead the development of advanced Indoor GIS capabilities that combine AI, computer vision, 3D reality capture, and spatial data to automate indoor mapping workflows and create innovative geospatial products from floor plans, 3D scans, and 360° imagery.&nbsp; \n\nAs a senior engineer, you will own complex features end-to-end, drive technical direction, mentor developers, and work across teams to turn emerging AI technologies into production-ready solutions. If you enjoy solving challenging problems and working with technologies like Large Language Models, computer vision, 3D graphics, and geospatial systems, this role offers the opportunity to make a significant impact on the future of Indoor GIS.&nbsp; \n\nIndoor GIS supports mission-critical operations for public safety agencies, helping police, fire, and emergency responders quickly understand complex buildings during emergency incidents. It also enables organizations such as airports, hospitals, campuses, and enterprises to optimize space utilization, manage occupants and visitors, and improve indoor navigation and wayfinding experiences.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nPrototype, architect, and implement production-quality components for AI-assisted indoor mapping, feature extraction, indoor reality visualization, and geospatial data creation workflows \n\nLead technical exploration of Gaussian splats, 3D mesh-derived level generation, visual positioning, semantic search, and reality capture integration patterns for Indoor GIS \n\nPartner with product engineers and managers, UX designers, and development teams to define feasible milestones when the boundary between research, product development, and platform integration is still uncertain \n\nDesign and develop robust C++, C# and Python components that handle spatial data, imagery, video frames, geometry processing, model evaluation, and quality-review workflows \n\nEvaluate and integrate LLMs, multimodal models, embedding/vector search, and computer vision models where they can improve automation, validation, and user experience \n\nCreate technical specifications, test strategies, benchmark plans, and implementation guidance suitable for AI-assisted coding and spec-driven development workflows \n\nMentor engineers, review designs and code, and help establish engineeri...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5217978007",
-      "title": "Sr. Software Development Engineer – National Imagery",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5217978007?gh_jid=5217978007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Imagery / Remote Sensing",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Apply your software development education and experience as a senior member of our software development team. You will build and release Esri software technologies focused on the intersection between GIS, photogrammetry...",
-      "description": "Overview \n\nApply your software development education and experience as a senior member of our software development team. You will build and release Esri software technologies focused on the intersection between GIS, photogrammetry and remote sensing for the defense and intelligence communities. In this role, you will collaborate with a talented team of software developers and product engineers to create, build, test, and release advanced software technologies focused on imagery users. This is an exciting opportunity to focus your programming skills on designing and building powerful tools to support a wide variety of analytical workflows and imagery sources (such as MS and HSI, TIR, RADAR, LiDAR, Motion Imagery, and other remotely sensed data and information). The work will focus on an analytical capability that will further the efficacy of remote sensing in GIS. \n\n Responsibilities \n\nUnderstand U.S. DoD and intelligence community user requirements and develop appropriate GIS and remote sensing software for various defense and intelligence scenarios \n\nDevelop rich image processing and analysis capabilities for multiple modalities including EO (MS and HSI), TIR, Radar, and motion imagery \n\nDevelop industry leading cloud friendly desktop and enterprise class software for common defense and intelligence workflows involving data formats such as NITF, GeoTIFF, and MISB compliant video (FMV) \n\nDevelop advanced image processing components, algorithms, and APIs \n\nShare and collaborate with other software developers and product engineers to integrate community toolkits and libraries into ArcGIS \n\nHelp solve and articulate complex problems with application design, development, and great user experiences \n\nMore seasoned candidates will lead development projects and mentor junior developers \n\nRequirements \n\n5+ years of development experience with high performance imagery applications \n\nSoftware development experience working on COTS or GOTS software \n\nExperience with C/C++ or advanced C#/.NET software development programming \n\nSignificant experience with remote sensing, image processing, photogrammetry, and/or image analysis application development \n\nExperience in the defense and/or intelligence communities \n\nAble to work with controlled unclassified information (CUI) \n\nU.S. citizen with the ability to obtain a U.S. Top Secret Clearance with SCI access \n\nBachelor’s in computer science, geography, engineering, remote sensing, photogrammetry, or related field \n\nRecommended Qualifications \n\nExperience with Graphics and GPU programming \n\nExperience developing using Esri...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5241341007",
-      "title": "Sr. GIS Solution Engineer - AEC and Infrastructure",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Rotterdam, NL",
-      "url": "https://www.esri.com/careers/5241341007?gh_jid=5241341007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview &nbsp;As an AEC, Infrastructure, and GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, but you also talk about...",
-      "description": "Overview \n\n&nbsp;As an AEC, Infrastructure, and GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, but you also talk about solutions in ways that get others excited about the power of GIS technology. Join an account team and advise customers on their most complex business challenges. Leverage your problem-solving skills to demonstrate the value of GIS and how it finds unique patterns, trends, and understanding \n\n&nbsp;At Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert of the AEC and Utilities industry. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n3+ years of experience in AEC or Utilities across the Europe region \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in&nbsp;technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troubleshoot client issues related to Esri application deployment and&nbsp;system architecture \n\nExperience...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5261410007",
-      "title": "Sr. GIS Solution Engineer- Health & Sciences",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5261410007?gh_jid=5261410007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview GIS Solution Engineers on our Health & Sciences team are highly technical, trusted advisors to customers across the the sciences community including NOAA, NASA, Health and Human Services (HHS), the Census Bureau, and...",
-      "description": "Overview \n\nGIS Solution Engineers on our Health & Sciences team are highly technical, trusted advisors to customers across the the sciences community including NOAA, NASA, Health and Human Services (HHS), the Census Bureau, and much more. They inspire customers supporting mission-critical work pushing GIS to new heights. Not only do they create innovative solutions, they talk about solutions in ways that get others excited about the power of GIS technology. \n\nSolution Engineers collaborate across Esri and advise customers on their most complex business challenges. Leveraging problem-solving and critical listening skills, they demonstrate the value of GIS finding unique patterns, trends, and understanding. Each day poses new challenges and new discoveries with ArcGIS. At Esri, your ideas and curiosity are celebrated, and a growth mindset isn’t just encouraged – it’s the standard. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical leader of Esri technology as well as a subject matter expert of spatial data science. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft and propose solutions that clarify how GIS brings business value to our customers by addressing the critical challenges they face. Define and deliver complex strategies that align Esri technology with our largest customers’ business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology creating maps, performing spatial analysis, and configuring web applications \n\n3+ years of experience in the sciences community \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troubleshoot client issues...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5238327007",
-      "title": "Sr. GIS Solution Engineer - Defense",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Denver, CO - Louisville / Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5238327007?gh_jid=5238327007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview GIS Solution Engineers on our Defense team are highly technical, trusted advisors to customers across the National Government team. They inspire customers supporting mission-critical work pushing GIS to new heights. Not...",
-      "description": "Overview \n\nGIS Solution Engineers on our Defense team are highly technical, trusted advisors to customers across the National Government team. They inspire customers supporting mission-critical work pushing GIS to new heights. Not only do they create innovative solutions, they talk about solutions in ways that get others excited about the power of GIS technology. \n\nSolution Engineers collaborate across Esri and advise customers on their most complex business challenges. Leveraging problem-solving and critical listening skills, they demonstrate the value of GIS finding unique patterns, trends, and understanding. Each day poses new challenges and new discoveries with ArcGIS. At Esri, your ideas and curiosity are celebrated, and a growth mindset isn’t just encouraged – it’s the standard. \n\n&nbsp; \n\n&nbsp; \n\n Responsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert of Defense. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology, creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n3+ years of experience in the Defense space \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in&nbsp;technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troubleshoot client issues related to Esri application deployment and&nbsp;system...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5091883007",
-      "title": "GIS Solution Engineer – AEC",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Denver, CO - Louisville / Redlands, CA / Vienna, Virginia, United States / Philadelphia, PA / San Antonio, TX / Charlotte, NC - Ballantyne",
-      "url": "https://www.esri.com/careers/5091883007?gh_jid=5091883007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Enterprise GeoDB / SDE",
-        "Kubernetes / Cloud",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited...",
-      "description": "Overview \n\nAs a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited about the power of GIS technology. Join an account team and advise customers on their most complex business challenges. Leverage your problem-solving skills to demonstrate the value of GIS and how it finds unique patterns, trends, and understanding. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Support your team as you help plan and execute sales strategies. \n\n Be an expert. Become a subject matter expert of the AEC industry well as a technical&nbsp;expert of ArcGIS. Speak confidently with customers about Esri technologies and thoroughly communicate the Esri message. Be a visionary for your customers anticipating their needs and the technology trends that may impact them. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver strategies to customers that align Esri technology with their&nbsp;business. \n\n Tell our story. Present technical demonstrations of proposed solutions to customers. Successfully design presentations for technical and non-technical customers. Provide best practices related to the use, deployment, and administration of Esri technology. Present at conferences and trade shows. \n\nRequirements \n\n2+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n1+ years of experience working with or in the AEC industry \n\nUnderstanding of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nExperience in&nbsp;technical consulting and conceptual solution design as well as an understanding of sales and business development processes \n\nExperience with&nbsp;geodatabases and underlying DBMS technology \n\nKnowledge of&nbsp;cloud computing concepts and environments (Microsoft Azure or AWS) \n\nRemarkable presentation, interpersonal, and listening skills \n\nAbility to travel domestically or internationally 25-50% \n\nBachelor’s degree in geography, co...",
-      "matchScore": 56,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "him_474376759",
+      "id": "him_800508813",
       "title": "Asset Management Vacancies (Saudi Nationals)",
       "company": "RGH-Global Limited",
       "companyLogo": "https://cdn-images.himalayas.app/o48o7se9cbb8mlx2hlpdc4siwcoq",
@@ -5507,7 +4337,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1287783643",
+      "id": "him_1115472475",
       "title": "GHG Quantification & Geospatial Software Engineer Project/Product Manager",
       "company": "Terra Global Capital",
       "companyLogo": "https://cdn-images.himalayas.app/e79oharutyd47ur399rl4s6omhnj",
@@ -5602,15 +4432,216 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_209931656",
-      "title": "Spatial Data Analyst",
-      "company": "Handshake",
-      "companyLogo": "https://cdn-images.himalayas.app/y7ugzapt2gqkmrk8n4guxkhood6k",
-      "location": "Remote (United States)",
-      "url": "https://himalayas.app/companies/handshake/jobs/spatial-data-analyst?utm_source=api",
+      "id": "esri_5096282007",
+      "title": "Product Engineer II – ArcGIS Arcade",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Cardiff, UK",
+      "url": "https://www.esri.com/careers/5096282007?gh_jid=5096282007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Pro / AGOL",
+        "QGIS / Open Source",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Bring your enthusiasm and knowledge of GIS customization to help build and test advancements to ArcGIS Arcade. Arcade is used by organisations around the world to customize their workflows, QA/QC data input, and create...",
+      "description": "Overview \n\nBring your enthusiasm and knowledge of GIS customization to help build and test advancements to ArcGIS Arcade. Arcade is used by organisations around the world to customize their workflows, QA/QC data input, and create cutting edge visualisations. This is a fantastic opportunity to become part of the product development team and support the delivery of regular, high-quality releases in a fast-paced, dynamic environment. \n\nHelp us improve our Arcade functional capabilities, test routines, and documentation as part of the ArcGIS Pro development team developing Arcade. You’ll also collaborate with engineers on other products to ensure seamless integration across ArcGIS. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Cardiff, UK area for this position. Check out more details of the Esri R&D Center – Cardiff! \n\n Responsibilities \n\nApply curious, independent thought, and attention to detail to explore and understand the challenges that ArcGIS users face and provide usable, informative feedback on user experience \n\nBuild rich and varied GIS datasets and maps, sample applications and articles that can be used to highlight product capabilities, explain scripting functions, and guide scripting best practices \n\nWork with your development team, and teams across Esri, to design, create, and validate the newest datasets and GIS workflows to support visualisation, map labelling, pop-ups, attribute rules and verify the functionality meets user workflows and is consistent with Esri ecosystem \n\nDescribe GIS best practices and demonstrate how to apply these GIS workflows in internal team meetings, on product forums and websites, with customers, at Esri events, or in publications like the ArcGIS Blog \n\nLearn about and collaborate in AI code generation experiences to explore issues, investigate problems, and design and prototype enhancements \n\nBuild focused test code to represent complex situations for investigation and regression testing \n\nAdminister, automate, and manage online and database GIS systems and services to support the development of new product features and ongoing product releases \n\nRequirements \n\n2+ years of GIS experience (such as modeling, analyzing, or presenting geospatial data in a scientific, engineering, governmental, or post graduate academic environment) \n\nProficiency with mapping, spatial data or GIS platforms such as ArcGIS or QGIS \n\nStrong problem-solving and analytic skills \n\nProven initiative and creativity to find ways to explore, investigate, test and validate software behavior \n\nExperience...",
+      "matchScore": 55,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5234871007",
+      "title": "Product Engineer II - Defense Solutions",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Denver, CO - Louisville / Vienna, Virginia, United States / Charlotte, NC - Arboretum / Remote Eligible, US / Philadelphia, PA",
+      "url": "https://www.esri.com/careers/5234871007?gh_jid=5234871007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Pro / AGOL",
+        "ArcPy / Python",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview ArcGIS Solutions are industry-specific configurations of ArcGIS designed to improve operations and enhance services. Our team’s mission is to develop solutions that help agencies maximize their investment in...",
+      "description": "Overview \n\n ArcGIS Solutions are industry-specific configurations of ArcGIS designed to improve operations and enhance services. Our team’s mission is to develop solutions that help agencies maximize their investment in location-based data and technology. As the Product Engineer – Defense Solutions, you will collaborate with customers, industry teams, and other product development team members to design, develop, and support the right geospatial solutions for defense agencies. Your desire to create simple, yet impactful, solutions to complex issues would be satisfied here. Your motivation to gather business needs, actively seek feedback, and deliver high-quality work would contribute to your team’s success. Small ideas can grow into something big, and well-built solutions can change an entire industry. We welcome you to Esri where you’ll find room for innovation, respect for your subject matter expertise, and an expectation to help our customers \n\n Responsibilities \n\nDiscover customer needs and craft geospatial solutions that cater to the defense industry \n\nConfigure ArcGIS apps, tools, and information models for industry-specific uses \n\nProvide input into product design aspects to assure our products are simple to use and provide a great experience for our customers \n\nWork closely with customers, software development, business development, and professional services teams to define and develop solutions \n\nDraft and review ArcGIS Solutions product briefs, presentations, and documentation \n\nDesign and author test cases for functionality, performance, scalability, and durability; execute both manual and automated tests, analyze test results, and report results \n\nContinually assess product quality, release readiness, and maintain existing ArcGIS Solutions \n\nPresent and evangelize solutions to internal and external audiences \n\nRequirements \n\n2+ years of professional experience in the defense industry along with experience in applying ArcGIS to support specific industry workflows \n\nDemonstrated ability to document and build GIS workflows \n\nCreative problem solver and a team player \n\nExcellent written and verbal communication skills \n\nBachelor’s degree in geography or related field \n\nRecommended Qualifications \n\nKnowledge of defense and intelligence workflows \n\nProgramming experience with scripting languages, such as Python or Arcade \n\nExperience with configuring web-based GIS applications \n\nExperience with ArcGIS Pro&nbsp; \n\n#LI-Ad1 \n\n#LI-Onsite \n\nTotal Rewards \n\nEsri’s competitive total rewards strategy includes industry-leading health and welfare benefits: m...",
+      "matchScore": 55,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5128319007",
+      "title": "Technical Consultant – Integrated Support",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5128319007?gh_jid=5128319007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "Enterprise GeoDB / SDE",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview A Technical Consultant will work directly with customers to support and implement ArcGIS enterprise systems through integrated support and premium support activities. A Technical Consultant will work closely with...",
+      "description": "Overview \n\nA Technical Consultant will work directly with customers to support and implement ArcGIS enterprise systems through integrated support and premium support activities. A Technical Consultant will work closely with enterprise customers to establish technical solutions, provide ongoing support, and help customers maximize their investment in GIS technology. This role focuses on technical troubleshooting, system administration, and customer success through hands-on enterprise system support. The position requires strong customer-facing skills and the ability to learn quickly while supporting complex enterprise implementations. \n\nJoin a team that is dedicated to fulfilling deep technical missions and providing tailored solutions that enhance customer experience and drive long term success across diverse industries and customer environments. \n\nThe Professional Services division is the consulting and implementation arm of Esri. We break ground in new markets, push the technology envelope and ultimately deliver transformational solutions to high profile clients worldwide. The Professional Services organization is comprised of nearly 1,000 talented business and technical professionals who strive every day to help our users be successful. \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nProvide technical support and guidance for ArcGIS Enterprise implementations and ongoing system administration for strategic customers. Support integrated support and premium support programs by troubleshooting complex technical issues and providing customer-facing technical consultation \n\nWork directly with enterprise geodatabases, including configuration, optimization, and troubleshooting across various database platforms \n\nAssist customers with ArcGIS Enterprise system requirements, design recommendations, and implementation best practices \n\nDe-escalate technical support situations and translate complex technical concepts into clear, understandable solutions for customers \n\nCollaborate with internal technical teams and support organizations to resolve customer issues and improve service delivery \n\nParticipate in customer onboarding activities and provide technical guidance during system setup and configuration \n\nSupport Linux-based system administration tasks and provide foundational system-level support \n\nLearn and adapt quickly to new technologies and support methodologies as customer needs evolve \n\nDocument technical solutions and contribute to knowledge base for tea...",
+      "matchScore": 55,
+      "matchTier": "good",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5181330007",
+      "title": "Product Engineer - Geospatial Data Science",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "New Delhi, Delhi, India",
+      "url": "https://www.esri.com/careers/5181330007?gh_jid=5181330007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Esri is the world leader in geographic information systems (GIS) and developer of ArcGIS, the leading mapping and analytics software used in 75 percent of Fortune 500 companies. At the Esri R&D Center-New Delhi, we are...",
+      "description": "Overview \n\nEsri is the world leader in geographic information systems (GIS) and developer of ArcGIS, the leading mapping and analytics software used in 75 percent of Fortune 500 companies. At the Esri R&D Center-New Delhi, we are applying cutting-edge AI and deep learning techniques to revolutionize geospatial analysis and derive insight from imagery and location data. We are passionate about applying data science and artificial intelligence to solve some of the world’s biggest challenges. \n\nOur team develops tools, APIs, and AI models for geospatial analysts and data scientists, enabling them to leverage the latest research in spatial data science, AI, and geospatial deep learning. Our product engineers provide a strong technical voice in the product development process and use the best tools available to build highly reliable, sustained, and evolutionary software. \n\nAs a Product Engineer, you will play a key role in ensuring the quality and usability of our geospatial AI tools, models, and libraries. You will design and implement test plans, write test code, and validate software, SDKs, and AI models to help deliver robust, high-quality products to our customers. This will also include performing, documenting, and teaching a wide variety of technical tasks, developing best practices, creating tutorials and documentation, and gathering requirements. If you are passionate about geospatial AI, have a deep understanding of the product and customer needs, and communicate effectively via writing and presentations, this is the place to be! \n\n Responsibilities \n\nDevelop and implement test plans and test cases, write test code, verify code changes, bug fixes for the relevant and related products to maintain product quality \n\nReview and analyse test results; report status on software quality and stability; test and certify software, SDK, and AI model quality \n\nTroubleshoot and triage customer issues, analyse user feedback to identify areas for improvement \n\nCollaborate with data scientists and engineers on the testing, documentation and release of tools, APIs and pretrained models for geospatial AI \n\nDevelop samples, tutorials, documentation, blog posts and presentation of product features \n\nDevelop pre-trained geospatial AI models for imagery, 3D datasets and text \n\nRequirements \n\n2 to 6 years of industry experience in a software development or QA environment, preferably in product-based or geospatial consulting companies \n\nHands-on experience in QA processes, implementing test plans, developing or managing test automation, and product certification \n\nProficien...",
+      "matchScore": 55,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5031888007",
+      "title": "Sr. Consultant - Natural Resources",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA / Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5031888007?gh_jid=5031888007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": true,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Enterprise",
+        "ArcGIS Pro / AGOL",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Work with us as we enable organizations to make meaningful decisions by leveraging location intelligence. The people you will support work across many industries, including governments (state, regional, and local...",
+      "description": "Overview \n\nWork with us as we enable organizations to make meaningful decisions by leveraging location intelligence. The people you will support work across many industries, including governments (state, regional, and local communities), NGO groups, private consultancies, environmental engineering, utilities, commercial, and others. Your work will empower people to make meaningful decision by leveraging location intelligence as it relates to environmental management, natural resources, land-use planning, and geodesign. The team you will work with is collaborative and forward leaning. They are problem solvers, listeners, facilitators, guides, and trusted advisors to thousands of ArcGIS users making a difference. We will benefit from the experience of working together as part of an extensive network of industry and technology experts.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position.&nbsp; \n\n Responsibilities \n\nWork with marketing and sales teams to develop new business \n\nManage complex projects and programs \n\nSupport customers with developing meaningful strategies that have long-term business \n\nSupport novel approaches to implementing Esri’s software in support of our customers across multiple industries as the capabilities of the software evolves \n\nFoster a sense of community among our customers, distributors, and partners \n\nInfluence key business processes that can be optimized by leveraging our technology \n\nLead project teams during the entire project lifecycle, including requirements, analysis, design, build, and implementation; collect and organize client requirements, objectives, and business workflows to translate into meaningful and actionable strategies and plans \n\nCreate and manage the scope, cost, schedule, and contractual deliverables through planning, tracking, quality assurance, change control, and risk management \n\nEstablish, develop, and expand relationships with customers, partners, and distributors to drive next-gen solutions \n\nWork with our marketing and sales teams to develop business into new markets \n\nLead innovative proposals and win work that showcases forward-leaning solutions; mitigate challenges through proper escalation to achieve project and program completion \n\nSupport the development of others though our network of organizational teams and professional communities \n\nRequirements \n\n8+ years of experience supporting the design, implementation, and administration of enterprise geospatial technology (ArcGIS Online, ArcGIS Pro, ArcGIS Enterprise, a...",
+      "matchScore": 55,
+      "matchTier": "good",
+      "matchReasons": [
+        "ArcGIS Enterprise Core (+40)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5218068007",
+      "title": "Sr. Product Engineer - National Imagery",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5218068007?gh_jid=5218068007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Pro / AGOL",
+        "ArcPy / Python",
+        "Imagery / Remote Sensing",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Help lead the way in developing advanced image analysis solutions for the defense and intelligence community. You see the big picture, understand how subsystems fit together, and enjoy mentoring others. You will design,...",
+      "description": "Overview \n\nHelp lead the way in developing advanced image analysis solutions for the defense and intelligence community. You see the big picture, understand how subsystems fit together, and enjoy mentoring others. You will design, test, document, and deploy innovative software solutions for the defense and intelligence communities that apply scientific principles in photogrammetry, remote sensing, and AI into innovative geospatial software capabilities. You thrive on defining critical functionality, shaping user experiences, and ensuring quality at every stage. \n\n Responsibilities \n\nDesign, document, and test industry leading software solutions for imagery products supporting common defense and intelligence formats such as NITF, GeoTIFF, CADRG and MISB compliant video (FMV) \n\nCollaborate with software developers to integrate and test community analytical toolkits and libraries into ArcGIS \n\nOrchestrate and document results from defense and intelligence holistic lab testing \n\nCollaborate with software developers on software project teams designing and building new software and planning for future releases \n\nDefine, document, and prioritize user requirements and develop best practices for using GIS software in various real-world remote sensing scenarios \n\nPotentially lead the design, development, and documentation of automated QA plans and tests (Standard Operating Procedures (SOPs), image quality metric evaluations and regression testing) \n\nRequirements \n\n5+ years of engineering experience working on COTS or GOTS software products \n\nAdvanced experience in remote sensing, image processing, photogrammetry, or image analysis \n\nProven ability to lead major testing or design efforts and mentor others \n\nStrong skills in preparing and automating test strategies and cases \n\nExperience managing project timelines and dependencies \n\nExcellent written and verbal communication skills \n\nAble to work with controlled unclassified information (CUI) \n\nBachelor’s degree in geography, engineering, remote sensing, photogrammetry, or a related field \n\nU.S. citizenship with the ability to obtain a U.S. Top Secret clearance with SCI access \n\nRecommended Qualifications \n\nMaster’s degree in geography, engineering, remote sensing, photogrammetry, or a related field \n\nExperience in the defense and/or intelligence communities \n\nProficiency in modern programming languages (Python, C#, etc.) for validation and sample development \n\nFamiliarity with NITF format and multiple image modalities \n\nExperience with ArcGIS Pro, ENVI, Socet GXP, Erdas, or RemoteView \n\nExperience as a Scrum Master...",
+      "matchScore": 55,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "him_1580870381",
+      "title": "GIS / Geospatial Platform Integration Specialist",
+      "company": "Corus International",
+      "companyLogo": "https://cdn-images.himalayas.app/re7i8ydy9pw9ng091avg0tk9r2sj",
+      "location": "Remote (Kenya)",
+      "url": "https://himalayas.app/companies/corus-international/jobs/gis-geospatial-platform-integration-specialist?utm_source=api",
       "sourceId": "himalayas",
       "sourceName": "Himalayas Remote",
-      "postedAt": "2026-12-05T10:36:09Z",
+      "postedAt": "2026-12-12T17:43:11Z",
       "workType": "contract",
       "remoteScope": "regional",
       "regionCategory": "remote_regional",
@@ -5619,11 +4650,9 @@ window.__PRELOADED_JOBS__ = {
       "isArcGISEnterprise": false,
       "isMiddleEast": false,
       "salary": "",
-      "tags": [
-        "QGIS / Open Source"
-      ],
-      "excerpt": "Overview Handshake is looking for skilled QGIS users to support AI research through flexible, hourly contract work. This is not a traditional job. You'll draw on your hands-on experience with geographic information systems,...",
-      "description": "Overview \n Handshake is looking for skilled QGIS users to support AI research through flexible, hourly contract work. This is not a traditional job. You'll draw on your hands-on experience with geographic information systems, spatial data analysis, or environmental mapping to evaluate AI-generated content and provide feedback that helps AI better understand GIS tasks and spatial data workflows. \nThis is an ongoing, project-based opportunity you can take on alongside anything else you have going on. \nDetails \n\nThe position is remote and asynchronous - work independently from wherever you are. \n\nFlexible hours and the ability to work remotely, with no minimum commitment to hours. \n\nProject work includes and is not limited to developing domain-specific prompts and evaluating LLM responses. \n\nLearn new skills while contributing to the changing world of AI across various disciplines. \n\nPlacement into a project will be dependent on project availability. \n \nQualifications \n\nMust have at least 1+ year of work experience using one or more of the following tools: \n\nQGIS \n\nAnd other related technical tools \n\nCapacity to work asynchronously with AI research teams. \n \nF-1 students who are eligible for CPT or OPT may be eligible for projects on Handshake AI. Work with your Designated School Official to determine your eligibility. If your school requires a CPT course, Handshake AI may not meet your school’s requirements. STEM OPT is not supported. See our Help Center article for more information on what types of work authorizations are supported on Handshake AI. \nOriginally posted on Himalayas",
+      "tags": [],
+      "excerpt": "Job Title: GIS / Geospatial Platform Integration Specialist Job Type: Consultant, Key Expert (up to 50 person-days over 56 weeks) Reporting Manager: Team Leader (K-1) Business Unit: Cadasta Foundation (AUDA-NEPAD Africa RISE...",
+      "description": "Job Title: GIS / Geospatial Platform Integration Specialist \n Job Type: Consultant, Key Expert (up to 50 person-days over 56 weeks) \n Reporting Manager: Team Leader (K-1) \n Business Unit: Cadasta Foundation (AUDA-NEPAD Africa RISE Gateway) \n Office: Remote \n Date: December 11, 2026 \nThe Organization \n Corus International is the parent of a family of world-class organizations working to deliver the holistic, lasting solutions needed to end extreme poverty once and for all. We are a global leader in international development, with 150 years of combined experience across our brands. Our nonprofit and for-profit subsidiaries include IMA World Health and its fundraising brand Corus World Health, Lutheran World Relief, CGA Technologies, Ground Up Investing, and Farmers Market Brands. Our more than 400 employees around the globe are experts in their fields and dedicated to helping the world's most vulnerable people break the cycle of poverty and lead healthy lives. \nAt Corus we believe that good only grows stronger and we reflect that belief in our workplace culture. We value every employee's specialized area of expertise and nurture professional growth. We promote an engaging and supportive work environment, where employees feel enabled and driven to innovate, learn and collaborate. And because our subsidiaries often function as partners, our employees have the opportunity to work across our enterprise family. \nAbout Cadasta Foundation and Corus International \n \nCadasta Foundation is a global nonprofit technology and advisory organization dedicated to advancing equitable and inclusive land and resource governance. Through innovative digital tools, geospatial technologies, technical advisory services, and institutional capacity strengthening, Cadasta empowers communities, governments, civil society organizations, and development partners to document and secure land and resource rights, improve natural resource management, strengthen climate resilience, and support evidence-based decision-making. \nCadasta is a subsidiary of Corus International , a family of world-class organizations working together to deliver holistic, sustainable solutions to end extreme poverty. With 150 years of combined experience, Corus brings together complementary expertise in agriculture, health, economic development, climate resilience, technology, and institutional strengthening to improve the lives and livelihoods of vulnerable populations worldwide. \nAs part of the Corus family, Cadasta offers employees the opportunity to work within a dynamic, multidisciplinary, and globally connec...",
       "matchScore": 54,
       "matchTier": "good",
       "matchReasons": [
@@ -5635,7 +4664,38 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_2010940100",
+      "id": "him_1754411786",
+      "title": "Technical Support Analyst (Geospatial)",
+      "company": "Broaden Management Partners",
+      "companyLogo": "https://cdn-images.himalayas.app/a8mfy9er7d0uhqxgxkb3b6ns539x",
+      "location": "Remote (United Kingdom)",
+      "url": "https://himalayas.app/companies/broaden-management-partners/jobs/technical-support-analyst-geospatial?utm_source=api",
+      "sourceId": "himalayas",
+      "sourceName": "Himalayas Remote",
+      "postedAt": "2026-12-12T16:25:06Z",
+      "workType": "full_time",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": false,
+      "isEsriStack": false,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "GBP 35000 - 45000",
+      "tags": [],
+      "excerpt": "Technical Support Analyst (Geospatial & Data) | Geospatial Risk & Insurance Intelligence Platform | Remote (UK) | Full-Time | £35K - £45K + Benefits About the Company Our client is a fast-growing UK SaaS company transforming how...",
+      "description": "Technical Support Analyst (Geospatial & Data) | Geospatial Risk & Insurance Intelligence Platform | Remote (UK) | Full-Time | £35K - £45K + Benefits \nAbout the Company \nOur client is a fast-growing UK SaaS company transforming how insurers, brokers, and financial services organisations use location intelligence and spatial data. Their cloud-native platform combines geospatial, property, and environmental datasets with powerful APIs and AI-driven capabilities - helping customers replace fragmented, manual workflows with scalable, data-led underwriting and risk decisions. \nTrusted by leading insurers and financial institutions, their culture is collaborative, pragmatic, and fiercely customer-focused. They move quickly, value evidence over opinion, and are committed to building products that solve genuine customer problems. \nAs they continue to scale their customer base, they are looking for a proactive, technically capable Technical Support Analyst to elevate their customer support function and drive first-line technical resolution. \nAbout the Role \nThis is a technical product and data support role, not a traditional IT helpdesk position. You will act as the analytical frontline for enterprise customers - taking complete ownership of technical enquiries, investigating API and data anomalies, and guiding issues through to full resolution in line with SLAs. \nRather than simply administering tickets, you will dig into the data to understand why an issue occurred, spot recurring product trends, and streamline support processes. By increasing first-line resolution and reducing escalations to senior engineering and specialist teams, you will directly shape a scalable, proactive customer experience. \nKey Responsibilities \n\nTriage, investigate, and own customer enquiries from initial contact through to full resolution within agreed SLAs, maintaining clear, empathetic communication throughout. \n\nTroubleshoot data discrepancies, platform configurations, and API queries, using SQL and diagnostic tools to pinpoint root causes rather than passing tickets straight to engineering. \n\nIdentify recurring customer friction points, product bugs, and documentation gaps—proposing process improvements and self-service enhancements to scale the support function. \n\nPartner closely with engineering, product, and data teams to escalate complex edge cases cleanly with full reproduction steps and diagnostic evidence. \n\nBuild trusted relationships with technical users and client analysts, ensuring they get maximum value out of the location intelligence platform. \n \nSkills & Competencie...",
+      "matchScore": 54,
+      "matchTier": "good",
+      "matchReasons": [
+        "Geospatial / GIS Stack (+20)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Remote (Region-Specific) (+13)",
+        "Fresh (<7d) (+4)"
+      ]
+    },
+    {
+      "id": "him_54533485",
       "title": "GIS Analyst - Fully Remote | Upto $50/hr Part-time",
       "company": "Mercor",
       "companyLogo": "https://cdn-images.himalayas.app/6jo5q9nua35jgtdfm41nq6b7ocqf",
@@ -5669,7 +4729,7 @@ window.__PRELOADED_JOBS__ = {
       "title": "Sr. Partner Manager - System Integrators",
       "company": "Esri",
       "companyLogo": "",
-      "location": "St. Louis, MO - Globe / Vienna, Virginia, United States / Redlands, CA / Minneapolis, MN / San Antonio, TX / Olympia, WA",
+      "location": "St. Louis, MO - Globe / Vienna, Virginia, United States / Philadelphia, PA / San Antonio, TX / Minneapolis, MN",
       "url": "https://www.esri.com/careers/5309683007?gh_jid=5309683007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
@@ -5697,7 +4757,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1949145410",
+      "id": "him_1691184733",
       "title": "GIS Specialist (Technician – Levels 1 and 2)",
       "company": "ProSidian Consulting, LLC",
       "companyLogo": "https://cdn-images.himalayas.app/0fgsan3hjd35cyrzrdjoru6gz1gn",
@@ -5794,167 +4854,6 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5246590007",
-      "title": "Incident Response Product Security Engineer II",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA / Remote Eligible, US",
-      "url": "https://www.esri.com/careers/5246590007?gh_jid=5246590007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-11-03T14:01:48Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Join Esri’s Software Security and Privacy team and play a critical role in protecting the technology that powers how organizations around the world understand and use geographic information. As an Incident Response...",
-      "description": "Overview \n\nJoin Esri’s Software Security and Privacy team and play a critical role in protecting the technology that powers how organizations around the world understand and use geographic information. As an Incident Response Product Security Engineer, you’ll sit at the intersection of software security, privacy, engineering, and product development. You'll help turn complex security challenges into meaningful improvements across Esri’s products and the ArcGIS platform. \n\nThis is an opportunity to make a visible impact in a highly collaborative, fast-moving environment where your technical perspective will help shape how Esri identifies, understands, and responds to emerging security and privacy risks. You’ll work alongside talented engineers, security professionals, product teams, and customers, bringing curiosity, sound technical judgment, and a continuous-improvement mindset to some of the most important challenges in software security. \n\nIf you enjoy digging into complex problems, connecting technical findings to real-world risk, and influencing how teams build more secure software, this role offers the opportunity to make a meaningful difference at global scale. \n\n Responsibilities \n\nUse FIRST PSIRT Framework to implement and advance the Incident Response Lifecycle \n\nValidate, research, and translate identified security and privacy findings into concise issues \n\nEffectively communicate the outcomes of vulnerability investigations \n\nFacilitate red-teaming exercises to evaluate application security \n\nIdentify common patterns of vulnerability and privacy risk exposure \n\nEffectively communicate and present software security and privacy risk metrics \n\nWrite and maintain SOPs, processes, best practices, and procedural documents \n\nCollaborate with development teams and contribute to security best-practice technical papers, security advisories, and blogs \n\nRequirements \n\n2+ years of experience with CSIRT, CIRT, or PSIRT functions in an enterprise-scale environment \n\nSolid grasp of FIRST, OWASP top 10, SANS Top 25, CVE, and other frameworks \n\nExperience with BURP Suite or similar automated security testing tools \n\nDeep knowledge of Windows, Linux, cloud computing, and networking concepts \n\nDeep understanding of common security weaknesses and attack/defense methodologies \n\nStrong written and verbal communication skills, proven attention to detail \n\nAbility to track, lead, and set priorities for numerous parallel projects and tasks \n\nBachelor’s degree in computer science, engineering, information systems, data science, or related field \n\nVisa sponsorship is no...",
-      "matchScore": 54,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5221998007",
-      "title": "Sr. Business Systems Analyst - Digital Platforms",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5221998007?gh_jid=5221998007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Join a high-performing team delivering enterprise digital and marketing platforms that enable scalable, data-driven customer experiences across Esri. This role focuses on analyzing business processes, defining...",
-      "description": "Overview \n\nJoin a high-performing team delivering enterprise digital and marketing platforms that enable scalable, data-driven customer experiences across Esri. This role focuses on analyzing business processes, defining requirements, and delivering solutions across Content Management Solutions (CMS), web applications, data and reporting platforms, enterprise integrations, and marketing technologies.\nYou are energized by solving complex system challenges, improving operational efficiency, and translating business needs into effective digital solutions. By understanding how work happens across the organization, you will help design smarter processes, enhance platform capabilities, and drive measurable business outcomes. \n\n Responsibilities \n\nLead requirements discovery and analysis efforts through stakeholder interviews, workshops, process reviews, workflow analysis, and other business and systems analysis techniques. \n\nAnalyze complex business processes, digital platforms, and technical requirements to identify opportunities for process optimization, automation, and improved customer experiences. \n\nTranslate business objectives into detailed functional, technical, integration, and data requirements that support scalable enterprise solutions. \n\nPartner with business stakeholders, product owners, architects, developers, and platform administrators to design and deliver digital solutions across content management systems, web applications, enterprise platforms, and marketing technologies. \n\nDevelop and maintain business and technical documentation including process models, workflow diagrams, business requirements, functional specifications, user stories, acceptance criteria, data mappings, API specifications, and system integration documentation. \n\nSupport the enhancement and optimization of enterprise content management systems (CMS), digital experience platforms, and customer-facing web applications. \n\nCollaborate with engineering teams to support system integrations, testing activities, production releases, and post-deployment support throughout the software development lifecycle. \n\nFacilitate backlog refinement, prioritization, roadmap planning, and Agile delivery activities while balancing business objectives, technical feasibility, and platform considerations. \n\nSupport privacy, compliance, data governance, and consent management initiatives, including integrations with enterprise governance platforms and regulatory requirements. \n\nEvaluate emerging technologies, AI-enabled solutions, and digital platform capabilities to identify opportunities that im...",
-      "matchScore": 54,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5217496007",
-      "title": "Sr. Business Intelligence Analyst - Sensitive Data Management",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5217496007?gh_jid=5217496007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview This role is intended for a senior Business Intelligence Analyst who can operate across business process discovery, requirements engineering, data analysis, and migration validation. The analyst will work directly with...",
-      "description": "Overview \n\nThis role is intended for a senior Business Intelligence Analyst who can operate across business process discovery, requirements engineering, data analysis, and migration validation. The analyst will work directly with Finance and HR subject matter experts to understand current-state data warehouse usage, document the future-state needs for Fabric, and help engineering teams convert business requirements into actionable technical specifications. The role involves sensitive Human Resources and Finance data, the BA should be comfortable documenting restricted data elements, role-based access needs, data quality expectations, and validation evidence while maintaining appropriate confidentiality and auditability. \n\nBe part of a dynamic collaborative environment and join the team at our stunning campus in Redlands, CA, where your analytical skills will help drive strategic business decisions. \n\n Responsibilities \n\nPartner with Finance, HR, and technical stakeholders to gather, analyze, and document business, functional, non-functional, reporting, and security requirements \n\nFacilitate workshops to understand current-state processes, reporting needs, data warehouse usage, pain points, controls, and business objectives \n\nTranslate business requirements into implementation-ready specifications, including source-to-target mappings, transformation rules, business logic, exception handling, and acceptance criteria \n\nCreate and maintain project documentation, including process flows, data dictionaries, data models, requirements traceability matrices, report mockups, and decision logs \n\nCollaborate with data engineers and subject matter experts to define business rules, resolve requirements gaps, validate assumptions, and support development planning \n\nDesign and coordinate validation activities for migrated data products, including tables, dimensions, facts, semantic models, and reports using reconciliation, testing, and defect tracking methodologies \n\nEstablish and maintain data quality, validation, parity reporting, and operational monitoring solutions using Power BI or similar analytics tools \n\nDocument and support governance, security, and compliance requirements, including data classifications, PII, compensation-related data, role-based access controls, row-level security, data masking, retention, lineage, and audit requirements \n\nLead user acceptance testing (UAT) activities, including test planning, script development, readiness assessments, sign-off processes, and post-migration validation support \n\nServe as the primary liaison between business an...",
-      "matchScore": 54,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5251011007",
-      "title": "Technical Consultant - Utilities",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Denver, CO - Louisville / Charlotte, NC - Arboretum / Redlands, CA / St. Louis, MO - Westport",
-      "url": "https://www.esri.com/careers/5251011007?gh_jid=5251011007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview In this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new...",
-      "description": "Overview \n\nIn this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new implementation patterns. You will provide solutions and thought leadership while promoting the use of Esri technology to enable customer success and support its development and growth into new domains by working closely with industry experts throughout the company. \n\nThis team supports our Utilities clients. You will be part of a talented cross-functional team of dynamic and passionate consultants and project managers to deliver solutions that enable our customers to make a difference in communities around the world. You will be part of a delivery team that implements critical technologies that improve quality, reliability and accessibility to data and geospatial capabilities. \n\nThe Professional Services division is the consulting and implementation arm of Esri. We break ground in new markets, push the technology envelope and ultimately deliver transformational solutions to high profile clients worldwide. The Professional Services organization is comprised of nearly 1,000 talented business and technical professionals who strive every day to help our users be successful.&nbsp; \n\nEsri has a relocation assistance program for the Denver, CO area. \n\n Responsibilities \n\nBe a thought leader . Advise customers regarding innovative solutions using Esri technology and content to help them make better decisions. Recommend relevant strategies, architectures, and solutions and work with customers to prepare implementation and migration strategies. \n\n Understand our customers and know their business.  Understand how Esri’s technology can help businesses be more successful. Be familiar with key business processes in commercial organizations, including retail, banking and financial services, insurance, and manufacturing. \n\n Enable our customers to be successful. Work closely with customers to identify, design, and certify key GIS workflows for the ArcGIS platform. Provide configuration guidance and best practices to customers and understand how Esri’s technology enables the customer’s stated vision. Collaborate with customer IT organizations to align their technical objectives and business goals with Esri’s technology platform. \n\n Develop and grow business.  Provide business development support toward technology and implementation patterns with new and existing customers. \n\n Collaborate with Esri’s practice managers and marketing and sales te...",
-      "matchScore": 54,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5218958007",
-      "title": "Business Analyst",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5218958007?gh_jid=5218958007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Web & Field Apps",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As a Business Analyst in our Enterprise Business Intelligence team, you will engage with leadership throughout the organization to understand business challenges and information needs, assess data availability and...",
-      "description": "Overview \n\nAs a Business Analyst in our Enterprise Business Intelligence team, you will engage with leadership throughout the organization to understand business challenges and information needs, assess data availability and quality, design data visuals, and implement endorsed information products. \n\nJoin our busy collaborative team fully onsite at our beautiful campus in Redlands, CA. \n\n Responsibilities \n\nElicit requirements using a variety of techniques including interviews, workshops, surveys, and analysis of existing processes, documentation, and information products \n\nProduce project artifacts including requirements documentation, use cases, business process modeling through workflows, data models, permissions models, RACI matrices, and data visuals \n\nUse creativity and analytical skills to evaluate information gathered from multiple sources, reconciling conflicts and distilling high-level information into detailed requirements \n\nCollaborate with team members and colleagues to analyze information, define and prioritize requirements, evaluate potential solutions, provide recommendations to stakeholders, and deliver meaningful information products \n\nWork closely with the enterprise data management team to ensure data requirements can be met within acceptable response times and reliability \n\nProduce dashboards and reports using Power BI and regularly review for new features and functionality \n\nRequirements \n\n2+ years of direct work experience in a business analyst capacity supporting business intelligence \n\nExceptional communication, presentation, and organizational skills; ability to adapt communication style and message based on audience (peers, stakeholder, executives) and subject matter \n\nExcellent interpersonal skills including diplomacy, negotiating, reasoning, problem solving, and influence \n\nStrong analytical skills, including a thorough understanding of how to interpret business needs \n\nStrong facilitation skills to gain requirements from various personalities across the organization \n\nAbility to set priorities, plan, and independently execute tasks in a structured manner while working in a fast-paced environment \n\nAbility to develop strong interdepartmental and cross-functional working relationships \n\nDetail oriented and flexible&nbsp; \n\nVisa sponsorship is not available for this posting. Applicants must be authorized to work for any employer in the US \n\nBachelor’s degree in business, mathematics, or related field \n\nRecommended Qualifications \n\nPrior experience designing and building information products supporting Human Resources or Operati...",
-      "matchScore": 54,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "E2E Admin Workflows (+3)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
       "id": "sr_AECOM2_744000147455846",
       "title": "GIS Analyst",
       "company": "AECOM",
@@ -6024,7 +4923,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_321485325",
+      "id": "him_893313424",
       "title": "Consulting und Technischer Kundensupport (m/w/d) für Infrastruktur & GIS",
       "company": "Mensch und Maschine",
       "companyLogo": "https://cdn-images.himalayas.app/3ka8gnm56xi3752ee7cz04ok8uzb",
@@ -6055,37 +4954,6 @@ window.__PRELOADED_JOBS__ = {
         "E2E Admin Workflows (+6)",
         "Geospatial Title (+11)",
         "Remote (Region-Specific) (+13)"
-      ]
-    },
-    {
-      "id": "esri_5259872007",
-      "title": "GIS Account Manager – Commercial Forestry",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Denver, CO - Louisville / San Antonio, TX",
-      "url": "https://www.esri.com/careers/5259872007?gh_jid=5259872007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-11-18T01:38:39Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview We invite you to bring your experience and passion for Commercial Forestry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Commercial Forestry account team. We’re...",
-      "description": "Overview \n\nWe invite you to bring your experience and passion for Commercial Forestry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Commercial Forestry account team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps new and existing Commercial Forestry customers optimize and expand adoption of Esri technology, identify new areas of growth, and share expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for organizations. Maintain a healthy pipeline of business growth opportunities for new and existing customers. Leverage social media and other avenues to build your professional network. Participate and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers for an organization. Understand customer budgeting and acquisition processes. Use solution selling skills to understand the needs and business challenges of customers. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to the Commercial Forestry industry. Consistently conduct research and pursue professional development to anticipate customer needs and trends that may impact them. \n\n Deliver results. Successfully execute the account management and sales processes for all opportunities. Use whiteboard sessions and other techniques to support visual storytelling and propose solutions that best meet the need of the customer. \n\n Collaborate with your team. Leverage your domain knowledge when working with teams across Esri to define and execute account strategies. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n2+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience creating partnerships, and establishing yourself as a trusted advisor with customers \n\nUnderstanding of account management, account planning and opportunity strategy creation \n\nDemonstrated knowledge of Commercial Forestry and ne...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
       ]
     },
     {
@@ -6121,15 +4989,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5279693007",
+      "id": "esri_5279701007",
       "title": "GIS Account Manager – Oil and Gas",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Denver, CO - Louisville / San Antonio, TX",
-      "url": "https://www.esri.com/careers/5279693007?gh_jid=5279693007",
+      "location": "San Antonio, TX / Denver, CO - Louisville",
+      "url": "https://www.esri.com/careers/5279701007?gh_jid=5279701007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-11-09T18:23:28Z",
+      "postedAt": "2026-11-09T18:23:29Z",
       "workType": "full_time",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -6183,445 +5051,6 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5147161007",
-      "title": "GIS Industry Solutions Specialist - Infrastructure",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA / Philadelphia, PA / Denver, CO - Louisville / Vienna, Virginia, United States / Charlotte, NC - Ballantyne",
-      "url": "https://www.esri.com/careers/5147161007?gh_jid=5147161007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "BIM / GIS",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Leverage your industry experience and subject matter expertise across a diverse range of Infrastructure industries to identify, craft, and deliver industry content and execute campaigns that support targeted goals and...",
-      "description": "Overview \n\nLeverage your industry experience and subject matter expertise across a diverse range of Infrastructure industries to identify, craft, and deliver industry content and execute campaigns that support targeted goals and objectives. As an Infrastructure industry specialist, you will research and report on trends, technological requirements, market needs, and other factors that affect the infrastructure organizations and collaborate with key internal stakeholders to help define, execute, and measure the infrastructure go-to-market industry plan. This role requires a diverse set of subject matter expertise across many industries with real applied knowledge and experience working with GIS, Reality Mapping, Digital Twins and other cross industry domains (Electric, Gas, Telecom, AEC, Water, Rail). \n\n Responsibilities \n\nCreate, manage, and execute campaign tactics and related internal communications to meet Industry campaign success goals, including \n\nConferences, trade shows, seminars, webinars, and workshops \n\nCollateral including blogs, white papers, brochures, and articles \n\nWeb and social media \n\nPress media and advertising \n\nAlign and collaborate with multiple Esri teams including marketing, sales, product development, international distributors, training, and partner teams to successfully deliver campaigns and qualified leads \n\nWork with Industry Managers and Marketing Specialists to track campaign progress at every step and proactively work with internal and external customers to steer activities in the right direction \n\nSupport a regular cadence of content (such as webinars, customer success stories, eBooks, social media, blogs, and more) that drives awareness, demand, and community \n\nDraw upon industry knowledge, research, writing, and collaboration skills \n\nResearch, evaluate, and lead efforts on strategic industry positioning specific to the higher level Infrastructure industries; gain validation by internal and external experts \n\nCollaborate across business development and professional services teams for identification of industry-specific solutions requirements and the development of industry offers \n\nDevelop and maintain a strong user community through printed material, on- line forums, and user groups \n\nDevelop deep GIS domain expertise and be responsible for providing product demonstrations and industry expertise to support press and analyst briefings, partner engagements, and customer meetings \n\nRequirements \n\n5+ years of experience working in Infrastructure-related industries \n\nKnowledge of GIS and GIS applications within the infrast...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5024821007",
-      "title": "Sr. Product Manager – ArcGIS Online",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5024821007?gh_jid=5024821007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcGIS Pro / AGOL",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Organizations use ArcGIS Online to publish, share, and collaborate with maps, apps, data, and services at scale - and they expect reliability and performance. As a Senior Product Manager on the ArcGIS Online team, you...",
-      "description": "Overview \n\nOrganizations use ArcGIS Online to publish, share, and collaborate with maps, apps, data, and services at scale - and they expect reliability and performance. As a Senior Product Manager on the ArcGIS Online team, you will help us scale by strengthening the governance, process, and coordination that align us with stakeholders, connected to customers and colleagues, and able to deliver enhancements and new features end to end. \n\nYour focus is to build operating mechanisms that turn market signals, customer insights, and ideas into clear, collaborative decisions that are documented and executed. By making opportunity framing, prioritization, and communication more consistent, you will help the team move faster, improve roadmap confidence, and ensure the customer voice is represented. \n\nThis role is based in Redlands and is a hands-on individual contributor position. You will partner closely with product development leads, engineering, program management, marketing, sales, support, and other stakeholders to drive clarity in ambiguous areas and keep initiatives aligned on scope and intent. \n\n Responsibilities \n\nCollectively, the following responsibilities focus on improving idea intake and decision clarity, coordinating cross‑cutting requirements, representing consistent customer priorities, turning usage data into decision‑ready insight, and aligning PM, development, and marketing teams as ArcGIS Online continues to scale. \n\nOwn idea intake and backlog governance (triage, evaluation, prioritization, and clear decisions/ownership) \n\nImprove decision quality by clarifying problems, success criteria, dependencies, and tradeoffs before delivery \n\nCoordinate cross-team requirements and priorities, aligning PM, engineering, and go-to-market partners on scope and sequencing \n\nProvide regular, decision-ready updates on adoption, trends, risks, and cross-team impacts to keep stakeholders aligned \n\nEstablish scalable operating rhythms and lightweight templates that improve intake, planning, and consistent decision documentation \n\nRepresent customer themes in cross-feature planning and ensure they are reflected in priorities and roadmaps \n\nUse analytics and telemetry to identify key patterns, gaps, and opportunities, and share insights to guide product decisions \n\nRequirements \n\n5+ years in product, program, or technical project management for software products \n\nExperience building and running product operating rhythms (intake/triage, backlog governance, prioritization, planning cadences, decision documentation) \n\nProven ability to align cross-functional p...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5260826007",
-      "title": "Lead GIS Solution Engineer - Defense",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Denver, CO - Louisville / Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5260826007?gh_jid=5260826007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Esri is seeking a lead GIS Solution Engineer to serve as a technical leader and trusted advisor to Defense and Intelligence organizations. You will bring deep ArcGIS expertise, mission knowledge, and sound judgment to...",
-      "description": "Overview \n\nEsri is seeking a lead GIS Solution Engineer to serve as a technical leader and trusted advisor to Defense and Intelligence organizations. You will bring deep ArcGIS expertise, mission knowledge, and sound judgment to complex customer challenges involving multiple stakeholders, technologies, and operational priorities. They inspire customers supporting mission-critical work pushing GIS to new heights. Not only do they create innovative solutions, they talk about solutions in ways that get others excited about the power of GIS technology. \n\nYou will connect ArcGIS capabilities to missions such as GEOINT, ISR, command and control, situational awareness, planning, readiness, logistics, and enterprise decision-making. Your work will span hands-on technical discussions, enterprise architecture decisions, mission-focused demonstrations, and strategic conversations with senior leaders. \n\nAt Esri, your ideas and curiosity are celebrated, and a growth mindset isn’t just encouraged – it’s the standard. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert Defense and Intelligence. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Support and mentor team members in challenging and complex customer engagements. Influence and inspire internal product direction across Esri. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and trade shows. \n\nRequirements \n\n8+ years of experience with Esri technology using creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n5+ years of experience in Defense, the Intelligence Community, GEOINT, National Security, or closely related mission environments \n\nAd...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5259762007",
-      "title": "Sr. GIS Partner Manager - Utilities, Telecom, Rail",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA / Charlotte, NC - Ballantyne / Denver, CO - Louisville",
-      "url": "https://www.esri.com/careers/5259762007?gh_jid=5259762007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Our senior partner managers build and strengthen relationships with systems integrators and business partners to collaboratively sell and promote the adoption of Esri’s technology. We invite you to use your experience...",
-      "description": "Overview \n\nOur senior partner managers build and strengthen relationships with systems integrators and business partners to collaboratively sell and promote the adoption of Esri’s technology. We invite you to use your experience and passion to increase revenue, drive Esri’s presence in utilities, telecom, and rail, and identify key partner solutions. You will work closely with internal teams across the organization and Esri’s distributor network to help partners take full advantage of our technology and market presence. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nCollaborate with others. Work with Esri account managers, business development, and industry marketing leads to develop sales and marketing plans for partners. Assist, support, and drive business partners in closely aligning their development, marketing, and sales plans with Esri’s strategic goals and objectives. Actively share knowledge and support and mentor team members within your team.&nbsp; \n\n Drive opportunities. Actively seek sales and sales development opportunities with existing partners and systems integrators. Help align the needs of Esri sales teams with partners’ offerings and capabilities to drive new or further existing sales goals. Leverage CRM to manage opportunities and drive the buying process. \n\n Drive results. Identify and engage with new and existing key and major growth partners in the Esri Partner Network Program. Engage select partners in crafting and executing go to market plans. Assist business partners in defining/refining/renewing/reviewing Esri-based solutions and offerings. \n\n Be a strategic leader. Help drive Esri’s Partner Network business goals and procedures internally and externally. Be a balanced advocate in support of both the Partner and Esri’s strategic and tactical goals, at scale. Attend key events to present on behalf of Esri and work to recruit new business partners. \n\nRequirements \n\n5+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience working in and supporting utilities, telecom, or rail \n\nExperience managing the sales cycle, creating partnerships, and establishing yourself as a trusted advisor \n\nDomestic and International experience with a business partner network and systems integrators \n\nExpert visual storyteller and negotiator across all levels of an organization \n\nAdvanced experience creating and managi...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5259892007",
-      "title": "Sr. GIS Account Manager – Utilities, Telecom, Rail",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA / Charlotte, NC - Ballantyne / Denver, CO - Louisville / Remote Eligible, US / Philadelphia, PA / United States",
-      "url": "https://www.esri.com/careers/5259892007?gh_jid=5259892007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview We invite you to bring your experience and passion for the infrastructure industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Infrastructure account team. We’re...",
-      "description": "Overview \n\nWe invite you to bring your experience and passion for the infrastructure industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Infrastructure account team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps our new and existing electric, gas, telecom, and rail customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for large, complex organizations. Create new opportunities within high-level accounts and deepen relationships. Participate in and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate advanced industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers within organizations and gain access to executive, enterprise-level decision makers. Understand complex customer budgeting and acquisition processes. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to the infrastructure industry. Consistently conduct research and pursue professional development to ensure competitive knowledge. Use your innovative whiteboarding and presentation skills to support visual storytelling. \n\n Deliver results. Proactively execute the account management and sales processes for all opportunities in order to meet revenue goals. Continually evaluate work in terms of its contribution to meeting customer needs. \n\n Collaborate with others. Lead account strategies by consistently collaborating with teams across Esri and Esri business partners. Actively share knowledge and support/mentor team members. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n5+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience managing the sales cycle, creating partnerships, and establishing yourself as a trusted advisor with large customers \n\nPossess financial and business acumen to build compelling account growth strategies \n\nAdva...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5039106007",
-      "title": "GIS Industry Solutions Specialist - Rail",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA / Charlotte, NC - Arboretum / Denver, CO - Louisville / Philadelphia, PA / Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5039106007?gh_jid=5039106007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Web & Field Apps",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Leverage your transportation industry experience to inform, educate, and inspire Esri users and prospects in the Rail Industry. Identify, craft, and execute marketing campaigns that support targeted goals and objectives....",
-      "description": "Overview \n\nLeverage your transportation industry experience to inform, educate, and inspire Esri users and prospects in the Rail Industry. Identify, craft, and execute marketing campaigns that support targeted goals and objectives. As an industry specialist, you will research and report on financial, technological, and other factors that affect the Rail market and collaborate with key internal stakeholders to help define, execute, and measure the Rail Industry marketing plan. \n\n Responsibilities \n\nAssist Industry Managers in engaging with marketing, sales, products, professional services, international distributors, education, and partner teams to deliver campaign tactics successfully \n\nSupport a regular cadence of content (such as webinars, customer success stories, eBooks, social media, blogs, and more) that drives awareness, demand, and community \n\nDraw upon industry knowledge, research, writing, and collaboration skills \n\nPrepare for, manage logistics and personally engage in rail industry-related conferences, tradeshows, seminars, webinars, and user group meetings \n\nContribute to the growth of the Rail Industry community on social media and the Esri Community \n\nWork collaboratively with marketing staff to create, manage, and execute campaign tactics, including effective internal communications, to meet team goals \n\nTrack campaign progress and proactively work with internal and external customers to move activities forward \n\nPrepare content using rail industry knowledge, research, and relationships, including presentations, StoryMaps, eBooks, blogs/articles, technical papers, web, social media, press, and advertising \n\nResearch, evaluate, and assist efforts on strategic industry positioning and gain validation by internal and external experts \n\nDevelop deep GIS domain expertise and be responsible for providing industry expertise to support internal requests, partner engagements, and customer meetings \n\nRequirements \n\n5+ years of experience in a transportation discipline focused on the Rail market \n\nKnowledge of GIS and its application within the Rail Industry \n\nExcellent communication skills to include written, verbal, and presentation \n\nHighly organized, self-motivated, and have a strong ability to multi-task activities with shifting priorities \n\nQuick learner with a positive attitude \n\nStrong decision-making, problem-resolution, and creative thinking skills \n\nTeam player with strong interpersonal skills \n\nAbility and willingness to travel \n\nBachelor's degree in planning, GIS, geography, or public/business administration \n\nRecommended Qualifications...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5266068007",
-      "title": "GIS Industry Solutions Specialist - National Mapping and Charting",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5266068007?gh_jid=5266068007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Leverage your National Mapping and Charting industry experience to identify, craft, and execute marketing campaigns that support targeted goals and objectives. As an Industry Specialist, you will research and report on...",
-      "description": "Overview \n\nLeverage your National Mapping and Charting industry experience to identify, craft, and execute marketing campaigns that support targeted goals and objectives. As an Industry Specialist, you will research and report on financial, technological, and other factors that affect the National Mapping and Charting markets and collaborate with key internal stakeholders to help define, execute, and measure national mapping, maritime and aviation charting marketing plans. \n\n Responsibilities \n\nCreate, manage, and execute campaign tactics and related internal communications to meet integrated campaign success goals, including\n\nConferences, trade shows, seminars, webinars, and workshops \n\nCollateral including blogs, white papers, brochures, and articles \n\nWeb and social media \n\nPress media and advertising \n\nAlign and collaborate with multiple Esri teams including marketing, sales, product development, international distributors, training, and partner teams to successfully deliver campaigns and qualified leads \n\nWork with Industry Managers and Marketing Specialists to track campaign progress at every step and proactively work with internal and external customers to steer activities in the right direction \n\nResearch, evaluate, and lead efforts on strategic industry positioning specific to the National Mapping and Charting industry, gain validation by internal and external experts \n\nCollaborate across business development and professional services teams for identification of industry-specific solutions requirements and the development of industry offers \n\nDevelop and maintain a strong National Mapping and Charting user community through printed material, on-line forums, and user groups \n\nDevelop deep GIS domain expertise and be responsible for providing product demonstrations and industry expertise to support press and analyst briefings, partner engagements, and customer meetings \n\nRequirements \n\n5+ years of experience working in the National Mapping and Charting industry \n\nKnowledge of GIS and its application within the National Mapping and Charting domains \n\nExcellent communication skills to include written, verbal, and presentation \n\nHighly organized, strongly self-motivated, and have the ability to multi-task activities with shifting priorities \n\nQuick learner with a positive attitude \n\nStrong decision-making, problem resolution, and creative thinking skills \n\nTeam player with strong interpersonal skills \n\nAbility and willingness to travel internationally \n\nBachelor's degree in marketing, GIS, geography, or related field \n\nRecommended Qualifications \n\nFa...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5052663007",
-      "title": "GIS Industry Solutions Specialist - Electric & Gas Utilities",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Charlotte, NC - Arboretum / Denver, CO - Louisville / Vienna, Virginia, United States / Redlands, CA / Philadelphia, PA",
-      "url": "https://www.esri.com/careers/5052663007?gh_jid=5052663007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Web & Field Apps",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Leverage your Electric/Gas Energy Utility industry experience to inform, educate, and inspire Esri users and prospects in the Energy Utility Industry. Identify, craft, and execute marketing campaigns that support...",
-      "description": "Overview \n\nLeverage your Electric/Gas Energy Utility industry experience to inform, educate, and inspire Esri users and prospects in the Energy Utility Industry. Identify, craft, and execute marketing campaigns that support targeted goals and objectives. As an industry specialist, you will research and report on financial, technological, and other factors that affect the Energy Utility market and collaborate with key internal stakeholders to help define, execute, and measure the Energy Utility marketing plan. \n\n Responsibilities \n\nAssist Industry Managers in engaging with marketing, sales, products, professional services, international distributors, education, and partner teams to deliver campaign tactics successfully \n\nSupport a regular cadence of content (such as webinars, customer success stories, eBooks, social media, blogs, and more) that drives awareness, demand, and community \n\nDraw upon industry knowledge, research, writing, and collaboration skills \n\nPrepare for, manage logistics and personally engage in events such as conferences, tradeshows, seminars, webinars, and user group meetings \n\nContribute to the growth of the Energy Utility community on social media and the Esri Community \n\nWork collaboratively with marketing staff to create, manage, and execute campaign tactics, including effective internal communications, to meet team goals \n\nTrack campaign progress and proactively work with internal and external customers to move activities forward \n\nPrepare content using industry knowledge, research, and relationships, including presentations, StoryMaps, eBooks, blogs/articles, technical papers, web, social media, press, and advertising \n\nResearch, evaluate, and assist efforts on strategic industry positioning and gain validation by internal and external experts \n\nDevelop deep GIS domain expertise and be responsible for providing industry expertise to support internal requests, partner engagements, and customer meetings \n\nRequirements \n\n5+ years of experience working in the Energy Utility industry \n\nKnowledge of GIS and its application within the Energy Utility domain \n\nExcellent communication skills to include written, verbal, and presentation \n\nHighly organized, strongly self-motivated, and have the ability to multi-task activities with shifting priorities \n\nQuick learner with a positive attitude \n\nStrong decision-making, problem-resolution, and creative thinking skills \n\nTeam player with strong interpersonal skills \n\nAbility and willingness to travel \n\nBachelor's degree in engineering, GIS, geography, or related field \n\nRecommended Qualificatio...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5259876007",
-      "title": "GIS Account Manager",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Charlotte, NC - Ballantyne / Denver, CO - Louisville / San Antonio, TX",
-      "url": "https://www.esri.com/careers/5259876007?gh_jid=5259876007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview We invite you to bring your experience and passion for various industries coupled with an understanding of applying geospatial technology to become an integral part of Esri’s account team. We’re looking for an individual...",
-      "description": "Overview \n\nWe invite you to bring your experience and passion for various industries coupled with an understanding of applying geospatial technology to become an integral part of Esri’s account team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps new and existing customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission and vision. \n\nAt Esri, we are committed to our users and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships.&nbsp; Prospect, develop, and implement location strategies for organizations. Maintain a healthy pipeline of business growth opportunities for new and existing customers. Leverage social media and other avenues to build your professional network. Participate in trade shows, workshops, and seminars. \n\n Understand our customers.&nbsp; Demonstrate industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers for an organization. Understand customer budgeting and acquisition processes. Use solution selling skills to understand the needs and business challenges of customers. \n\n Learn and grow.&nbsp; Clearly articulate the strength and value of Esri technology as it relates to the industry. Consistently conduct research and pursue professional development to anticipate customer needs. \n\n Deliver results.&nbsp; Successfully execute the account management and sales processes for all opportunities. Use whiteboard sessions and other techniques to support visual storytelling and propose solutions that best meet the need of the customer. \n\n Collaborate with&nbsp;others. Leverage your domain knowledge when working with teams across Esri to define and execute account strategies. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n1+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience creating partnerships, and establishing yourself as a trusted advisor with customers \n\nUnderstanding of account planning and opportunity strategy creation \n\nDemonstrated knowledge of various industries and new technology trends and the ability to translate this into solutions for customers \n\nAble t...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5052621007",
-      "title": "GIS Industry Solutions Specialist - Architecture, Engineering, and Construction (AEC)",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA / Charlotte, NC - Arboretum / Denver, CO - Louisville / Philadelphia, PA / Vienna, Virginia, United States",
-      "url": "https://www.esri.com/careers/5052621007?gh_jid=5052621007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "BIM / GIS",
-        "Esri Direct"
-      ],
-      "excerpt": "Overview As the AEC Industry Solutions Specialist, you will bring first-hand experience from the construction, engineering, and project delivery sectors to help shape and share Esri’s vision for how GIS transforms the way the...",
-      "description": "Overview \n\nAs the AEC Industry Solutions Specialist, you will bring first-hand experience from the construction, engineering, and project delivery sectors to help shape and share Esri’s vision for how GIS transforms the way the built world is designed, constructed, and operated. This role emphasizes the construction lifecycle from planning and design through preconstruction, field execution, and operations and focuses on how location intelligence, digital twins, and integrated data environments enable safer, more efficient, and more predictable projects. \n\nYou’ll collaborate with Esri’s AEC Industry Manager and cross-functional teams (marketing, sales, product, professional services, and partners) to build awareness, foster engagement, and drive adoption of Esri technology across the global construction ecosystem. This includes creating compelling thought leadership, supporting industry events, and engaging directly with contractors, engineers, architects, and owners to showcase how GIS connects the jobsite to the office and the project to the planet. \n\n Responsibilities \n\nPartner with the AEC Industry Manager and cross-functional teams to drive Esri’s construction-focused industry strategy, connecting field workflows with design, asset management, and operations \n\nDevelop and publish construction-centered content including webinars, case studies, white papers, and social media that demonstrates the impact of GIS in areas such as project coordination, scheduling, site logistics, field data capture, safety, and sustainability \n\nCollaborate with contractors, engineers, and technology partners to capture and communicate customer success stories that highlight measurable outcomes like reduced rework, better cost control, or improved situational awareness \n\nSupport Esri’s presence at construction and infrastructure events (such as AU, CONEXPO, AGC IT Forum, IMGIS, and ESRI UC), organizing sessions, presentations, and networking opportunities that elevate GIS in AEC \n\nBuild and nurture the AEC community through online platforms, partner collaboration, and user groups focused on construction innovation \n\nProvide insights on construction market trends, competitive technologies, and emerging digital delivery standards (such as ISO 19650, ASCE 38/75, openBIM, digital twins) \n\nContribute to go-to-market and marketing campaigns that align with Esri’s AEC growth goals and showcase tangible ROI for construction professionals \n\nServe as an internal advocate for the construction industry, helping Esri teams better understand jobsite realities, project delivery challenge...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5259869007",
-      "title": "GIS Account Manager - Commercial Agriculture",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "San Antonio, TX / Denver, CO - Louisville",
-      "url": "https://www.esri.com/careers/5259869007?gh_jid=5259869007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview We invite you to bring your experience and passion for Commercial Agriculture and Natural Resources coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Commercial...",
-      "description": "Overview \n\nWe invite you to bring your experience and passion for Commercial Agriculture and Natural Resources coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Commercial Agriculture account team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps new and existing Agriculture customers across retail, cooperatives, insurance/finance, and specialty crops optimize and expand adoption of Esri technology, identify new areas of growth, and share expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for organizations. Maintain a healthy pipeline of business growth opportunities for new and existing customers. Leverage social media and other avenues to build your professional network. Participate and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers for an organization. Understand customer budgeting and acquisition processes. Use solution selling skills to understand the needs and business challenges of customers. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to Agriculture and Natural Resource industry. Consistently conduct research and pursue professional development to anticipate customer needs and trends that may impact them. \n\n Deliver results. Successfully execute the account management and sales processes for all opportunities. Use whiteboard sessions and other techniques to support visual storytelling and propose solutions that best meet the need of the customer. \n\n Collaborate with your team. Leverage your domain knowledge when working with teams across Esri to define and execute account strategies. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n2+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience creating partnerships and establishing yourself as a trusted advisor with customers \n\nUnderstanding of account management, account p...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5029318007",
-      "title": "Sr. UX Researcher - ArcGIS Apps",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA / Portland, OR",
-      "url": "https://www.esri.com/careers/5029318007?gh_jid=5029318007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Join Esri as a Senior UX Researcher – ArcGIS Apps, where you’ll focus primarily on ArcGIS Business Analyst and ArcGIS Instant Apps while supporting research across a broader suite of ArcGIS applications. In this role,...",
-      "description": "Overview \n\nJoin Esri as a Senior UX Researcher – ArcGIS Apps, where you’ll focus primarily on ArcGIS Business Analyst and ArcGIS Instant Apps while supporting research across a broader suite of ArcGIS applications. In this role, you’ll collaborate with designers, product managers, software engineers, and domain experts to conduct impactful foundational and directional research across a variety of SaaS applications. You’ll partner with multiple product teams to carry out agile research in a fast-paced environment, supporting projects in active development as well as research that informs strategic product decision-making. Your work will directly influence how professionals around the world use critical ArcGIS applications to tackle complex geographical challenges.  \n\n Responsibilities \n\nLead exploratory and evaluative research across the development lifecycle to guide product direction and decision-making on ArcGIS Apps, including identifying user problems & research opportunities to exploring new audiences & testing product iterations \n\nAlign research with agile development processes, ensuring user insights are proactively represented in standups, sprint planning, retrospectives, GitHub issues, and release cycles \n\nBuild strong relationships and manage research projects across multiple product teams, acting as a trusted partner and embedding deeply in cross-functional workflows \n\nPartner with product and design leadership to prioritize research needs, develop plans, and deliver actionable insights tailored to designers, engineers, and product managers \n\nSynthesize findings from multiple data sources into clear problem statements, actionable recommendations, and proposed next steps that reflect product priorities \n\nChampion inclusive research practices, ensuring participants, data, and recommendations reflect the diversity of our users, their environments, and use cases \n\nContribute to research operations that improve rigor, efficiency, and scalability including mentoring team members & helping maintain a diverse participant pool \n\nServe as a trusted subject matter expert for designers and cross-functional partners working across the ArcGIS suite \n\nRequirements \n\n5+ years of experience leading user experience research on complex enterprise software \n\nExpertise in qualitative, quantitative, and mixed-method research methodologies (including usability testing) across remote and in-person formats \n\nExpert-level knowledge of design patterns and common usability challenges for enterprise software or data-focused applications \n\nDemonstrated experience conductin...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5033522007",
-      "title": "GIS Industry Solutions Manager - Conservation, Natural Resources & Environmental Management",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5033522007?gh_jid=5033522007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview Leverage your experience in the conservation, natural resources, and environmental disciplines in both the government and nonprofits market segments to identify, craft, and execute marketing campaigns that support...",
-      "description": "Overview \n\nLeverage your experience in the conservation, natural resources, and environmental disciplines in both the government and nonprofits market segments to identify, craft, and execute marketing campaigns that support targeted goals and objectives. Develop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the environmental and natural resources domain, and specifically the disciplines of environment, conservation, and natural resources management. Your objective is to drive awareness and demand in target markets by positioning Esri GIS technology as uniquely suited to address existing and emerging industry challenges and opportunities. You will collaborate closely with teams in business development, corporate marketing, professional services, solutions, and software development&nbsp;to align industry trends with Esri technology&nbsp;for&nbsp;current and future demand. \n\n Responsibilities \n\nIdentify emerging trends and workflows in the conservation, natural resource management, and environmental disciplines that Esri technology can support market development \n\nAssist in identifying trends in the market that Esri can leverage to gain market share and revenue \n\nDevelop and execute market plan; provide metrics for success by monitoring results and making necessary adjustments in a timely manner \n\nPresent a public face of Esri through blogs, social media, and presentations \n\nEstablish and maintain relationships with trade associations, user groups, and industry thought leaders that further Esri’s mission \n\nEstablish ongoing communication with business development teams so execution of plan can be coordinated with sales activities \n\nWork to develop an ecosystem of business partners that can amplify the Esri footprint in the environment, conservation, and natural resources markets \n\nCreate, manage, and execute campaign tactics and related internal communications to meet integrated campaign success goals \n\nRepresent and manage Esri’s presence at industry-related conferences, trade shows, seminars, and other events domestically and internationally \n\nAlign and collaborate with multiple Esri teams including marketing, sales, product development, international distributors, training, and partner teams to successfully deliver campaigns and qualified leads \n\nCollaborate across business development and professional services teams for identification of industry-specific solutions requirements and the development of industry offers \n\nDevelop and maintain a strong user community through printed material, on-l...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5259880007",
-      "title": "GIS Account Manager – Utilities, Telecom, Rail",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Denver, CO - Louisville / Charlotte, NC - Ballantyne",
-      "url": "https://www.esri.com/careers/5259880007?gh_jid=5259880007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview We invite you to bring your experience and passion for Infrastructure coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Infrastructure account team. We’re looking for an...",
-      "description": "Overview \n\nWe invite you to bring your experience and passion for Infrastructure coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Infrastructure account team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps new and existing electric, gas, telecom, or rail customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission and vision. \n\nAt Esri, we are committed to our users and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for organizations. Maintain a healthy pipeline of business growth opportunities for new and existing customers. Leverage social media and other avenues to build your professional network. Participate in trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers for an organization. Understand customer budgeting and acquisition processes. Use solution selling skills to understand the needs and business challenges of customers. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to Infrastructure. Consistently conduct research and pursue professional development to anticipate customer needs. \n\n Deliver results. Successfully execute the account management and sales processes for all opportunities. Use whiteboard sessions and other techniques to support visual storytelling and propose solutions that best meet the need of the customer. \n\n Collaborate with others. Leverage your domain knowledge when working with teams across Esri to define and execute account strategies. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n1+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience creating partnerships, and establishing yourself as a trusted advisor with customers \n\nUnderstanding of account planning and opportunity strategy creation \n\nDemonstrated knowledge of GIS and new technology trends and the ability to translate this into solutions for customers \n\nAble...",
-      "matchScore": 53,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Geospatial Title (+11)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
       "id": "sr_AECOM2_744000160673309",
       "title": "Transportation Planner I/GIS Specialist",
       "company": "AECOM",
@@ -6654,7 +5083,72 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1935898878",
+      "id": "esri_5063291007",
+      "title": "Product Engineer II - 3D Reality Mapping (m/f/d)",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Stuttgart, DE",
+      "url": "https://www.esri.com/careers/5063291007?gh_jid=5063291007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Imagery / Remote Sensing",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Are you an investigative character — someone who truly wants to understand mechanics through data analysis? 3D reality capture and models unlock the power of the geospatial industry. Are you passionate about improving...",
+      "description": "Overview \n\nAre you an investigative character — someone who truly wants to understand mechanics through data analysis? 3D reality capture and models unlock the power of the geospatial industry.  Are you passionate about improving the user experience and translating customers’ needs into technical requirements? An eye for detail empowers user success through testing and structured validation. Do you enjoy training people personally and in written form? Our user documentation and presentations make complex topics simple to understand. Join us in developing the leading photogrammetry software worldwide! \n\nWe are on a mission to develop cutting-edge software solutions that empower users to harness the full potential of 3D data. You'll have the opportunity to work with a diverse group of talented individuals who are committed to pushing boundaries and driving advancements in the geospatial industry. Together, we create software that meets the needs of our users and contributes to social and environmental progress. Your expertise will help shape the future of our products and the experiences of our growing community of users. \n\n Our culture values curiosity, growth, and collaboration.  Let's embark on this exciting journey together! \n\n What we offer \n\nResponsibility and impact \n\n Passionate and supportive working culture \n\n Flat hierarchies \n\n Emphasis on team and personal growth through personal coaching and staff development events \n\n Strong focus on company culture: appreciative, compassionate communication, enabling and embracing diversity \n\n High-profile team that is driven by the pursuit of excellent results \n\n Active ambition to become a technology leader in 3D reconstruction technology \n\n Well-appointed office environment and equipment in the center of Stuttgart \n\n Part of Esri, a global organization based in California focused on GIS and spatial analytics to enable global change \n\n Attractive compensation including benefits like public transport, leased e-bikes, and fitness \n\nWho we are \n\n We are an international team of young and enthusiastic individuals passionate about creating professional photogrammetry software and providing value for our customers. Embracing a high diversity of skills and cultures, curiosity and an urge for excellence drive us. Municipalities and leading companies in the mapping industry use our unique technology for countrywide data production. We have built a strong reputation in the market for us, this is just the beginning. Facing an evolving market and many fascinating technological challenges, we need your expertise to he...",
+      "matchScore": 52,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "GIS Technical Role (+15)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5225737007",
+      "title": "Sr. Systems Engineer",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5225737007?gh_jid=5225737007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Kubernetes / Cloud",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Seeking a technical professional with strong credentials in Systems Engineering and Cyber Security. You will have the unique opportunity to be part of a team, solving complex problems in a DEVOPS environment....",
+      "description": "Overview \n\nSeeking a technical professional with strong credentials in Systems Engineering and Cyber Security. You will have the unique opportunity to be part of a team, solving complex problems in a DEVOPS environment. \n\n Responsibilities \n\nProvides technical expertise to design, build, configure, and maintain information systems \n\nSupport systems engineering activities in Windows and Linux environments \n\nMake recommendations based on knowledge of customer requirements and industry best practices \n\nCollaborate with colleagues in a dynamic DevOps environment \n\nAssume lead on assigned projects \n\nCreate and maintain technical documentation \n\nResponsible for providing purchase justifications and project benefit analysis \n\nForecasts costs for project related equipment and software \n\nRequirements \n\n5+ years of practical, service-oriented experience in the IT field \n\nActive USG TS SCI security clearance with CI Polygraph \n\nHave working knowledge and experience with ICD 503, NIST 800-53r4/5 controls, NIST 800-171R2, NIST Risk Management Framework, NISPOM Chapter 8, DCSA DAAPM 2.2 \n\nExperience in performing a wide variety of security tasks to include vulnerability scanning, compliance audits, and IT security program management support activities \n\nExtensive experience with USG Assessment and Authorization process \n\nAbility to build environments utilizing Windows and Linux products \n\nAbility to resolve difficult technical issues including those across multiple operating systems \n\nStrong foundation using cyber security tools, applications, and enterprise-wide services such as, vSphere, Active Directory Administration, SSSD, IIS, Windows Firewall/ Firewalld, Certificate Authority, WSUS, Yum/Satellite \n\nFamiliarity with network storage \n\nExperience evaluating the security controls of complex networks and systems \n\nExperience automating routine administrative tasks \n\nCapable of writing proposals, procedures, and technical documentation \n\nStrong communication, organizational, and time management skills \n\nTeam player who can also work independently and has the ability to thrive in an environment that changes often \n\nIncorporate appropriate security and data privacy safeguards into work activities, communications and deliverables to protect sensitive, confidential and regulated information. \n\nBachelor's degree in Information Security, Computer Science, Software Engineering or a related STEM field \n\nRecommended Qualifications \n\nSecurity Certification (such as Security+, CISSP) \n\nTechnical certifications (such as RHEL or Microsoft) \n\nSome experience with Cisco IOS/NX-OS c...",
+      "matchScore": 52,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+6)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "him_408198761",
       "title": "ARQUITECTO - URBANISTA",
       "company": "CAD&BIM",
       "companyLogo": "https://cdn-images.himalayas.app/58r0n22aieqzwojoiltbv8pqdkj5",
@@ -6686,7 +5180,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_2028838334",
+      "id": "him_2015395309",
       "title": "Principal Product Manager - Geospatial Data Processing",
       "company": "NVIDIA",
       "companyLogo": "https://cdn-images.himalayas.app/9jkqq85jdsq9vtt2fuhb5vq8y2zy",
@@ -6716,7 +5210,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_2146920744",
+      "id": "him_1303161109",
       "title": "Manager of Geospatial Training & Support",
       "company": "Duncan-Parnell",
       "companyLogo": "https://cdn-images.himalayas.app/cgf9vbg1ywtc02pzvncuqqzrneuz",
@@ -6736,38 +5230,6 @@ window.__PRELOADED_JOBS__ = {
       "tags": [],
       "excerpt": "Duncan-Parnell is seeking a strategic, customer-focused leader to oversee and evolve its Geospatial Support, Training, Professional Services, and Technology Enablement division. This role leads a multi-disciplinary team...",
       "description": "Duncan-Parnell is seeking a strategic, customer-focused leader to oversee and evolve its Geospatial Support, Training, Professional Services, and Technology Enablement division. This role leads a multi-disciplinary team responsible for technical support, workflow adoption, professional training, professional services, and service engagement across the Survey, Mapping/GIS, and UAS business units. \nThe Manager will play a critical role in differentiating Duncan-Parnell through customer experience, workflow expertise, professional services, responsiveness, technical expertise, and long-term workflow partnership. This leader must balance people leadership, customer engagement, operational efficiency, and technology adoption while helping customers improve workflows, increase efficiency, and maximize the value of their technology investments. \nThis person should also bring fresh ideas around scalable support models, training delivery, responsible use of AI, and how we continue helping customers adopt and maximize the Trimble ecosystem along with the broader portfolio of technology partners that support our customers’ workflows and business needs. \nCustomer experience should be at the center of how this team operates. This role will help define what “great support,” “great training,” and “great professional services” look like at Duncan-Parnell through responsiveness, communication, consistency, professionalism, technical expertise, and the ability to help customers confidently adopt new technology and workflows. \n Duncan-Parnell also sees significant opportunity in continuing to grow and evolve its Professional Services business. This leader will be expected to help develop scalable and financially successful service offerings around workflow consulting, implementation, technology adoption, data services, training delivery, and long-term customer success. \nRequirements \n\nOversee support models, professional services offerings, service delivery processes, and training programs that help customers adopt and maximize the Trimble ecosystem and related technology solutions. \n\nLead and develop the Geospatial Support, Training, Professional Services, and Technology Enablement team, building accountability, capability, and a strong customer-first culture. \n\nDefine and continuously improve the customer support and training experience through responsiveness, communication, consistency, professionalism, and technical excellence. \n\nPartner closely with sales teams and other internal stakeholders to align support and training efforts with customer needs and business objec...",
-      "matchScore": 51,
-      "matchTier": "good",
-      "matchReasons": [
-        "Geospatial / GIS Stack (+20)",
-        "Geospatial Title (+11)",
-        "Remote (Region-Specific) (+13)",
-        "Fresh (<7d) (+4)"
-      ]
-    },
-    {
-      "id": "him_786224108",
-      "title": "Exploration - Remote Sensing Lead",
-      "company": "Barrick Gold Corporation",
-      "companyLogo": "https://cdn-images.himalayas.app/vuqd34cepqm4an7f5usss15f94zz",
-      "location": "Remote (United States)",
-      "url": "https://himalayas.app/companies/barrick-gold-corporation/jobs/exploration-remote-sensing-lead-3540807386?utm_source=api",
-      "sourceId": "himalayas",
-      "sourceName": "Himalayas Remote",
-      "postedAt": "2026-12-05T16:52:08Z",
-      "workType": "full_time",
-      "remoteScope": "regional",
-      "regionCategory": "remote_regional",
-      "isEsriDirect": false,
-      "isEsriStack": false,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Imagery / Remote Sensing"
-      ],
-      "excerpt": "Position Description: Would you like to have a career with a collaborative, diverse, and dynamic mining company? We have an exciting opportunity for you! Our vision is to be the world’s most valued gold mining business by...",
-      "description": "Position Description: \nWould you like to have a career with a collaborative, diverse, and dynamic mining company? We have an exciting opportunity for you! \nOur vision is to be the world’s most valued gold mining business by finding, developing, and operating the best assets with the best people. Our Exploration division is growing, and we are looking for a Remote Sensing Lead to join our team! The Remote Sensing Lead is responsible for designing, implementing, and advancing the use of satellite, airborne, and handheld hyperspectral data with geospatial information to support the discovery and evaluation of gold and copper deposits. This role provides technical leadership in acquisition, processing, interpretation, and integration of remote sensing datasets to identify prospective targets, reduce exploration risk, and enhance decision-making across exploration programs. Working closely with geology, geochemistry, geophysics, and field teams, the Remote Sensing Lead ensures that remote sensing insights are translated into actionable exploration decisions and strategies that accelerate target generation, optimize field campaigns, and support sustainable, cost-effective mineral exploration. \nAt Barrick, our vision is to be the world’s most valued gold mining business by finding, developing, and operating the best assets with the best people. We are committed to a safe work environment sending every person home safe and healthy every day and leaving a sustainable legacy on our host communities. \nResponsibilities: \n\nLead the strategy, selection, and application of remote sensing/hyperspectral technologies to support gold and copper exploration programs across the North American Region with a focus on gold and copper opportunities. \n\nAcquire, process, and interpret multispectral, hyperspectral, radar (SAR), LiDAR, and DEM datasets for geological, structural, alteration/mineralization, till and regolith mapping. \n\nDevelop and implement workflows for alteration mineral mapping (e.g., white mica, phyllosilicates, iron oxides, clays, carbonates, sulfates, etc.). \n\nProvide technical support in the interpretation of products derived from remote sensing and handheld tools for the evaluation of drilling targets. \n\nProvide technical leadership in GIS and spatial data management, ensuring data quality, consistency, and effective visualization for exploration teams and management. \n\nSupport regional and district-scale prospectivity analyses to identify new opportunities and prioritize exploration portfolios. \n\nAssist in fieldwork to validate hypotheses generated by predic...",
       "matchScore": 51,
       "matchTier": "good",
       "matchReasons": [
@@ -6809,15 +5271,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5296339007",
+      "id": "esri_5296337007",
       "title": "Sr. Enterprise Account Manager - Commercial",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Philadelphia, PA / Redlands, CA / Charlotte, NC - Ballantyne",
-      "url": "https://www.esri.com/careers/5296339007?gh_jid=5296339007",
+      "location": "Redlands, CA / Philadelphia, PA / Charlotte, NC - Ballantyne",
+      "url": "https://www.esri.com/careers/5296337007?gh_jid=5296337007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-11-23T18:47:03Z",
+      "postedAt": "2026-11-23T18:46:34Z",
       "workType": "full_time",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -6902,7 +5364,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_540272097",
+      "id": "him_1627284139",
       "title": "Geospatial Project Manager",
       "company": "PROVATOHR INC",
       "companyLogo": "https://cdn-images.himalayas.app/ono5nwh1e8vnp52beyzz53482i5z",
@@ -6932,43 +5394,12 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5246103007",
-      "title": "Sales Team Lead – Commercial (Enterprise Accounts)",
-      "company": "Esri",
-      "companyLogo": "",
-      "location": "Philadelphia, PA / Redlands, CA / Charlotte, NC - Ballantyne",
-      "url": "https://www.esri.com/careers/5246103007?gh_jid=5246103007",
-      "sourceId": "esri_greenhouse",
-      "sourceName": "Esri Official",
-      "postedAt": "2026-10-28T21:22:50Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": true,
-      "isEsriStack": true,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Esri Direct"
-      ],
-      "excerpt": "Overview At Esri, our team leads are part of a highly skilled team that promotes and sells the adoption of Esri technology. We invite you to use your coaching and team-building skills as well as your experience with geospatial...",
-      "description": "Overview \n\nAt Esri, our team leads are part of a highly skilled team that promotes and sells the adoption of Esri technology. We invite you to use your coaching and team-building skills as well as your experience with geospatial technology to become an integral part of the commercial enterprise account team. We are looking for an individual who inspires and motivates others and who enjoys implementing strategies that will radically improve the challenges businesses face. You will lead a team that helps new and existing customers optimize and expand adoption of Esri technology, identify new areas of growth, and share expertise that helps deliver on their mission. \n\n Responsibilities \n\nEmpower your team. Manage the sales activities of your team by strategically leading all stages of the enterprise account management process. Mentor your team through active coaching, clear direction, and regular feedback. Cultivate a virtual team to support sales objectives and generate results. \n\n Build relationships. Prospect, develop, and implement location strategies for large, complex organizations. Create and lead opportunities within high-level lines of business. Participate and present at trade shows, workshops, and seminars. \n\n Understand our customers. Use your advanced Hi-Tech, Media & Entertainment, Consumer Goods & Services, Insurance and Financial Services industry knowledge and its relevance to the application of GIS (Geographic Information System) to clearly articulate the strength and value of Esri technology. Identify key stakeholders within organizations and gain access to executive, enterprise-level decision makers. Understand complex customer budgeting and acquisition processes. \n\n Be an expert. Demonstrate expert knowledge of ArcGIS and its value propositions within the infrastructure industry. Consistently conduct research and pursue professional development to ensure competitive knowledge. Expertly plan and prepare negotiations with customers. \n\n Deliver Results. Successfully execute the sales cycle to close new opportunities to meet sector goals. Work creatively to develop solutions that help customers reach their goals and initiatives. Use your innovative whiteboarding and presentation skills to support visual storytelling. \n\nRequirements \n\n8+ years of enterprise sales and/or relevant consulting or program management experience \n\n3+ years of experience mentoring, motivating, and coaching on a team \n\nAble to build compelling account growth strategies \n\nAdvanced knowledge of the Hi-Tech, Media & Entertainment, Consumer Goods & Services, or Insurance...",
-      "matchScore": 51,
-      "matchTier": "good",
-      "matchReasons": [
-        "Esri / ArcGIS Stack (+31)",
-        "Esri Direct Opening (+9)",
-        "Esri Direct Ecosystem (+8)"
-      ]
-    },
-    {
-      "id": "esri_5058165007",
-      "title": "Industry Marketing Manager - Infrastructure",
+      "id": "esri_5020156007",
+      "title": "Sr. C++Software Development Engineer - ArcGIS Pro 3D Analysis",
       "company": "Esri",
       "companyLogo": "",
       "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5058165007?gh_jid=5058165007",
+      "url": "https://www.esri.com/careers/5020156007?gh_jid=5020156007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -6981,25 +5412,158 @@ window.__PRELOADED_JOBS__ = {
       "isMiddleEast": false,
       "salary": "",
       "tags": [
+        "ArcGIS Pro / AGOL",
+        "Imagery / Remote Sensing",
         "Esri Direct"
       ],
-      "excerpt": "Overview As an Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the infrastructure market. You...",
-      "description": "Overview \n\nAs an Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the infrastructure market. You will partner with a domain-specific subject matter expert to understand the market trends and audience needs; develop messaging and content; and create campaigns with a diversified marketing channel mix in order to build a long-term marketing strategy for a specific market(s) within the infrastructure industries. \n\nA “day in the life” can consist of creating a wide range of content; executing events and webinars; market research; monitoring industry and technology trends; reporting campaign performance; working with professional associations; and co-marketing with Esri strategic partners. A successful Industry Marketing Manager builds and maintains a strong relationship with their subject matter expert, other internal marketing divisions (such as Events department, in-house designers, various channel teams, data team), sales leads, Esri customers, Esri’s certified software and solution providers, media and publications, and professional associations. \n\n Responsibilities \n\nCampaign Planning & Management: Develop and execute integrated marketing campaigns using a wide range of channels, tactics, and approaches. \n\n Content Creation: Create campaign assets, including messaging, print collateral, and digital content that contribute to overall campaign success. Collaborate with in-house design/creative resources to produce brochures, ebooks, videos, emails, ads, social assets, webpages, blogs, articles, graphics, and more. \n\n Event Management: Contribute to third-party events and Esri-hosted events by creating messaging and content, negotiating and developing engagement opportunities for Esri and our audience; supporting onsite logistics, and establishing forums that help build community.   \n\n Project Management: Deliver campaign assets on time and on budget. Manage multiple deadlines and priorities simultaneously, communicating progress updates regularly to stakeholders and any potential challenges. \n\n Analytics and Reporting: Track campaign performance and engagement at every step through campaign activity reports and analytics. \n\n Leverage Marketing Processes & Technology: Utilize available technologies and processes to manage activities, segment audience data, run email campaigns, run advertising campaigns, build webpages, and publish customer stories. \n\n Customer and Distributor Engagement: Build relationships with Esri custome...",
+      "excerpt": "Overview Bring your 2D/3D programming expertise to a team that’s building tools with real-world impact. We're enhancing the 3D analytic capabilities of&nbsp;ArcGIS, the world’s leading geospatial platform, and we’re looking for...",
+      "description": "Overview \n\nBring your 2D/3D programming expertise to a team that’s building tools with real-world impact. We're enhancing the 3D analytic capabilities of&nbsp;ArcGIS, the world’s leading geospatial platform, and we’re looking for developers who are passionate about writing clean, efficient code and solving complex spatial challenges. \n\nIn this role, you’ll contribute to a modular, high-performance codebase that supports advanced 3D visualization and analysis for professionals across industries—including urban planning, architecture, and engineering. You’ll design and implement robust data structures, apply advanced algorithms, and help shape a platform used by millions worldwide. \n\nWe value strong problem-solving skills, a collaborative mindset, and a commitment to continuous learning. If you're excited about building scalable software that makes a difference, we’d love to connect with you. \n\nCheck out what this team is working on: https://www.esri.com/en-us/arcgis/products/arcgis-3d-analyst/overview \n\n Responsibilities \n\nBuild C++ software components that follow industry-standard design patterns, development methodologies, and deployment models \n\nWork closely with product engineers to implement requirements and create application architectures and API to meet product goals \n\nCreate solutions for spatial data access and management of large datasets that are stored in a spatial database or file system \n\nDesign and develop stable software that includes automated test validation \n\nDevelop reusable components and libraries for use internally and as open source \n\nWork within agile processes for short cycle, fast-paced delivery \n\nDrive high-impact initiatives that challenge conventional boundaries and deliver breakthrough results \n\nSolve and articulate complex problems through application design, development, and exemplary user experiences \n\nRequirements \n\n5+ years of experience working with Modern C++ \n\nExperience with 3D graphics APIs such as WebGPU, OpenGL, or DirectX \n\nUnderstanding of algorithms, data structures, and design patterns \n\nStrong math skills and expertise in computational geometry, topology, and data modeling for terrain and surface analysis \n\nExperience working with large datasets of vector and terrain/lidar data as well as data structures for storing, manipulating, and visualizing 3D data \n\nExperience with workflow computing, for example UI programming, scripting, and test authoring \n\nKnowledge of Agile development methodologies and test-driven development processes \n\nPrior experience with the development and release of commercial software...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5243009007",
+      "title": "Sr. Account Manager - Construction",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Remote Eligible, US / United States",
+      "url": "https://www.esri.com/careers/5243009007?gh_jid=5243009007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview We invite you to bring your experience and passion for the construction industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s AEC team. We’re looking for an...",
+      "description": "Overview \n\nWe invite you to bring your experience and passion for the construction industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s AEC team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys prospecting for new opportunities in an emerging market and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps our new and existing construction customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for large, complex organizations. Create new opportunities within high-level accounts and deepen relationships. Participate in and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate advanced industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers within organizations and gain access to executive, enterprise-level decision makers. Understand complex customer budgeting and acquisition processes. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to the construction industry. Consistently conduct research and pursue professional development to ensure competitive knowledge. Use your innovative whiteboarding and presentation skills to support visual storytelling. \n\n Deliver results. Proactively execute the account management and sales processes for all opportunities in order to meet revenue goals. Continually evaluate work in terms of its contribution to meeting customer needs. \n\n Collaborate with others. Lead account strategies by consistently collaborating with teams across Esri and Esri business partners. Actively share knowledge and support/mentor team members. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n5+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience managing the sales cycle, creating partnerships, and establishing yourself as a trusted advisor with large customers \n\nPossess financial and business acumen to build compelling account growth strategies \n\nAdv...",
       "matchScore": 51,
       "matchTier": "good",
       "matchReasons": [
         "Esri / ArcGIS Stack (+31)",
         "Esri Direct Opening (+9)",
+        "Remote (Region-Specific) (+13)"
+      ]
+    },
+    {
+      "id": "esri_5262794007",
+      "title": "GIS Solution Engineer - Civilian Sciences",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5262794007?gh_jid=5262794007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Enterprise GeoDB / SDE",
+        "Kubernetes / Cloud",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview GIS Solution Engineers on our Civilian Sciences team are highly technical, trusted advisors to customers across USDA, DOI, DOT, and the tribal community. They inspire customers supporting mission-critical work pushing...",
+      "description": "Overview \n\nGIS Solution Engineers on our Civilian Sciences team are highly technical, trusted advisors to customers across USDA, DOI, DOT, and the tribal community. They inspire customers supporting mission-critical work pushing GIS to new heights. Not only do they create innovative solutions, they talk about solutions in ways that get others excited about the power of GIS technology. \n\nSolution Engineers collaborate across Esri and advise customers on their most complex business challenges. Leveraging problem-solving and critical listening skills, they demonstrate the value of GIS finding unique patterns, trends, and understanding. Each day poses new challenges and new discoveries with ArcGIS. At Esri, your ideas and curiosity are celebrated, and a growth mindset isn’t just encouraged – it’s the standard. \n\n&nbsp; \n\n Responsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Support your team as you help plan and execute sales strategies. \n\n Be an expert. Become a subject matter expert of Civilian Sciences as well as a technical expert of ArcGIS. Speak confidently with customers about Esri technologies and thoroughly communicate the Esri message. Be a visionary for your customers anticipating their needs and the technology trends that may impact them. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver strategies to customers that align Esri technology with their&nbsp;business. \n\n Tell our story. Present technical demonstrations of proposed solutions to customers. Successfully design presentations for technical and non-technical customers. Provide best practices related to the use, deployment, and administration of Esri technology. Present at conferences and trade shows. \n\nRequirements \n\n2+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n1+ years of experience in Civilian Sciences \n\nUnderstanding of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nExperience in&nbsp;technical consulting and conceptual solution design as well as an understanding of sales and business development processes \n\nExperience with&nbsp;geodatabases and underlying DBMS technology \n\nKnowledge of&nbsp;cloud computing concepts and environments (Microsoft Azure or AWS) \n\nRemarkable presentation, interpersonal, a...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5266073007",
-      "title": "Sr. Industry Marketing Manager – National Government & Public Safety",
+      "id": "esri_5252528007",
+      "title": "GIS Solution Engineer – Electric, Gas, Telecommunications, Rail",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Denver, CO - Louisville / Redlands, CA / Charlotte, NC - Ballantyne / Philadelphia, PA",
+      "url": "https://www.esri.com/careers/5252528007?gh_jid=5252528007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Enterprise GeoDB / SDE",
+        "Kubernetes / Cloud",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited...",
+      "description": "Overview \n\nAs a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited about the power of GIS technology. Join an account team and advise customers on their most complex business challenges. Leverage your problem-solving skills to demonstrate the value of GIS and how it finds unique patterns, trends, and understanding. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Support your team as you help plan and execute sales strategies. \n\n Be an expert. Become a subject matter expert of electric, gas and/or telecommunications as well as a technical&nbsp;expert of ArcGIS. Speak confidently with customers about Esri technologies and thoroughly communicate the Esri message. Be a visionary for your customers anticipating their needs and the technology trends that may impact them. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver strategies to customers that align Esri technology with their&nbsp;business. \n\n Tell our story. Present technical demonstrations of proposed solutions to customers. Successfully design presentations for technical and non-technical customers. Provide best practices related to the use, deployment, and administration of Esri technology. Present at conferences and trade shows. \n\nRequirements \n\n2+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n1+ years of experience in electric, gas and/or telecommunications \n\nUnderstanding of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nExperience in&nbsp;technical consulting and conceptual solution design as well as an understanding of sales and business development processes \n\nExperience with&nbsp;geodatabases and underlying DBMS technology \n\nKnowledge of&nbsp;cloud computing concepts and environments (Microsoft Azure or AWS) \n\nRemarkable presentation, interpersonal, and listening skills \n\nAbility to travel domestically or internationally 25-50% \n\nB...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5259884007",
+      "title": "Sr. Account Manager - AEC",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Remote Eligible, US / United States",
+      "url": "https://www.esri.com/careers/5259884007?gh_jid=5259884007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview We invite you to bring your experience and passion for the Architecture, Engineering, and Construction (AEC) industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s...",
+      "description": "Overview \n\nWe invite you to bring your experience and passion for the Architecture, Engineering, and Construction (AEC) industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s AEC team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps our new and existing AEC customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for large, complex organizations. Create new opportunities within high-level accounts and deepen relationships. Participate in and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate advanced industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers within organizations and gain access to executive, enterprise-level decision makers. Understand complex customer budgeting and acquisition processes. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to the AEC industry. Consistently conduct research and pursue professional development to ensure competitive knowledge. Use your innovative whiteboarding and presentation skills to support visual storytelling. \n\n Deliver results. Proactively execute the account management and sales processes for all opportunities in order to meet revenue goals. Continually evaluate work in terms of its contribution to meeting customer needs. \n\n Collaborate with others. Lead account strategies by consistently collaborating with teams across Esri and Esri business partners. Actively share knowledge and support/mentor team members. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n5+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience managing the sales cycle, creating partnerships, and establishing yourself as a trusted advisor with large customers \n\nPossess financial and business acumen to build compelling account growth strategies \n\nAdvanced knowledge of the AE...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Esri Direct Opening (+9)",
+        "Remote (Region-Specific) (+13)"
+      ]
+    },
+    {
+      "id": "esri_5266066007",
+      "title": "GIS Industry Solutions Manager - Geospatial Authorities",
       "company": "Esri",
       "companyLogo": "",
       "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5266073007?gh_jid=5266073007",
+      "url": "https://www.esri.com/careers/5266066007?gh_jid=5266066007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -7014,23 +5578,58 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Esri Direct"
       ],
-      "excerpt": "Overview As a Senior Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the national government...",
-      "description": "Overview \n\nAs a Senior Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the national government and public safety markets. As a senior marketer on the team, you will leverage your advanced/developed/established marketing experience to influence the broader team’s strategy and long-term success. You will partner with a domain-specific subject matter experts to understand the market trends and audience needs; develop messaging and content; and create campaigns with a diversified marketing channel mix in order to build a long-term marketing strategy for activities across the national government and public safety markets. \n\nA “day in the life” can consist of conducting market research; monitoring industry and technology trends; writing and creating a wide range of content; executing events and webinars; reporting campaign performance; interviewing and publishing customer success stories; working with professional associations; and co-marketing with Esri strategic partners. A successful Senior Industry Marketing Manager builds and maintains a strong relationship with their subject matter expert, other internal marketing divisions (such as Events department, in-house designers, various channel teams, data team), sales leads, Esri customers, Esri’s certified software and solution providers, media and publications, and professional associations. \n\n Responsibilities \n\nCampaign Planning & Management:  Develop and execute integrated marketing campaigns using a wide range of channels, tactics, and approaches. \n\n Content Creation:  Create campaign assets, including messaging, print collateral, and digital content that contribute to overall campaign success. Collaborate with in-house design/creative resources to produce brochures, ebooks, videos, emails, ads, social assets, webpages, blogs, articles, graphics, and more. \n\n Event Management:  Contribute to third-party events and Esri-hosted events by creating messaging and content, negotiating and developing engagement opportunities for Esri and our audience; supporting onsite logistics, and establishing forums that help build community.  \n\n Project Management:  Deliver campaign assets on time and on budget. Manage multiple deadlines and priorities simultaneously, communicating progress updates regularly to stakeholders and any potential challenges. \n\n Analytics and Reporting:  Track campaign performance and engagement at every step through campaign activity reports and analytics. \n\n Le...",
+      "excerpt": "Overview As a GIS Industry Solutions Manager for Geospatial Authorities at Esri, you are a recognized industry thought leader who understands how GIS technology enables better decisions, more effective workflows, and delivers...",
+      "description": "Overview \n\nAs a GIS Industry Solutions Manager for Geospatial Authorities at Esri, you are a recognized industry thought leader who understands how GIS technology enables better decisions, more effective workflows, and delivers transformational outcomes for government through a modern spatial data infrastructure (SDI). You want to see this success replicated in government agencies around the world as they build their own National Spatial Data Infrastructure (NSDI) and modernize the way they collect, produce, and manage spatial data. \n\nIn this role you will shape industry messaging and the go-to-market (GTM) strategy across global markets for national mapping and charting, official statistics, and land administration agencies. Your objective is to drive awareness and demand in these markets by positioning Esri GIS technology as uniquely suited to address existing and emerging industry challenges and opportunities. You will collaborate closely with teams in business development, corporate marketing, professional services, solutions, and software development to align industry trends with Esri technology for current and future demand. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nServe as the industry thought leader and public face of Esri, representing the company at conferences, tradeshows, seminars, webinars, and user group meetings \n\nDevelop and deliver a regular cadence of thought leadership content including webinars, case studies, blogs, social media, videos, and event programming to build awareness, demand, and an engaged user community \n\nEstablish and maintain relationships with trade associations, user groups, and other industry thought leaders that further Esri’s mission \n\nResearch, analyze, and monitor industry, technology, and market trends to identify opportunities and inform strategic positioning of ArcGIS and Esri solutions \n\nDevelop and support industry messaging and go‑to‑market strategies that clearly articulate the value of Esri technology in addressing industry‑specific challenges \n\nCollaborate cross‑functionally with marketing, sales, product development, professional services, partners, and international distributors to align strategy, campaigns, and execution \n\nEngage with customers, partners, and industry influencers to promote customer success stories, strengthen relationships, and grow the global user community \n\nProvide industry insight a...",
       "matchScore": 51,
       "matchTier": "good",
       "matchReasons": [
         "Esri / ArcGIS Stack (+31)",
-        "Esri Direct Opening (+9)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5058285007",
-      "title": "Industry Marketing Manager - State and Local Government",
+      "id": "esri_5091884007",
+      "title": "GIS Solution Engineer – AEC",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Charlotte, NC - Ballantyne / Redlands, CA / Denver, CO - Louisville / San Antonio, TX / Philadelphia, PA / Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5091884007?gh_jid=5091884007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Enterprise GeoDB / SDE",
+        "Kubernetes / Cloud",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited...",
+      "description": "Overview \n\nAs a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited about the power of GIS technology. Join an account team and advise customers on their most complex business challenges. Leverage your problem-solving skills to demonstrate the value of GIS and how it finds unique patterns, trends, and understanding. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Support your team as you help plan and execute sales strategies. \n\n Be an expert. Become a subject matter expert of the AEC industry well as a technical&nbsp;expert of ArcGIS. Speak confidently with customers about Esri technologies and thoroughly communicate the Esri message. Be a visionary for your customers anticipating their needs and the technology trends that may impact them. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver strategies to customers that align Esri technology with their&nbsp;business. \n\n Tell our story. Present technical demonstrations of proposed solutions to customers. Successfully design presentations for technical and non-technical customers. Provide best practices related to the use, deployment, and administration of Esri technology. Present at conferences and trade shows. \n\nRequirements \n\n2+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n1+ years of experience working with or in the AEC industry \n\nUnderstanding of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nExperience in&nbsp;technical consulting and conceptual solution design as well as an understanding of sales and business development processes \n\nExperience with&nbsp;geodatabases and underlying DBMS technology \n\nKnowledge of&nbsp;cloud computing concepts and environments (Microsoft Azure or AWS) \n\nRemarkable presentation, interpersonal, and listening skills \n\nAbility to travel domestically or internationally 25-50% \n\nBachelor’s degree in geography, co...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5052443007",
+      "title": "GIS Industry Solutions Manager - K-12",
       "company": "Esri",
       "companyLogo": "",
       "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5058285007?gh_jid=5058285007",
+      "url": "https://www.esri.com/careers/5052443007?gh_jid=5052443007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -7045,23 +5644,55 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Esri Direct"
       ],
-      "excerpt": "Overview As an Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the state and local government...",
-      "description": "Overview \n\nAs an Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the state and local government market. You will partner with a domain-specific subject matter expert to understand the market trends and audience needs; develop messaging and content; and create campaigns with a diversified marketing channel mix in order to build a long-term marketing strategy for a specific market(s) within state and local government. \n\nA “day in the life” can consist of conducting market research; monitoring industry and technology trends; writing and creating a wide range of content; executing events and webinars; reporting campaign performance; interviewing and publishing customer success stories; working with professional associations; and co-marketing with Esri strategic partners. A successful Industry Marketing Manager builds and maintains a strong relationship with their subject matter expert, other internal marketing divisions (such as Events department, in-house designers, various channel teams, data team), sales leads, Esri customers, Esri’s certified software and solution providers, media and publications, and professional associations. \n\n Responsibilities \n\nCampaign Planning & Management: Develop and execute integrated marketing campaigns using a wide range of channels, tactics, and approaches. \n\n Content Creation: Create campaign assets, including messaging, print collateral, and digital content that contribute to overall campaign success. Collaborate with in-house design/creative resources to produce brochures, ebooks, videos, emails, ads, social assets, webpages, blogs, articles, graphics, and more. \n\n Event Management: Contribute to third-party events and Esri-hosted events by creating messaging and content, negotiating and developing engagement opportunities for Esri and our audience; supporting onsite logistics, and establishing forums that help build community.   \n\n Project Management: Deliver campaign assets on time and on budget. Manage multiple deadlines and priorities simultaneously, communicating progress updates regularly to stakeholders and any potential challenges. \n\n Analytics and Reporting: Track campaign performance and engagement at every step through campaign activity reports and analytics. \n\n Leverage Marketing Processes & Technology: Utilize available technologies and processes to manage activities, segment audience data, run email campaigns, run advertising campaigns, build webpages, publish customer stor...",
+      "excerpt": "Overview As an established thought leader in education, you get excited about making connections that enable others to work smarter. You know that analyzing where things occur enables teams to solve common problems in more...",
+      "description": "Overview \n\nAs an established thought leader in education, you get excited about making connections that enable others to work smarter. You know that analyzing where things occur enables teams to solve common problems in more sophisticated ways. You understand how educational institutions are more successful when using GIS and desire to see that replicated elsewhere. We welcome you to join Esri where you can evangelize the value of a geographic approach across global markets and collaborate with marketing and sales professionals to drive demand and new business. \n\n Responsibilities \n\nDevelop and execute comprehensive industry marketing strategies to support business objectives in the K-12 education industry \n\nDeliver thought leadership through regular cadence of content such as webinars, case studies, collateral, social media programs, videos, and event plans, that demonstrate the value of ArcGIS \n\nSynchronize and integrate marketing and sales plans into annual global business development plans to coordinate resourcing and execution \n\nResearch, analyze, and monitor relevant industry, technological, and financial trends to capitalize on market opportunities \n\nServe as the industry expert and advocate with other departments, teams, and groups \n\nSupport strategic business opportunities as a subject matter expert and work with account managers to drive adoption in key accounts \n\nRequirements \n\n8+ years of experience at key education organizations with demonstrated geospatial innovation and advanced use of software technology \n\nExecutive leadership experience with the ability to strategize, inspire, and achieve goals \n\nStrong experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nWidely known, respected, and influential in your industry \n\nDemonstrated excellence in written and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel domestically and internationally \n\nBachelor's degree in geography, education, business, or similar field \n\nRecommended Qualifications \n\nMaster's degree or higher in geography, education, business, or similar field \n\nUnderstanding of Esri software \n\n#LI-MJ1 \n\nTotal Rewards \n\nEsri’s competitive total rewards strategy includes industry-leading health and welfare benefits: medical, dental, vision, basic and supplemental life insurance for employees (and their families), 401(k) and profit-sharing programs, minimum accrual of 80 hours of vacation leave, twelve paid holidays throughout the...",
       "matchScore": 51,
       "matchTier": "good",
       "matchReasons": [
         "Esri / ArcGIS Stack (+31)",
-        "Esri Direct Opening (+9)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5197139007",
-      "title": "Application Developer - JavaScript",
+      "id": "esri_5248321007",
+      "title": "Sr. Account Manager - State Government (Northeast)",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Minneapolis, MN / Denver, CO - Louisville / Charlotte, NC - Ballantyne / Redlands, CA / Olympia, WA / Philadelphia, PA",
-      "url": "https://www.esri.com/careers/5197139007?gh_jid=5197139007",
+      "location": "Remote Eligible, US / United States",
+      "url": "https://www.esri.com/careers/5248321007?gh_jid=5248321007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview We invite you to bring your experience and passion for the public sector coupled with an understanding of applying geospatial technology to become an integral part of Esri’s State and Local Government team. We’re looking...",
+      "description": "Overview \n\nWe invite you to bring your experience and passion for the public sector coupled with an understanding of applying geospatial technology to become an integral part of Esri’s State and Local Government team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps our new and existing state government customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for large, complex organizations. Create new opportunities within high-level accounts and deepen relationships. Participate in and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate advanced industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers within organizations and gain access to executive, enterprise-level decision makers. Understand complex customer budgeting and acquisition processes. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to the state government market Consistently conduct research and pursue professional development to ensure competitive knowledge. Use your innovative whiteboarding and presentation skills to support visual storytelling. \n\n Deliver results. Proactively execute the account management and sales processes for all opportunities in order to meet revenue goals. Continually evaluate work in terms of its contribution to meeting customer needs. \n\n Collaborate with others. Lead account strategies by consistently collaborating with teams across Esri and Esri business partners. Actively share knowledge and support/mentor team members. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n5+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience managing the sales cycle, creating partnerships, and establishing yourself as a trusted advisor with large customers \n\nPossess financial and business acumen to build compelling account growth strategies \n\nAdvanced knowledge of state...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Esri Direct Opening (+9)",
+        "Remote (Region-Specific) (+13)"
+      ]
+    },
+    {
+      "id": "esri_5057511007",
+      "title": "GIS Industry Solutions Manager - Forestry",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5057511007?gh_jid=5057511007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -7074,26 +5705,477 @@ window.__PRELOADED_JOBS__ = {
       "isMiddleEast": false,
       "salary": "",
       "tags": [
-        "ArcGIS JS / Web GIS",
         "Esri Direct"
       ],
-      "excerpt": "Overview We are seeking an Application Developer to join Esri’s Geo Experience Center team, where you will contribute to building prototype applications that explore digital cartography, advanced map visualizations, and web-based...",
-      "description": "Overview \n\nWe are seeking an Application Developer to join Esri’s Geo Experience Center team, where you will contribute to building prototype applications that explore digital cartography, advanced map visualizations, and web-based GIS experiences. This role focuses on hands-on application development using JavaScript, TypeScript, ArcGIS Maps SDK for JavaScript, and modern web application frameworks to test ideas, visualize complex spatial data, and support early-stage innovation. \n\nYou will work on thought leadership demonstrations and prototypes that push the boundaries of Esri’s geospatial tools and technology, with an emphasis on applying web-based ArcGIS capabilities in new and creative ways. You would be working within a diverse team creating prototypical applications informed by real-world use cases and customer needs to creatively apply Esri’s geospatial technology. \n\n Responsibilities \n\nDevelop and maintain prototype applications and proofs of concept using JavaScript, TypeScript, and ArcGIS Maps SDK for JavaScript \n\nContribute to the design and implementation of user experiences for web applications, digital cartographic visualizations, and interactive map-based workflows \n\nAssist in prototyping and experimenting with novel web-based maps, scenes, and spatial data visualizations, helping explore how geospatial information can be effectively represented in browser-based contexts \n\nWork with modern web application frameworks such as React, Angular, Svelte, or Vue to build targeted, stand-alone web applications and reusable UI components \n\nCollaborate with core development and SDK teams during release development sprints, providing feedback on APIs, beta capabilities, tools, workflows, documentation, and developer experience \n\nExplore and apply emerging web visualization capabilities, including WebGL and browser-based real-time visualization, to support advanced 2D, 3D, and multidimensional spatial experiences \n\nEvolve coding and development skills by staying current with JavaScript, TypeScript, complementary programming languages, development practices, coding tools, and user interface design techniques \n\nRequirements \n\n2+ years of experience developing web applications using JavaScript; TypeScript experience preferred \n\nExperience with modern web application frameworks such as React, Angular, Vue, Svelte, or similar technologies \n\nExperience with code management systems and CI/CD \n\nFoundational understanding of digital cartography, data visualization, or geospatial application development \n\nAbility to work collaboratively within a multidisciplin...",
+      "excerpt": "Overview As an established thought leader in the forestry industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams...",
+      "description": "Overview \n\nAs an established thought leader in the forestry industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams to solve common business problems in more sophisticated ways. You understand how global forestry organizations work and how they are more successful when using GIS. \n\nWe welcome you to join Esri where you can be an industry thought leader who explains the value of GIS in current workflows and how GIS can transform organizations. You will develop industry messaging across global markets and collaborate with industry experts, marketing professionals, and external organizations to drive geospatial awareness and demand. \n\n Responsibilities \n\nDeliver thought leadership through regular cadence of content (such as webinars, case studies, collateral, social media programs, videos, and event plans) that demonstrate the value of ArcGIS to forestry organizations \n\nResearch, analyze, and monitor relevant industry and technological trends to capitalize on market opportunities \n\nSupport strategic opportunities as a subject matter expert and work with account managers to drive penetration in key accounts \n\nWork with a team of industry and marketing professionals to support tactical and strategic messaging globally \n\nProvide knowledge about competition and customers to forestry accounts team and participate in joint value messaging to industry executives \n\nStay current on the competitive landscape and participate in joint value messaging to industry executives \n\nLeverage industry knowledge in discussions with technology teams to ensure fit for purpose tools in ArcGIS \n\nRequirements \n\nRecognized as a respected and influential leader within your industry \n\n8+ years of experience at key forestry or closely related organizations with demonstrated geospatial innovation and advanced use of software technology \n\nExecutive leadership experience with the ability to strategize, inspire, and achieve goals \n\nStrong experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nDemonstrated excellence in written communication and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel both domestically and internationally \n\nBachelor's degree in forestry, geography, or business \n\nRecommended Qualifications \n\nMaster's degree in forestry, geography, or business \n\n#LI-MJ1 \n\nTotal Rewards \n\nEsri’s competitive total rewa...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5192377007",
+      "title": "Sr. Software Development Engineer - Indoors GIS AI and Reality",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5192377007?gh_jid=5192377007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcPy / Python",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Join our Indoor GIS team as a Senior Software Developer and help shape the future of how people understand, navigate, and interact with the built environment. You will lead the development of advanced Indoor GIS...",
+      "description": "Overview \n\nJoin our Indoor GIS team as a Senior Software Developer and help shape the future of how people understand, navigate, and interact with the built environment. You will lead the development of advanced Indoor GIS capabilities that combine AI, computer vision, 3D reality capture, and spatial data to automate indoor mapping workflows and create innovative geospatial products from floor plans, 3D scans, and 360° imagery.&nbsp; \n\nAs a senior engineer, you will own complex features end-to-end, drive technical direction, mentor developers, and work across teams to turn emerging AI technologies into production-ready solutions. If you enjoy solving challenging problems and working with technologies like Large Language Models, computer vision, 3D graphics, and geospatial systems, this role offers the opportunity to make a significant impact on the future of Indoor GIS.&nbsp; \n\nIndoor GIS supports mission-critical operations for public safety agencies, helping police, fire, and emergency responders quickly understand complex buildings during emergency incidents. It also enables organizations such as airports, hospitals, campuses, and enterprises to optimize space utilization, manage occupants and visitors, and improve indoor navigation and wayfinding experiences.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nPrototype, architect, and implement production-quality components for AI-assisted indoor mapping, feature extraction, indoor reality visualization, and geospatial data creation workflows \n\nLead technical exploration of Gaussian splats, 3D mesh-derived level generation, visual positioning, semantic search, and reality capture integration patterns for Indoor GIS \n\nPartner with product engineers and managers, UX designers, and development teams to define feasible milestones when the boundary between research, product development, and platform integration is still uncertain \n\nDesign and develop robust C++, C# and Python components that handle spatial data, imagery, video frames, geometry processing, model evaluation, and quality-review workflows \n\nEvaluate and integrate LLMs, multimodal models, embedding/vector search, and computer vision models where they can improve automation, validation, and user experience \n\nCreate technical specifications, test strategies, benchmark plans, and implementation guidance suitable for AI-assisted coding and spec-driven development workflows \n\nMentor engineers, review designs and code, and help establish engineeri...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5052557007",
+      "title": "GIS Industry Solutions Manager - Oil & Gas / Integrated Energy",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5052557007?gh_jid=5052557007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As an established thought leader in the oil & gas / integrated energy industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things...",
+      "description": "Overview \n\nAs an established thought leader in the oil & gas / integrated energy industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams to solve common problems in more sophisticated ways. You understand how global oil & gas organizations work and how they are more successful when using GIS. \n\nWe welcome you to join Esri where you can be an industry thought leader who explains the value of GIS in current workflows and how GIS can transform organizations. You will develop industry messaging across global markets and collaborate with industry experts, marketing professionals, and external organizations to drive awareness and demand. \n\n Responsibilities \n\nDeliver thought leadership through regular cadence of content (for example: webinars, case studies, collateral, social media programs, videos, and event plans) that demonstrate the value of ArcGIS to oil & gas / integrated energy organizations \n\nResearch, analyze, and monitor relevant industry and technological trends to capitalize on market opportunities \n\nSupport strategic opportunities as a subject matter expert and work with account managers to drive penetration in key accounts \n\nWork and manage a team of industry and marketing professionals to support tactical and strategic messaging globally (such as through marketing campaigns) \n\nStrive to build and support a sense of community amongst Esri clients, such that we can better serve their interests \n\nStay current on the competitive landscape and participate in joint value messaging to industry executives \n\nLeverage industry knowledge in discussions with technology teams to ensure fit for purpose tools in ArcGIS \n\nRequirements \n\n8+ years of experience at key oil & gas or large integrated energy organizations \n\nDemonstrated geospatial innovation and advanced use of software technology \n\nExecutive leadership experience with the ability to strategize, inspire, and achieve goals \n\nStrong experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nWidely known, respected, and influential in your industry \n\nDemonstrated excellence in written communication and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel both domestically and internationally \n\nBachelor's degree in geography, geology/earth science or related field \n\nRecommended Qualifications \n\nMaster's degree in geography, geology/earth scien...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5192404007",
+      "title": "Software Developer II - Indoor GIS AI and Reality",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5192404007?gh_jid=5192404007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcPy / Python",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Join our Indoor GIS team and help shape the future of how people understand, navigate, and interact with the built environment. We are building AI-powered capabilities that bring intelligence to indoor spaces, extracting...",
+      "description": "Overview \n\nJoin our Indoor GIS team and help shape the future of how people understand, navigate, and interact with the built environment. We are building AI-powered capabilities that bring intelligence to indoor spaces, extracting meaning from 3D scans, floor plans, imagery, and spatial data to automate workflows and unlock new possibilities for our customers.&nbsp; \n\nThis role sits at the intersection of computer vision, AI/ML, 3D graphics, and geospatial software. Depending on the problem, your work may span applied research and prototyping, production engineering, or integration with other Esri teams. You will help define what's possible and figure out the best path to get there.&nbsp; \n\nIf you are energized by ambiguous, high-impact problems and want to work across a wide technology surface, from LLMs and Gaussian Splatting to image processing and semantic search, this team offers a uniquely broad and forward-looking challenge.&nbsp; \n\nEsri has a Relocation Assistance Program and can provide support with relocating to the Redlands, CA area for this position. \n\n Responsibilities \n\nResearch, prototype, and develop AI-powered features across a diverse problem space, including:&nbsp; \n\nDevelop software components and tools for indoor feature extraction, Gaussian Splatting, PDF floor plan extraction, indoor reality workflows, and AI-assisted validation \n\nPrototype and integrate algorithms for image/video analysis, geometric calculations and transformations, model evaluation, semantic search, and visual positioning under guidance from senior engineers \n\nWrite clean C++, .NET/C#, and Python code to process spatial data, imagery, video frames, floor plan geometry, and user-reviewed AI/ML outputs \n\nContribute to experiments with LLMs, computer vision models, embeddings/vector search, and AI coding workflows, documenting results and limitations clearly \n\nCollaborate with cross-functional engineering and product teams across Esri \n\nParticipate in code reviews and software quality processes \n\nLearn and apply GIS concepts, floor-aware mapping patterns, ArcGIS data models, and indoor facility workflows to ensure features solve real user problems \n\nPresent prototypes, demos, and findings to the team and incorporate feedback into iterative development \n\nParticipate as an individual contributor to a Scrum software development team \n\nRequirements \n\n2+ years of professional software development experience&nbsp; \n\nProficiency in Python and working knowledge of C++ or .NET/C#; willingness to deepen expertise in all three as required by product work \n\nExperience prototyp...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5217978007",
+      "title": "Sr. Software Development Engineer – National Imagery",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5217978007?gh_jid=5217978007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Imagery / Remote Sensing",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Apply your software development education and experience as a senior member of our software development team. You will build and release Esri software technologies focused on the intersection between GIS, photogrammetry...",
+      "description": "Overview \n\nApply your software development education and experience as a senior member of our software development team. You will build and release Esri software technologies focused on the intersection between GIS, photogrammetry and remote sensing for the defense and intelligence communities. In this role, you will collaborate with a talented team of software developers and product engineers to create, build, test, and release advanced software technologies focused on imagery users. This is an exciting opportunity to focus your programming skills on designing and building powerful tools to support a wide variety of analytical workflows and imagery sources (such as MS and HSI, TIR, RADAR, LiDAR, Motion Imagery, and other remotely sensed data and information). The work will focus on an analytical capability that will further the efficacy of remote sensing in GIS. \n\n Responsibilities \n\nUnderstand U.S. DoD and intelligence community user requirements and develop appropriate GIS and remote sensing software for various defense and intelligence scenarios \n\nDevelop rich image processing and analysis capabilities for multiple modalities including EO (MS and HSI), TIR, Radar, and motion imagery \n\nDevelop industry leading cloud friendly desktop and enterprise class software for common defense and intelligence workflows involving data formats such as NITF, GeoTIFF, and MISB compliant video (FMV) \n\nDevelop advanced image processing components, algorithms, and APIs \n\nShare and collaborate with other software developers and product engineers to integrate community toolkits and libraries into ArcGIS \n\nHelp solve and articulate complex problems with application design, development, and great user experiences \n\nMore seasoned candidates will lead development projects and mentor junior developers \n\nRequirements \n\n5+ years of development experience with high performance imagery applications \n\nSoftware development experience working on COTS or GOTS software \n\nExperience with C/C++ or advanced C#/.NET software development programming \n\nSignificant experience with remote sensing, image processing, photogrammetry, and/or image analysis application development \n\nExperience in the defense and/or intelligence communities \n\nAble to work with controlled unclassified information (CUI) \n\nU.S. citizen with the ability to obtain a U.S. Top Secret Clearance with SCI access \n\nBachelor’s in computer science, geography, engineering, remote sensing, photogrammetry, or related field \n\nRecommended Qualifications \n\nExperience with Graphics and GPU programming \n\nExperience developing using Esri...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5251047007",
+      "title": "Sr. GIS Solution Engineer - Logistics",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5251047007?gh_jid=5251047007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview GIS Solution Engineers on our Logistics team are highly technical, trusted advisors to customers across the National Government team. They inspire customers supporting mission-critical work pushing GIS to new heights....",
+      "description": "Overview \n\nGIS Solution Engineers on our Logistics team are highly technical, trusted advisors to customers across the National Government team. They inspire customers supporting mission-critical work pushing GIS to new heights. Not only do they create innovative solutions, they talk about solutions in ways that get others excited about the power of GIS technology. \n\nSolution Engineers collaborate across Esri and advise customers on their most complex business challenges. Leveraging problem-solving and critical listening skills, they demonstrate the value of GIS finding unique patterns, trends, and understanding. Each day poses new challenges and new discoveries with ArcGIS. At Esri, your ideas and curiosity are celebrated, and a growth mindset isn’t just encouraged – it’s the standard. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert in Logistics. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology, creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n3+ years of experience in the logistics space \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in&nbsp;technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troubleshoot client issues related to Esri application deployment and&nbsp;system architecture...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5263600007",
+      "title": "GIS Industry Solutions Manager - Ports",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5263600007?gh_jid=5263600007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As an established thought leader within the transportation - ports and maritime industry, you are motivated to make connections that enable others to work smarter with higher impact inside their organizations. You...",
+      "description": "Overview \n\nAs an established thought leader within the transportation - ports and maritime industry, you are motivated to make connections that enable others to work smarter with higher impact inside their organizations. You understand how organizations are more successful when using Esri's technology and data and know how to see that replicated elsewhere. \n\nAs an Industry Manager, you will develop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the transportation domain, and specifically the discipline of ports and maritime. Your objective is to drive awareness and demand in target markets by positioning Esri GIS technology as uniquely suited to address existing and emerging industry challenges and opportunities. You will collaborate closely with teams in business development, corporate marketing, professional services, solutions, and software development to align industry trends with Esri technology for current and future demand. \n\n Responsibilities \n\nRepresent Esri as the subject matter expert in the ports and maritime market. This should include knowledge in all aspects of ports and maritime practices, including port and terminal operations, berth planning and scheduling, vessel traffic management systems, environmental compliance and management, security management, dredging and inter-agency coordination, and port business systems, and more \n\nPosition Esri as a thought leader in the port and maritime industry. This includes participation in industry association committees, and presentations at association conferences \n\nForecast and evaluate industry trends using a variety of data and proactively develop solutions and messages to address key business issues, drivers, and growth opportunities \n\nDevelop, manage, and execute a comprehensive global marketing strategy for the port and maritime domain \n\nDevelop and execute comprehensive industry marketing plans and programs, both short and long range, to support the GIS user community and grow the use of GIS in the transportation industry \n\nShare knowledge about competition and customer requirements to enable Business Development teams to be more effective \n\nResearch, analyze, and monitor financial, technological, and market factors in the transportation industry to capitalize on service and market opportunities in the domain \n\nInvestigate, understand, and develop new business in areas undeserved or not currently served with GIS applications in the port and maritime market \n\nDevelop and recommend product/industry positioning, marketing collateral g...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5078855007",
+      "title": "Sr. Software Developer - C#/WPF for UI/UX Development",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Remote Eligible, US",
+      "url": "https://www.esri.com/careers/5078855007?gh_jid=5078855007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Pro / AGOL",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview This is a great opportunity to join a fast-paced agile team that works with the latest technologies and patterns, asynchronous programming, and MVVM to design and develop next-gen Esri software. We are focused on...",
+      "description": "Overview \n\nThis is a great opportunity to join a fast-paced agile team that works with the latest technologies and patterns, asynchronous programming, and MVVM to design and develop next-gen Esri software.  We are focused on designing and developing solutions for working with raster and imagery in ArcGIS Pro. Our tools support complex real-life workflows in 2D & 3D for raster / image processing and analysis. If you are excited about user interaction and user interface development, then join our creative engineering team at Esri to build something unique! \n\n Responsibilities \n\nDevelop user interface components for Imagery and Raster Support in ArcGIS Pro \n\nFollow industry-standard design patterns and development methodologies using C#, WPF, and C++ to build software components \n\nCollaborate on implementation designs with team members and across other teams \n\nDesign, develop, and build software components, frameworks and SDKs for other engineering teams and external developers consuming our API \n\nWork with product engineers to diagnose and resolve root causes for incorrect software behavior and failures \n\nBuild and ship timely software by working effectively with colleagues across software and product development \n\nWork in agile environment to deliver software of the highest quality \n\nRequirements \n\n5+ years of experience building commercial software using C#, WPF, and C++ \n\nExperience in asynchronous programming using the Task Parallel Library \n\nFirm understanding of object-oriented design, data structures, and design patterns \n\nAbility to clearly describe and analyze a problem and to articulate a solution \n\nGood sense of designing intuitive user interfaces that allow users to solve problems faster and easier \n\nAbility to collaborate with software developers, product engineers, and documentation writers to release quality software \n\nAbility to work productively in a fast-paced and evolving agile environment \n\nStrong time management, prioritization, teamwork, and interpersonal communication skills \n\nBachelor’s degree in computer science, engineering, mathematics, or related field \n\nRecommended Qualifications \n\nInterest in being a full stack developer who can build full feature functionality \n\nKnowledge of MVVM application design pattern \n\nExperience designing and developing UI / UX that simplify complex workflows, while keeping designs flexible for handling unknown scenarios \n\nExperience with C++11 and modern C++ style and idioms \n\nExperience working with large code bases \n\nExperience writing testable software \n\nFamiliarity with ArcObjects (especially the...",
       "matchScore": 51,
       "matchTier": "good",
       "matchReasons": [
         "Esri / ArcGIS Stack (+31)",
         "Esri Direct Opening (+9)",
+        "Remote (Region-Specific) (+13)"
+      ]
+    },
+    {
+      "id": "esri_5052406007",
+      "title": "GIS Industry Solutions Manager - Electric and Gas",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5052406007?gh_jid=5052406007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Develop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the Electric Industry. Your objective is to be the Industry thought leader, drive awareness and demand in...",
+      "description": "Overview \n\nDevelop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the Electric Industry. Your objective is to be the Industry thought leader, drive awareness and demand in target markets, and inspire the community by positioning Esri GIS technology to address existing and emerging industry challenges and opportunities. You will collaborate closely with teams in Business Development, Marketing, Professional Services, Solutions, and Software Development to align industry trends with Esri technology for current and future demand. \n\n Responsibilities \n\nRepresent Esri as the subject matter expert in the Electric Industry \n\nPosition Esri as a thought leader in the Electric Industry \n\nForecast and evaluate industry trends using a variety of data; proactively develop solutions and messages to address key business issues, drivers, and growth opportunities \n\nDevelop, manage, and execute a comprehensive global marketing strategy for the Electric, Generation, Transmission and Distribution domains \n\nCreate thought leadership content in technical papers, webinars, blogs and customer success stories to demonstrate business value of GIS in the Electric Industry \n\nDevelop and execute comprehensive industry marketing plans, programs, both short and long range, to support the GIS user community and grow the use of GIS in the Electric Industry community \n\nShare knowledge about competition and customer requirements to enable Business Development teams to be more effective \n\nResearch, analyze, and monitor technological, and market factors in the Electric Industry to capitalize on service and market opportunities in the domain \n\nInvestigate, understand, and develop new business in areas underserved or not currently served with GIS applications across an Electric Utility \n\nDevelop and recommend product/industry positioning, collateral generation, and support sales and revenue objectives \n\nWork with Product Development as a customer advocate for needs of the Electric Industry \n\nWork closely with sales staff, international division regional managers, and Esri distributors to provide domain expertise, contacts, support, and guidance for working with the Electric community \n\nCollaborate with the business partner group to recruit, develop, and maintain partners and partner channels to ensure the delivery of solutions to the Electric Industry \n\nRepresent and manage Esri’s presence at industry-related conferences, trade shows, seminars, and other events domestically and internationally \n\nBuild and maintain a strong GIS user c...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5267430007",
-      "title": "Sr. Business Development Manager – National Security",
+      "id": "esri_5057481007",
+      "title": "GIS Industry Solutions Manager, Nonprofit",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5057481007?gh_jid=5057481007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As an established thought leader in the nonprofit industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams...",
+      "description": "Overview \n\nAs an established thought leader in the nonprofit industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams to solve common problems in more sophisticated ways. You understand how global nonprofit organizations work and how they are more successful when using GIS. \n\nWe welcome you to join Esri where you can be an industry thought leader who explains the value of GIS in current workflows and how GIS can transform organizations. You will develop industry messaging across global markets and collaborate with industry experts, marketing professionals, and external organizations to drive awareness and demand. \n\n Responsibilities \n\nDeliver thought leadership through regular cadence of content (for example: webinars, case studies, collateral, social media programs, videos, and event plans) that demonstrate the value of ArcGIS to nonprofit organizations \n\nResearch, analyze, and monitor relevant industry and technological trends to capitalize on market opportunities \n\nSupport strategic opportunities as a subject matter expert and work with account managers to drive penetration in key accounts \n\nWork in a team of industry and marketing professionals to support tactical and strategic messaging globally \n\nStay current on the competitive landscape and participate in joint value messaging to industry executives \n\nLeverage industry knowledge in discussions with technology teams to ensure fit for purpose tools in ArcGIS \n\nRequirements \n\n8+ years of experience working in nonprofit or closely related organizations \n\nBachelor's degree in geography, business, or related field \n\nDemonstrated geospatial innovation and advanced use of software technology \n\n5+ years of executive leadership experience with the ability to strategize, inspire, and achieve goals \n\n5+ years of experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nDemonstrated excellence in written communication and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel internationally \n\nRecommended Qualifications \n\nRecognized as a respected and influential leader within your industry \n\n#LI-MJ1 \n\nTotal Rewards \n\nEsri’s competitive total rewards strategy includes industry-leading health and welfare benefits: medical, dental, vision, basic and supplemental life insurance for employees (and their families), 401(k) and profit-sharing programs, minim...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5255820007",
+      "title": "Product Manager - ArcGIS Velocity",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5255820007?gh_jid=5255820007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Organizations across every industry are using real-time data to monitor operations, improve situational awareness, and respond quickly to changing conditions. ArcGIS Velocity helps customers ingest, analyze, and act on...",
+      "description": "Overview \n\nOrganizations across every industry are using real-time data to monitor operations, improve situational awareness, and respond quickly to changing conditions. ArcGIS Velocity helps customers ingest, analyze, and act on high-volume streaming data from sensors, devices, vehicles, and operational systems at scale. \n\nJoin Esri's Real-Time GIS team to help guide the evolution of ArcGIS Velocity. You will work with customers, engineers, designers, and business leaders to identify emerging market opportunities. Your work will influence how organizations detect incidents, automate workflows, and make operational decisions using real-time location intelligence. \n\nIf you're excited about solving customer problems, understanding emerging technologies, and turning market opportunities into successful products, we'd love to have you help drive the next generation of real-time GIS capabilities. \n\n Responsibilities \n\nIdentify and prioritize customer needs, market opportunities, and industry trends through customer engagement, research, and competitive analysis \n\nCollaborate with Product Development on product planning, release planning, and feature prioritization based on customer and market requirements \n\nManage product lifecycle activities for ArcGIS Velocity, including roadmap planning, release execution, and launch readiness \n\nPartner with other Product Managers to ensure consistent workflows, messaging, and integration across the ArcGIS system \n\nCollaborate with Product Marketing to support value proposition development, product positioning, go-to-market activities, and release communications \n\nEngage with customers, Professional Services, partners, and internal stakeholders to validate product direction and identify opportunities to expand the value of real-time GIS \n\nShare product expertise through customer briefings, product demonstrations, webinars, conferences, and industry events \n\nSupport sales, technical support, training, and customer success teams to ensure successful product adoption and release readiness \n\nRequirements \n\n2+ years of experience in product management or a related role supporting commercial software products \n\nExperience gathering customer feedback and translating business needs into product requirements and priorities \n\nExperience with Internet of Things (IoT), streaming data platforms, event processing, or operational analytics systems \n\nAbility to collaborate effectively with engineering, UX, and cross-functional stakeholders throughout the product lifecycle \n\nStrong written and verbal communication skills, including the abi...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5238327007",
+      "title": "Sr. GIS Solution Engineer - Defense",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Denver, CO - Louisville / Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5238327007?gh_jid=5238327007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview GIS Solution Engineers on our Defense team are highly technical, trusted advisors to customers across the National Government team. They inspire customers supporting mission-critical work pushing GIS to new heights. Not...",
+      "description": "Overview \n\nGIS Solution Engineers on our Defense team are highly technical, trusted advisors to customers across the National Government team. They inspire customers supporting mission-critical work pushing GIS to new heights. Not only do they create innovative solutions, they talk about solutions in ways that get others excited about the power of GIS technology. \n\nSolution Engineers collaborate across Esri and advise customers on their most complex business challenges. Leveraging problem-solving and critical listening skills, they demonstrate the value of GIS finding unique patterns, trends, and understanding. Each day poses new challenges and new discoveries with ArcGIS. At Esri, your ideas and curiosity are celebrated, and a growth mindset isn’t just encouraged – it’s the standard. \n\n&nbsp; \n\n&nbsp; \n\n Responsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert of Defense. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology, creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n3+ years of experience in the Defense space \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in&nbsp;technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troubleshoot client issues related to Esri application deployment and&nbsp;system...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5052573007",
+      "title": "GIS Industry Solutions Manager - Renewable Energy",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5052573007?gh_jid=5052573007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As an established thought leader in the renewable energy industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables...",
+      "description": "Overview \n\nAs an established thought leader in the renewable energy industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams to solve common business problems in more sophisticated ways. You understand how global renewables energy organizations work and how they are more successful when using GIS. \n\nWe welcome you to join Esri where you can be an industry thought leader who explains the value of GIS in current workflows and how GIS can transform organizations. You will develop industry messaging across global markets and collaborate with industry experts, marketing professionals, and external organizations to drive geospatial awareness and demand. \n\n Responsibilities \n\nDeliver thought leadership through regular cadence of content (for example: webinars, seminars, case studies, collateral, social media programs, videos, and event plans) that demonstrate the value of ArcGIS to renewable energy organizations expanding their wind, solar, geothermal, hydrogen, and CCS portfolios \n\nResearch, analyze, and monitor relevant industry and technological trends to capitalize on market opportunities \n\nSupport strategic opportunities as a subject matter expert and work with account managers to drive penetration in key accounts \n\nWork with a team of industry and marketing professionals to support tactical and strategic messaging globally \n\nProvide knowledge about competition and customers to renewables sales team and participate in joint value messaging to industry executives \n\nStay current on the competitive landscape and participate in joint value messaging to industry executives \n\nLeverage industry knowledge in discussions with technology teams to ensure fit for purpose tools in ArcGIS \n\nRequirements \n\n8+ years of experience at renewable energy or closely related organizations with demonstrated geospatial innovation and advanced use of software technology \n\nExecutive leadership experience with the ability to strategize, inspire, and achieve goals \n\nStrong experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nWidely known, respected, and influential in your industry \n\nDemonstrated excellence in written communication and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel both domestically and internationally as needed \n\nBachelor's degree in geography, business or similar field \n\nRecommended Qualificati...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5052575007",
+      "title": "GIS Industry Solutions Manager - Telecommunications",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5052575007?gh_jid=5052575007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As an established thought leader in the telecommunications industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur...",
+      "description": "Overview \n\nAs an established thought leader in the telecommunications industry, you get excited about evangelizing how geospatial understanding and GIS enable others to work smarter. You know that analyzing where things occur enables teams to solve common problems in more sophisticated ways. You understand how global telecommunications organizations work and how they are more successful when using GIS. \n\nWe welcome you to join Esri where you can be an industry thought leader who explains the value of GIS in current workflows and how GIS can transform organizations. You will develop industry messaging across global markets and collaborate with industry experts, marketing professionals, and external organizations to drive awareness and demand. \n\n Responsibilities \n\nDeliver thought leadership through regular cadence of content (for example: webinars, case studies, collateral, social media programs, videos, and event plans) that demonstrate the value of ArcGIS to telecommunications organizations \n\nResearch, analyze, and monitor relevant industry and technological trends to capitalize on market opportunities \n\nSupport strategic opportunities as a subject matter expert and work with account managers to drive penetration in key accounts \n\nWork in a team of industry and marketing professionals to support tactical and strategic messaging globally \n\nStay current on the competitive landscape and participate in joint value messaging to industry executives \n\nLeverage industry knowledge in discussions with technology teams to ensure fit for purpose tools in ArcGIS \n\nRequirements \n\n8+ years of demonstrated leadership and practical experience working in telecommunications or closely related organizations \n\nDemonstrated geospatial innovation and advanced use of software technology \n\nProven executive leadership experience with the ability to strategize, inspire, and achieve goals \n\nStrong experience working in multi-discipline teams with proven ability to collaborate, communicate, and influence business and technical audiences \n\nWidely known, respected, and influential in your industry \n\nDemonstrated excellence in written communication and presentation abilities \n\nDemonstrated understanding of marketing purpose and tactics \n\nAbility and willingness to travel internationally \n\nBachelor's degree in geography, GIS, business administration or related field \n\nRecommended Qualifications \n\nMaster's degree in geography, GIS, business administration or related field \n\n#LI-MJ1 \n\nTotal Rewards \n\nEsri’s competitive total rewards strategy includes industry-leading health and welfare b...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5263612007",
+      "title": "GIS Industry Solutions Manager - Transportation, Roads & Highways",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5263612007?gh_jid=5263612007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Develop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the transportation domain, and specifically the discipline of roads and highways. Your objective is to...",
+      "description": "Overview \n\nDevelop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the transportation domain, and specifically the discipline of roads and highways. Your objective is to drive awareness and demand in target markets by positioning Esri GIS technology as uniquely suited to address existing and emerging industry challenges and opportunities. You will collaborate closely with teams in business development, corporate marketing, professional services, solutions, and software development to align industry trends with Esri technology for current and future demand. \n\n Responsibilities \n\nRepresent Esri as the subject matter expert in the road and highways market (This should include knowledge in all phases of the highway infrastructure lifecycle for example) \n\nForecast and evaluate industry trends using a variety of data and proactively develop solutions and messages to address key business issues, drivers, and growth opportunities \n\nDevelop, manage, and execute comprehensive industry marketing strategies and programs, both short and long range, to support the GIS user community and grow the use of GIS in the transportation industry \n\nShare knowledge about competition and customer requirements to enable our Business Development teams to be more effective \n\nResearch, analyze, and monitor financial, technological, and market factors in the transportation industry to capitalize on service and market opportunities in the domain \n\nInvestigate, understand, and develop new business in areas undeserved or not currently served with GIS applications in the roads and highways market \n\nDevelop and recommend product/industry positioning, marketing collateral generation, and pricing strategies to support sales and revenue objectives \n\nWork with Product Development as a customer advocate for needs of the roads and highways market, providing industry feedback based on discussions with transportation customers \n\nWork closely with the sales staff, international division regional managers, and Esri international distributors to provide domain expertise, contacts, support, and guidance for working within the roads and highways community \n\nCollaborate with the Esri business partner group to recruit, develop, and maintain partners and partner channels to ensure the delivery of solutions to the transportation sectors \n\nRepresent and manage Esri's presence at roads and highways industry-related conferences, associations, trade shows, seminars, and other events domestically and internationally \n\nBuild and maintain a strong GIS use...",
+      "matchScore": 51,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5241341007",
+      "title": "Sr. GIS Solution Engineer - AEC and Infrastructure",
       "company": "Esri",
       "companyLogo": "",
       "location": "Rotterdam, NL",
-      "url": "https://www.esri.com/careers/5267430007?gh_jid=5267430007",
+      "url": "https://www.esri.com/careers/5241341007?gh_jid=5241341007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -7108,23 +6190,24 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Esri Direct"
       ],
-      "excerpt": "Overview At Esri, our senior business development managers collaborate with distributors to co-sell and promote the adoption of Esri technology.&nbsp; We invite you to utilize your enterprise sales and multi-channel software...",
-      "description": "Overview \n\nAt Esri, our senior business development managers collaborate with distributors to co-sell and promote the adoption of Esri technology.&nbsp; We invite you to utilize your enterprise sales and multi-channel software business development experience to help leverage geographic technology in ­­­region. You’ll work closely with Esri’s distributor network to help customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission and vision.&nbsp; \n\n This position may be based in the United Kingdom (UK) or Rotterdam, Netherlands. \n\n Responsibilities \n\nDrive opportunities. Able to articulate business value with customers and distributors of diverse scope within the region to create opportunities within new lines of business and market segments. Proactively drive value and growth across distributor, customer, and Esri. \n\n Think strategically. Expertly speak, present, and negotiate with executives and key stakeholders. Possess strong global and financial skills and provide input into business and strategic growth plan for the region. Demonstrate expert knowledge of product components, application, and GIS value propositions of Esri technology in region. \n\n Partner with others. Build and nurture long-term partnerships with customers and distributors. Facilitate client and distributor meetings that contribute impactful ideas. Influence those internally and externally through communication of ideas and strategies at all business levels. Actively share knowledge and support/mentor team members. \n\n Drive results. Lead the ‘Executive Review’ with distributors to finalize terms and conditions of an enterprise agreement. Demonstrate the ability to be put into any competitive situation and displace competition through research and advanced industry/country knowledge. ­­­­­­­­­­­­­­­­ \n\nRequirements \n\n5+ years of experience successfully supporting the needs of gathering and designing technical specifications to solve a customer's needs \n\nMust be eligible to obtain and maintain a NATO security clearance, as required by applicable laws and contractual obligations \n\nExperience working in national security, including defense and intelligence or Public Safety \n\nExperience selling enterprise software solutions directly and through a channel \n\nExpert in negotiation and strategic engagements \n\nAdvanced story telling skills and experience presenting at conferences and executive level engagements \n\nAbility to quickly learn new technology and translate it into solutions that address customer ne...",
+      "excerpt": "Overview &nbsp;As an AEC, Infrastructure, and GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, but you also talk about...",
+      "description": "Overview \n\n&nbsp;As an AEC, Infrastructure, and GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, but you also talk about solutions in ways that get others excited about the power of GIS technology. Join an account team and advise customers on their most complex business challenges. Leverage your problem-solving skills to demonstrate the value of GIS and how it finds unique patterns, trends, and understanding \n\n&nbsp;At Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert of the AEC and Utilities industry. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n3+ years of experience in AEC or Utilities across the Europe region \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in&nbsp;technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troubleshoot client issues related to Esri application deployment and&nbsp;system architecture \n\nExperience...",
       "matchScore": 51,
       "matchTier": "good",
       "matchReasons": [
         "Esri / ArcGIS Stack (+31)",
-        "Esri Direct Opening (+9)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5052730007",
-      "title": "Sr. Industry Marketing Manager – State and Local Government",
+      "id": "esri_5091077007",
+      "title": "Sr. GIS Solution Engineer - Infrastructure",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5052730007?gh_jid=5052730007",
+      "location": "Singapore, SG",
+      "url": "https://www.esri.com/careers/5091077007?gh_jid=5091077007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -7139,23 +6222,24 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Esri Direct"
       ],
-      "excerpt": "Overview As a Senior Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the state and local...",
-      "description": "Overview \n\nAs a Senior Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the state and local government market. As a senior marketer on the team, you will leverage your advanced/developed/established marketing experience to influence the broader team’s strategy and long-term success. You will partner with a domain-specific subject matter expert to understand the market trends and audience needs; develop messaging and content; and create campaigns with a diversified marketing channel mix in order to build a long-term marketing strategy for a specific market(s) within state and local government. \n\nA “day in the life” can consist of conducting market research; monitoring industry and technology trends; writing and creating a wide range of content; executing events and webinars; reporting campaign performance; interviewing and publishing customer success stories; working with professional associations; and co-marketing with Esri strategic partners. A successful Senior Industry Marketing Manager builds and maintains a strong relationship with their subject matter expert, other internal marketing divisions (such as Events department, in-house designers, various channel teams, data team), sales leads, Esri customers, Esri’s certified software and solution providers, media and publications, and professional associations. \n\n Responsibilities \n\nCampaign Planning & Management: Develop and execute integrated marketing campaigns using a wide range of channels, tactics, and approaches. \n\n Content Creation: Create campaign assets, including messaging, print collateral, and digital content that contribute to overall campaign success. Collaborate with in-house design/creative resources to produce brochures, ebooks, videos, emails, ads, social assets, webpages, blogs, articles, graphics, and more. \n\n Event Management: Contribute to third-party events and Esri-hosted events by creating messaging and content, negotiating and developing engagement opportunities for Esri and our audience; supporting onsite logistics, and establishing forums that help build community.   \n\n Project Management: Deliver campaign assets on time and on budget. Manage multiple deadlines and priorities simultaneously, communicating progress updates regularly to stakeholders and any potential challenges. \n\n Analytics and Reporting: Track campaign performance and engagement at every step through campaign activity reports and analytics. \n\n Leverage Marketing Processes & T...",
+      "excerpt": "Overview As a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited...",
+      "description": "Overview \n\nAs a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited about the power of GIS technology. Join our international business development team for infrastructure to advise our distributors, partners and customers on how to solve some of the industry’s most complex business challenges using ArcGIS Leverage your problem-solving skills to demonstrate the value of GIS and how it finds unique patterns, trends, and understanding. \n\n&nbsp;At Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert water, electric, gas and/or telecommunications. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n3+ years of experience in water, electric, gas and/or telecommunications \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in&nbsp;technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troublesho...",
       "matchScore": 51,
       "matchTier": "good",
       "matchReasons": [
         "Esri / ArcGIS Stack (+31)",
-        "Esri Direct Opening (+9)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5230667007",
-      "title": "Process Analyst",
+      "id": "esri_5261526007",
+      "title": "Sr. GIS Solution Engineer - Electric, Gas, Telecommunications, Rail",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5230667007?gh_jid=5230667007",
+      "location": "Philadelphia, PA / Denver, CO - Louisville / Charlotte, NC - Ballantyne / Redlands, CA",
+      "url": "https://www.esri.com/careers/5261526007?gh_jid=5261526007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -7168,25 +6252,27 @@ window.__PRELOADED_JOBS__ = {
       "isMiddleEast": false,
       "salary": "",
       "tags": [
+        "Enterprise GeoDB / SDE",
         "Esri Direct"
       ],
-      "excerpt": "Overview Launch your career in process improvement by supporting the identification, documentation, and optimization of business processes. As a Process Analyst, you will work closely with experienced team members to map...",
-      "description": "Overview \n\nLaunch your career in process improvement by supporting the identification, documentation, and optimization of business processes. As a Process Analyst, you will work closely with experienced team members to map processes, analyze data, and contribute to continuous improvement initiatives. This entry-level role is designed to build foundational skills in process analysis, stakeholder engagement, and professional communication, providing a pathway for growth within the Process Improvement team.&nbsp; \n\n Responsibilities \n\nCreate and interpret process maps (such as SIPOC, swimlane diagrams) using organizational standards and tools; accurately capture process steps, roles, handoffs, and decision points&nbsp; \n\nParticipate in pain point analysis sessions, capturing and categorizing process inefficiencies and frustrations; apply Lean principles to identify improvement opportunities \n\nAssist in the application of basic root cause analysis techniques (such as 5 Whys) to understand underlying drivers of process issues \n\nContribute to brainstorming sessions for potential solutions, focusing on identifying and articulating clear actions and anticipated benefits \n\nAssist with the collection and analysis of relevant process data (cycle times, volumes, error rates) to support problem definition and solution validation \n\nDraft and organize key process improvement artifacts, such as problem statements, current state analyses, solution outlines, and implementation plans, adhering to organizational templates and quality standards \n\nActively listen to stakeholders, ask clarifying and probing questions, and synthesize diverse perspectives to support effective communication and stakeholder engagement \n\nBegin developing facilitation skills for small group discussions or presenting findings on process segments or quick win proposals \n\nCollaborate proactively with process owners, subject matter experts, and the Process Excellence team to support cross-functional initiatives \n\nDemonstrate adaptability, openness to feedback, and a willingness to learn new tools and concepts rapidly \n\nExhibit professionalism in all interactions, proactively seek opportunities to contribute, manage time effectively, and take ownership of assigned tasks \n\nRequirements \n\n2+ years of full-time work experience&nbsp; \n\nTraining or exposure to Business Process Management (BPM) tools and methodologies; adherence to established standards and procedures \n\nExperience or training in process mapping, modeling, and reengineering, including mapping current and ideal processes and identifying improvem...",
+      "excerpt": "Overview As a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited...",
+      "description": "Overview \n\nAs a GIS subject matter expert, you’re a natural at identifying the right analysis tools for the problem at hand. Not only do you create innovative solutions, you talk about solutions in ways that get others excited about the power of GIS technology. Join an account team and advise customers on their most complex business challenges. Leverage your problem-solving skills to demonstrate the value of GIS and how it finds unique patterns, trends, and understanding. \n\n&nbsp;At Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert of electric, gas and/or telecommunications. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n3+ years of experience in electric, gas and/or telecommunications \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in&nbsp;technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troubleshoot client issues related to Esri application deployment and&nbsp;system architecture \n\nExperience with&nbsp;geodatabases and under...",
       "matchScore": 51,
       "matchTier": "good",
       "matchReasons": [
         "Esri / ArcGIS Stack (+31)",
-        "Esri Direct Opening (+9)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "esri_5241512007",
-      "title": "Facility Security Officer",
+      "id": "esri_5261410007",
+      "title": "Sr. GIS Solution Engineer- Health & Sciences",
       "company": "Esri",
       "companyLogo": "",
-      "location": "Redlands, CA",
-      "url": "https://www.esri.com/careers/5241512007?gh_jid=5241512007",
+      "location": "Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5261410007?gh_jid=5261410007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
       "postedAt": "2026-10-28T21:22:50Z",
@@ -7201,18 +6287,84 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Esri Direct"
       ],
-      "excerpt": "Overview In this position, you will play a critical role in conducting security operations at an Esri Regional Office in accordance with 32 CFR Part 117 (NISPOM), Intelligence Community Directives (ICD series), and other...",
-      "description": "Overview \n\nIn this position, you will play a critical role in conducting security operations at an Esri Regional Office in accordance with 32 CFR Part 117 (NISPOM), Intelligence Community Directives (ICD series), and other government contract requirements and regulations. You will provide day-to-day security administration and management, lead self-inspections and Government assessments, help guide employees and ensure compliance with all government and company security regulations. This position reports to the Corporate FSO/CSSO in Redlands, CA and will communicate daily with US government counterparts, Esri management and program personnel, and work closely with other industrial security team members. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers and staff amid a supportive culture that encourages creativity, collaboration, and passion.&nbsp; \n\n Responsibilities \n\nAdminister day-to-day security operations of the Industrial Security program with support from Corporate management, supporting a security program that enables the business while complying with Government regulations \n\nSupport both collateral level DoD programs and special access programs for various Government agencies \n\nPossess the confidence to make critical security decisions while working closely with Corporate management to implement security procedures that will prevent unauthorized access to company and government facilities and information \n\nConduct security self-inspections, apply risk mitigation methodologies, support government customer assessments, and implement security measures to meet requirements \n\nDevelop, maintain, and update company policies and procedures according to 32 CFR Part 117 (NISPOM), DD254s, and contract requirements \n\nEnforce security plans, procedures, and instructions \n\nMaintain facility clearance status in NISS and work with DCSA on required program and personnel documentation (KMP, self-inspections, SEAD 3 Reporting, and more) \n\nManage Physical Security of multiple local facilities in compliance with DCSA and ICD 705 requirements\n\nAdminister day-to-day facility administration and management, including Intrusion Detection System (IDS) and Access Control process and procedures, guard service supervision, as well as new construction plans as necessary \n\nMaintain multiple facility certifications and accreditations \n\nWork with Government customers to maintain Co-Use/Joint Use Agreements \n\nAssist with the Personnel Security program and administer security clearance/access...",
+      "excerpt": "Overview GIS Solution Engineers on our Health & Sciences team are highly technical, trusted advisors to customers across the the sciences community including NOAA, NASA, Health and Human Services (HHS), the Census Bureau, and...",
+      "description": "Overview \n\nGIS Solution Engineers on our Health & Sciences team are highly technical, trusted advisors to customers across the the sciences community including NOAA, NASA, Health and Human Services (HHS), the Census Bureau, and much more. They inspire customers supporting mission-critical work pushing GIS to new heights. Not only do they create innovative solutions, they talk about solutions in ways that get others excited about the power of GIS technology. \n\nSolution Engineers collaborate across Esri and advise customers on their most complex business challenges. Leveraging problem-solving and critical listening skills, they demonstrate the value of GIS finding unique patterns, trends, and understanding. Each day poses new challenges and new discoveries with ArcGIS. At Esri, your ideas and curiosity are celebrated, and a growth mindset isn’t just encouraged – it’s the standard. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical leader of Esri technology as well as a subject matter expert of spatial data science. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. Share knowledge and coach new team members on best practices. \n\n Solve problems . Proactively craft and propose solutions that clarify how GIS brings business value to our customers by addressing the critical challenges they face. Define and deliver complex strategies that align Esri technology with our largest customers’ business needs. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide configuration guidance and best practices. Present at large conferences and executive engagements. \n\nRequirements \n\n5+ years of experience with Esri technology creating maps, performing spatial analysis, and configuring web applications \n\n3+ years of experience in the sciences community \n\nBroad knowledge of ArcGIS from an IT context (such as hardware, storage, security, networking, web services, virtualization, cloud computing) \n\nDemonstrated experience in technical consulting and conceptual solution design \n\nUnderstanding of sales and business development processes \n\nAbility to troubleshoot client issues...",
       "matchScore": 51,
       "matchTier": "good",
       "matchReasons": [
         "Esri / ArcGIS Stack (+31)",
-        "Esri Direct Opening (+9)",
+        "E2E Admin Workflows (+3)",
+        "Geospatial Title (+11)",
         "Esri Direct Ecosystem (+8)"
       ]
     },
     {
-      "id": "him_1859161464",
+      "id": "him_1308285626",
+      "title": "PostgreSQL DBA/Developer",
+      "company": "CGH Technologies",
+      "companyLogo": "https://cdn-images.himalayas.app/95tjjiguoxncuh90ri7pzwqa7n4f",
+      "location": "Remote (United States)",
+      "url": "https://himalayas.app/companies/cgh-technologies/jobs/postgresql-dba-developer?utm_source=api",
+      "sourceId": "himalayas",
+      "sourceName": "Himalayas Remote",
+      "postedAt": "2026-12-12T15:24:08Z",
+      "workType": "full_time",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": false,
+      "isEsriStack": false,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "USD 130000 - 145000",
+      "tags": [
+        "PostGIS / Spatial SQL"
+      ],
+      "excerpt": "CGH Technologies , Inc. (CGH) is a business solutions firm, specializing in Data Management, Software Engineering, and Business Intelligence solutions. Located within the Washington corridor, CGH has worked successfully with...",
+      "description": "CGH Technologies , Inc. (CGH) is a business solutions firm, specializing in Data Management, Software Engineering, and Business Intelligence solutions. Located within the Washington corridor, CGH has worked successfully with Government, Commercial and International sectors, providing management consulting, software development and facilities/infrastructure design, maintenance and program management support of large, complex operational environments and facilities security maintenance. CGH has an exciting opportunity for a PostgreSQL DBA/Developer to join the CGH Team. \nPurpose: \nWe are seeking a skilled and motivated PostgreSQL Database Administrator / Developer to join our team supporting a federal government customer. This mid-level role sits at the intersection of database operations and application development, requiring a candidate who is equally comfortable writing advanced SQL, building robust procedural logic, supporting production systems, and working with spatial data using PostGIS. The ideal candidate brings enthusiasm for database technology, takes initiative, and continuously strives to improve performance, reliability, and data quality. \nResponsibilities: \n\nMaintain PostgreSQL instances across development, staging, and production environments. \n\nMonitor database health, disk usage, query performance, and resource utilization; take corrective action proactively in consultation with senior database personnel. \n\nMaintain replication, high-availability, and failover solutions. \n\nDevelop complex SQL queries, including CTEs, window functions, and analytical SQL to support application and reporting requirements. \n\nCreate and maintain stored procedures, functions, triggers, and views using PL/pgSQL and other procedural languages. \n\nCollaborate with application developers to optimize ORM-generated queries and define effective data models. \n\nParticipate in code reviews for database-facing application code and database schema changes. \n\nAnalyze and resolve performance issues using EXPLAIN/EXPLAIN ANALYZE, pg_stat_* views, and profiling tools. \n\nDesign and implement indexing strategies, including B-Tree, GiST, GIN, BRIN, partial, and composite indexes. \n\nTune PostgreSQL configuration parameters related to memory, parallelism, vacuuming, and checkpoints to optimize workload performance. \n\nIdentify and resolve locking, bloat, and vacuum-related issues, including autovacuum tuning. \n\nDesign and implement spatial schemas, geometry/geography types, and spatial indexes using PostGIS. \n\nDevelop spatial queries for proximity searches, buffering, intersection,...",
+      "matchScore": 50,
+      "matchTier": "good",
+      "matchReasons": [
+        "Geospatial / GIS Stack (+20)",
+        "E2E Admin Workflows (+6)",
+        "3+ Yr Experience Match (+4)",
+        "Remote (Region-Specific) (+13)",
+        "Fresh (<7d) (+4)"
+      ]
+    },
+    {
+      "id": "him_2146725188",
+      "title": "Spatial Data Analyst",
+      "company": "Handshake",
+      "companyLogo": "https://cdn-images.himalayas.app/y7ugzapt2gqkmrk8n4guxkhood6k",
+      "location": "Remote (United States)",
+      "url": "https://himalayas.app/companies/handshake/jobs/spatial-data-analyst?utm_source=api",
+      "sourceId": "himalayas",
+      "sourceName": "Himalayas Remote",
+      "postedAt": "2026-12-05T10:36:09Z",
+      "workType": "contract",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": false,
+      "isEsriStack": false,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "QGIS / Open Source"
+      ],
+      "excerpt": "Overview Handshake is looking for skilled QGIS users to support AI research through flexible, hourly contract work. This is not a traditional job. You'll draw on your hands-on experience with geographic information systems,...",
+      "description": "Overview \n Handshake is looking for skilled QGIS users to support AI research through flexible, hourly contract work. This is not a traditional job. You'll draw on your hands-on experience with geographic information systems, spatial data analysis, or environmental mapping to evaluate AI-generated content and provide feedback that helps AI better understand GIS tasks and spatial data workflows. \nThis is an ongoing, project-based opportunity you can take on alongside anything else you have going on. \nDetails \n\nThe position is remote and asynchronous - work independently from wherever you are. \n\nFlexible hours and the ability to work remotely, with no minimum commitment to hours. \n\nProject work includes and is not limited to developing domain-specific prompts and evaluating LLM responses. \n\nLearn new skills while contributing to the changing world of AI across various disciplines. \n\nPlacement into a project will be dependent on project availability. \n \nQualifications \n\nMust have at least 1+ year of work experience using one or more of the following tools: \n\nQGIS \n\nAnd other related technical tools \n\nCapacity to work asynchronously with AI research teams. \n \nF-1 students who are eligible for CPT or OPT may be eligible for projects on Handshake AI. Work with your Designated School Official to determine your eligibility. If your school requires a CPT course, Handshake AI may not meet your school’s requirements. STEM OPT is not supported. See our Help Center article for more information on what types of work authorizations are supported on Handshake AI. \nOriginally posted on Himalayas",
+      "matchScore": 50,
+      "matchTier": "good",
+      "matchReasons": [
+        "Geospatial / GIS Stack (+20)",
+        "Geospatial Title (+11)",
+        "Remote (Region-Specific) (+13)",
+        "Contract / Part-Time (+6)"
+      ]
+    },
+    {
+      "id": "him_508621220",
       "title": "Remote Sensing Operations Technician/Specialist",
       "company": "GHGSAT",
       "companyLogo": "https://cdn-images.himalayas.app/o8yh4zwmcmvvh11lcwgjbbf8k2oa",
@@ -7244,7 +6396,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_471769545",
+      "id": "him_1995984151",
       "title": "RQ00118 - Programmer/Analyst (IT/GIS) - Level 2",
       "company": "Source Code Staffing",
       "companyLogo": "",
@@ -7274,7 +6426,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1382713949",
+      "id": "him_1594550695",
       "title": "Data Governance & Metadata Scientist",
       "company": "SOSi",
       "companyLogo": "",
@@ -7305,7 +6457,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1703766444",
+      "id": "him_2115918300",
       "title": "Senior Java & Algorithms Software Engineer",
       "company": "Searoutes",
       "companyLogo": "https://cdn-images.himalayas.app/ena3aal4fn7i7p9z1n6hi387prlf",
@@ -7339,7 +6491,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1362817429",
+      "id": "him_1042580912",
       "title": "Senior Full Stack Software Engineer",
       "company": "Quartermaster",
       "companyLogo": "https://cdn-images.himalayas.app/l6is4yyj6q07uduydhqnejnr2htl",
@@ -7373,15 +6525,645 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_2013272736",
-      "title": "Backend Software Engineer - Python/Postgres [Remote / Global]",
-      "company": "Enveritas",
-      "companyLogo": "https://cdn-images.himalayas.app/i0o0csda27ewucy2la20mnon5stn",
+      "id": "esri_5251010007",
+      "title": "Technical Consultant - Utilities",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Charlotte, NC - Arboretum / Denver, CO - Louisville / Redlands, CA / St. Louis, MO - Westport",
+      "url": "https://www.esri.com/careers/5251010007?gh_jid=5251010007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview In this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new...",
+      "description": "Overview \n\nIn this position, you will work closely with clients to establish solutions to make them successful, broaden the effect of GIS technology to their business, and help shape the evolution of the platform by identifying new implementation patterns. You will provide solutions and thought leadership while promoting the use of Esri technology to enable customer success and support its development and growth into new domains by working closely with industry experts throughout the company. \n\nThis team supports our Utilities clients. You will be part of a talented cross-functional team of dynamic and passionate consultants and project managers to deliver solutions that enable our customers to make a difference in communities around the world. You will be part of a delivery team that implements critical technologies that improve quality, reliability and accessibility to data and geospatial capabilities. \n\nThe Professional Services division is the consulting and implementation arm of Esri. We break ground in new markets, push the technology envelope and ultimately deliver transformational solutions to high profile clients worldwide. The Professional Services organization is comprised of nearly 1,000 talented business and technical professionals who strive every day to help our users be successful.&nbsp; \n\nEsri has a relocation assistance program for the Charlotte, NC - Arboretum area. \n\n Responsibilities \n\nBe a thought leader . Advise customers regarding innovative solutions using Esri technology and content to help them make better decisions. Recommend relevant strategies, architectures, and solutions and work with customers to prepare implementation and migration strategies. \n\n Understand our customers and know their business.  Understand how Esri’s technology can help businesses be more successful. Be familiar with key business processes in commercial organizations, including retail, banking and financial services, insurance, and manufacturing. \n\n Enable our customers to be successful. Work closely with customers to identify, design, and certify key GIS workflows for the ArcGIS platform. Provide configuration guidance and best practices to customers and understand how Esri’s technology enables the customer’s stated vision. Collaborate with customer IT organizations to align their technical objectives and business goals with Esri’s technology platform. \n\n Develop and grow business.  Provide business development support toward technology and implementation patterns with new and existing customers. \n\n Collaborate with Esri’s practice managers and marketi...",
+      "matchScore": 49,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5217496007",
+      "title": "Sr. Business Intelligence Analyst - Sensitive Data Management",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5217496007?gh_jid=5217496007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview This role is intended for a senior Business Intelligence Analyst who can operate across business process discovery, requirements engineering, data analysis, and migration validation. The analyst will work directly with...",
+      "description": "Overview \n\nThis role is intended for a senior Business Intelligence Analyst who can operate across business process discovery, requirements engineering, data analysis, and migration validation. The analyst will work directly with Finance and HR subject matter experts to understand current-state data warehouse usage, document the future-state needs for Fabric, and help engineering teams convert business requirements into actionable technical specifications. The role involves sensitive Human Resources and Finance data, the BA should be comfortable documenting restricted data elements, role-based access needs, data quality expectations, and validation evidence while maintaining appropriate confidentiality and auditability. \n\nBe part of a dynamic collaborative environment and join the team at our stunning campus in Redlands, CA, where your analytical skills will help drive strategic business decisions. \n\n Responsibilities \n\nPartner with Finance, HR, and technical stakeholders to gather, analyze, and document business, functional, non-functional, reporting, and security requirements \n\nFacilitate workshops to understand current-state processes, reporting needs, data warehouse usage, pain points, controls, and business objectives \n\nTranslate business requirements into implementation-ready specifications, including source-to-target mappings, transformation rules, business logic, exception handling, and acceptance criteria \n\nCreate and maintain project documentation, including process flows, data dictionaries, data models, requirements traceability matrices, report mockups, and decision logs \n\nCollaborate with data engineers and subject matter experts to define business rules, resolve requirements gaps, validate assumptions, and support development planning \n\nDesign and coordinate validation activities for migrated data products, including tables, dimensions, facts, semantic models, and reports using reconciliation, testing, and defect tracking methodologies \n\nEstablish and maintain data quality, validation, parity reporting, and operational monitoring solutions using Power BI or similar analytics tools \n\nDocument and support governance, security, and compliance requirements, including data classifications, PII, compensation-related data, role-based access controls, row-level security, data masking, retention, lineage, and audit requirements \n\nLead user acceptance testing (UAT) activities, including test planning, script development, readiness assessments, sign-off processes, and post-migration validation support \n\nServe as the primary liaison between business an...",
+      "matchScore": 49,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5221998007",
+      "title": "Sr. Business Systems Analyst - Digital Platforms",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5221998007?gh_jid=5221998007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Join a high-performing team delivering enterprise digital and marketing platforms that enable scalable, data-driven customer experiences across Esri. This role focuses on analyzing business processes, defining...",
+      "description": "Overview \n\nJoin a high-performing team delivering enterprise digital and marketing platforms that enable scalable, data-driven customer experiences across Esri. This role focuses on analyzing business processes, defining requirements, and delivering solutions across Content Management Solutions (CMS), web applications, data and reporting platforms, enterprise integrations, and marketing technologies.\nYou are energized by solving complex system challenges, improving operational efficiency, and translating business needs into effective digital solutions. By understanding how work happens across the organization, you will help design smarter processes, enhance platform capabilities, and drive measurable business outcomes. \n\n Responsibilities \n\nLead requirements discovery and analysis efforts through stakeholder interviews, workshops, process reviews, workflow analysis, and other business and systems analysis techniques. \n\nAnalyze complex business processes, digital platforms, and technical requirements to identify opportunities for process optimization, automation, and improved customer experiences. \n\nTranslate business objectives into detailed functional, technical, integration, and data requirements that support scalable enterprise solutions. \n\nPartner with business stakeholders, product owners, architects, developers, and platform administrators to design and deliver digital solutions across content management systems, web applications, enterprise platforms, and marketing technologies. \n\nDevelop and maintain business and technical documentation including process models, workflow diagrams, business requirements, functional specifications, user stories, acceptance criteria, data mappings, API specifications, and system integration documentation. \n\nSupport the enhancement and optimization of enterprise content management systems (CMS), digital experience platforms, and customer-facing web applications. \n\nCollaborate with engineering teams to support system integrations, testing activities, production releases, and post-deployment support throughout the software development lifecycle. \n\nFacilitate backlog refinement, prioritization, roadmap planning, and Agile delivery activities while balancing business objectives, technical feasibility, and platform considerations. \n\nSupport privacy, compliance, data governance, and consent management initiatives, including integrations with enterprise governance platforms and regulatory requirements. \n\nEvaluate emerging technologies, AI-enabled solutions, and digital platform capabilities to identify opportunities that im...",
+      "matchScore": 49,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5218958007",
+      "title": "Business Analyst",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5218958007?gh_jid=5218958007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Web & Field Apps",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As a Business Analyst in our Enterprise Business Intelligence team, you will engage with leadership throughout the organization to understand business challenges and information needs, assess data availability and...",
+      "description": "Overview \n\nAs a Business Analyst in our Enterprise Business Intelligence team, you will engage with leadership throughout the organization to understand business challenges and information needs, assess data availability and quality, design data visuals, and implement endorsed information products. \n\nJoin our busy collaborative team fully onsite at our beautiful campus in Redlands, CA. \n\n Responsibilities \n\nElicit requirements using a variety of techniques including interviews, workshops, surveys, and analysis of existing processes, documentation, and information products \n\nProduce project artifacts including requirements documentation, use cases, business process modeling through workflows, data models, permissions models, RACI matrices, and data visuals \n\nUse creativity and analytical skills to evaluate information gathered from multiple sources, reconciling conflicts and distilling high-level information into detailed requirements \n\nCollaborate with team members and colleagues to analyze information, define and prioritize requirements, evaluate potential solutions, provide recommendations to stakeholders, and deliver meaningful information products \n\nWork closely with the enterprise data management team to ensure data requirements can be met within acceptable response times and reliability \n\nProduce dashboards and reports using Power BI and regularly review for new features and functionality \n\nRequirements \n\n2+ years of direct work experience in a business analyst capacity supporting business intelligence \n\nExceptional communication, presentation, and organizational skills; ability to adapt communication style and message based on audience (peers, stakeholder, executives) and subject matter \n\nExcellent interpersonal skills including diplomacy, negotiating, reasoning, problem solving, and influence \n\nStrong analytical skills, including a thorough understanding of how to interpret business needs \n\nStrong facilitation skills to gain requirements from various personalities across the organization \n\nAbility to set priorities, plan, and independently execute tasks in a structured manner while working in a fast-paced environment \n\nAbility to develop strong interdepartmental and cross-functional working relationships \n\nDetail oriented and flexible&nbsp; \n\nVisa sponsorship is not available for this posting. Applicants must be authorized to work for any employer in the US \n\nBachelor’s degree in business, mathematics, or related field \n\nRecommended Qualifications \n\nPrior experience designing and building information products supporting Human Resources or Operati...",
+      "matchScore": 49,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "E2E Admin Workflows (+3)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5147177007",
+      "title": "GIS Industry Solutions Specialist - Infrastructure",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Denver, CO - Louisville / Charlotte, NC - Ballantyne / Vienna, Virginia, United States / Redlands, CA / Philadelphia, PA",
+      "url": "https://www.esri.com/careers/5147177007?gh_jid=5147177007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "BIM / GIS",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Leverage your industry experience and subject matter expertise across a diverse range of Infrastructure industries to identify, craft, and deliver industry content and execute campaigns that support targeted goals and...",
+      "description": "Overview \n\nLeverage your industry experience and subject matter expertise across a diverse range of Infrastructure industries to identify, craft, and deliver industry content and execute campaigns that support targeted goals and objectives. As an Infrastructure industry specialist, you will research and report on trends, technological requirements, market needs, and other factors that affect the infrastructure organizations and collaborate with key internal stakeholders to help define, execute, and measure the infrastructure go-to-market industry plan. This role requires a diverse set of subject matter expertise across many industries with real applied knowledge and experience working with GIS, Reality Mapping, Digital Twins and other cross industry domains (Electric, Gas, Telecom, AEC, Water, Rail). \n\n Responsibilities \n\nCreate, manage, and execute campaign tactics and related internal communications to meet Industry campaign success goals, including \n\nConferences, trade shows, seminars, webinars, and workshops \n\nCollateral including blogs, white papers, brochures, and articles \n\nWeb and social media \n\nPress media and advertising \n\nAlign and collaborate with multiple Esri teams including marketing, sales, product development, international distributors, training, and partner teams to successfully deliver campaigns and qualified leads \n\nWork with Industry Managers and Marketing Specialists to track campaign progress at every step and proactively work with internal and external customers to steer activities in the right direction \n\nSupport a regular cadence of content (such as webinars, customer success stories, eBooks, social media, blogs, and more) that drives awareness, demand, and community \n\nDraw upon industry knowledge, research, writing, and collaboration skills \n\nResearch, evaluate, and lead efforts on strategic industry positioning specific to the higher level Infrastructure industries; gain validation by internal and external experts \n\nCollaborate across business development and professional services teams for identification of industry-specific solutions requirements and the development of industry offers \n\nDevelop and maintain a strong user community through printed material, on- line forums, and user groups \n\nDevelop deep GIS domain expertise and be responsible for providing product demonstrations and industry expertise to support press and analyst briefings, partner engagements, and customer meetings \n\nRequirements \n\n5+ years of experience working in Infrastructure-related industries \n\nKnowledge of GIS and GIS applications within the infrast...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5259880007",
+      "title": "GIS Account Manager – Utilities, Telecom, Rail",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Denver, CO - Louisville / Charlotte, NC - Ballantyne",
+      "url": "https://www.esri.com/careers/5259880007?gh_jid=5259880007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview We invite you to bring your experience and passion for Infrastructure coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Infrastructure account team. We’re looking for an...",
+      "description": "Overview \n\nWe invite you to bring your experience and passion for Infrastructure coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Infrastructure account team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps new and existing electric, gas, telecom, or rail customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission and vision. \n\nAt Esri, we are committed to our users and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for organizations. Maintain a healthy pipeline of business growth opportunities for new and existing customers. Leverage social media and other avenues to build your professional network. Participate in trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers for an organization. Understand customer budgeting and acquisition processes. Use solution selling skills to understand the needs and business challenges of customers. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to Infrastructure. Consistently conduct research and pursue professional development to anticipate customer needs. \n\n Deliver results. Successfully execute the account management and sales processes for all opportunities. Use whiteboard sessions and other techniques to support visual storytelling and propose solutions that best meet the need of the customer. \n\n Collaborate with others. Leverage your domain knowledge when working with teams across Esri to define and execute account strategies. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n1+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience creating partnerships, and establishing yourself as a trusted advisor with customers \n\nUnderstanding of account planning and opportunity strategy creation \n\nDemonstrated knowledge of GIS and new technology trends and the ability to translate this into solutions for customers \n\nAble...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5052636007",
+      "title": "GIS Industry Solutions Specialist - Architecture, Engineering, and Construction (AEC)",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Philadelphia, PA / Charlotte, NC - Arboretum / Redlands, CA / Vienna, Virginia, United States / Denver, CO - Louisville",
+      "url": "https://www.esri.com/careers/5052636007?gh_jid=5052636007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "BIM / GIS",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As the AEC Industry Solutions Specialist, you will bring first-hand experience from the construction, engineering, and project delivery sectors to help shape and share Esri’s vision for how GIS transforms the way the...",
+      "description": "Overview \n\nAs the AEC Industry Solutions Specialist, you will bring first-hand experience from the construction, engineering, and project delivery sectors to help shape and share Esri’s vision for how GIS transforms the way the built world is designed, constructed, and operated. This role emphasizes the construction lifecycle from planning and design through preconstruction, field execution, and operations and focuses on how location intelligence, digital twins, and integrated data environments enable safer, more efficient, and more predictable projects. \n\nYou’ll collaborate with Esri’s AEC Industry Manager and cross-functional teams (marketing, sales, product, professional services, and partners) to build awareness, foster engagement, and drive adoption of Esri technology across the global construction ecosystem. This includes creating compelling thought leadership, supporting industry events, and engaging directly with contractors, engineers, architects, and owners to showcase how GIS connects the jobsite to the office and the project to the planet. \n\n Responsibilities \n\nPartner with the AEC Industry Manager and cross-functional teams to drive Esri’s construction-focused industry strategy, connecting field workflows with design, asset management, and operations \n\nDevelop and publish construction-centered content including webinars, case studies, white papers, and social media that demonstrates the impact of GIS in areas such as project coordination, scheduling, site logistics, field data capture, safety, and sustainability \n\nCollaborate with contractors, engineers, and technology partners to capture and communicate customer success stories that highlight measurable outcomes like reduced rework, better cost control, or improved situational awareness \n\nSupport Esri’s presence at construction and infrastructure events (such as AU, CONEXPO, AGC IT Forum, IMGIS, and ESRI UC), organizing sessions, presentations, and networking opportunities that elevate GIS in AEC \n\nBuild and nurture the AEC community through online platforms, partner collaboration, and user groups focused on construction innovation \n\nProvide insights on construction market trends, competitive technologies, and emerging digital delivery standards (such as ISO 19650, ASCE 38/75, openBIM, digital twins) \n\nContribute to go-to-market and marketing campaigns that align with Esri’s AEC growth goals and showcase tangible ROI for construction professionals \n\nServe as an internal advocate for the construction industry, helping Esri teams better understand jobsite realities, project delivery challenge...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5039094007",
+      "title": "GIS Industry Solutions Specialist - Rail",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Philadelphia, PA / Redlands, CA / Charlotte, NC - Arboretum / Denver, CO - Louisville / Vienna, Virginia, United States",
+      "url": "https://www.esri.com/careers/5039094007?gh_jid=5039094007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Web & Field Apps",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Leverage your transportation industry experience to inform, educate, and inspire Esri users and prospects in the Rail Industry. Identify, craft, and execute marketing campaigns that support targeted goals and objectives....",
+      "description": "Overview \n\nLeverage your transportation industry experience to inform, educate, and inspire Esri users and prospects in the Rail Industry. Identify, craft, and execute marketing campaigns that support targeted goals and objectives. As an industry specialist, you will research and report on financial, technological, and other factors that affect the Rail market and collaborate with key internal stakeholders to help define, execute, and measure the Rail Industry marketing plan. \n\n Responsibilities \n\nAssist Industry Managers in engaging with marketing, sales, products, professional services, international distributors, education, and partner teams to deliver campaign tactics successfully \n\nSupport a regular cadence of content (such as webinars, customer success stories, eBooks, social media, blogs, and more) that drives awareness, demand, and community \n\nDraw upon industry knowledge, research, writing, and collaboration skills \n\nPrepare for, manage logistics and personally engage in rail industry-related conferences, tradeshows, seminars, webinars, and user group meetings \n\nContribute to the growth of the Rail Industry community on social media and the Esri Community \n\nWork collaboratively with marketing staff to create, manage, and execute campaign tactics, including effective internal communications, to meet team goals \n\nTrack campaign progress and proactively work with internal and external customers to move activities forward \n\nPrepare content using rail industry knowledge, research, and relationships, including presentations, StoryMaps, eBooks, blogs/articles, technical papers, web, social media, press, and advertising \n\nResearch, evaluate, and assist efforts on strategic industry positioning and gain validation by internal and external experts \n\nDevelop deep GIS domain expertise and be responsible for providing industry expertise to support internal requests, partner engagements, and customer meetings \n\nRequirements \n\n5+ years of experience in a transportation discipline focused on the Rail market \n\nKnowledge of GIS and its application within the Rail Industry \n\nExcellent communication skills to include written, verbal, and presentation \n\nHighly organized, self-motivated, and have a strong ability to multi-task activities with shifting priorities \n\nQuick learner with a positive attitude \n\nStrong decision-making, problem-resolution, and creative thinking skills \n\nTeam player with strong interpersonal skills \n\nAbility and willingness to travel \n\nBachelor's degree in planning, GIS, geography, or public/business administration \n\nRecommended Qualifications...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5052664007",
+      "title": "GIS Industry Solutions Specialist - Electric & Gas Utilities",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Denver, CO - Louisville / Vienna, Virginia, United States / Philadelphia, PA / Charlotte, NC - Arboretum / Redlands, CA",
+      "url": "https://www.esri.com/careers/5052664007?gh_jid=5052664007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Web & Field Apps",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Leverage your Electric/Gas Energy Utility industry experience to inform, educate, and inspire Esri users and prospects in the Energy Utility Industry. Identify, craft, and execute marketing campaigns that support...",
+      "description": "Overview \n\nLeverage your Electric/Gas Energy Utility industry experience to inform, educate, and inspire Esri users and prospects in the Energy Utility Industry. Identify, craft, and execute marketing campaigns that support targeted goals and objectives. As an industry specialist, you will research and report on financial, technological, and other factors that affect the Energy Utility market and collaborate with key internal stakeholders to help define, execute, and measure the Energy Utility marketing plan. \n\n Responsibilities \n\nAssist Industry Managers in engaging with marketing, sales, products, professional services, international distributors, education, and partner teams to deliver campaign tactics successfully \n\nSupport a regular cadence of content (such as webinars, customer success stories, eBooks, social media, blogs, and more) that drives awareness, demand, and community \n\nDraw upon industry knowledge, research, writing, and collaboration skills \n\nPrepare for, manage logistics and personally engage in events such as conferences, tradeshows, seminars, webinars, and user group meetings \n\nContribute to the growth of the Energy Utility community on social media and the Esri Community \n\nWork collaboratively with marketing staff to create, manage, and execute campaign tactics, including effective internal communications, to meet team goals \n\nTrack campaign progress and proactively work with internal and external customers to move activities forward \n\nPrepare content using industry knowledge, research, and relationships, including presentations, StoryMaps, eBooks, blogs/articles, technical papers, web, social media, press, and advertising \n\nResearch, evaluate, and assist efforts on strategic industry positioning and gain validation by internal and external experts \n\nDevelop deep GIS domain expertise and be responsible for providing industry expertise to support internal requests, partner engagements, and customer meetings \n\nRequirements \n\n5+ years of experience working in the Energy Utility industry \n\nKnowledge of GIS and its application within the Energy Utility domain \n\nExcellent communication skills to include written, verbal, and presentation \n\nHighly organized, strongly self-motivated, and have the ability to multi-task activities with shifting priorities \n\nQuick learner with a positive attitude \n\nStrong decision-making, problem-resolution, and creative thinking skills \n\nTeam player with strong interpersonal skills \n\nAbility and willingness to travel \n\nBachelor's degree in engineering, GIS, geography, or related field \n\nRecommended Qualificatio...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5259891007",
+      "title": "Sr. GIS Account Manager – Utilities, Telecom, Rail",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Philadelphia, PA / Charlotte, NC - Ballantyne / Denver, CO - Louisville / Redlands, CA / Remote Eligible, US / United States",
+      "url": "https://www.esri.com/careers/5259891007?gh_jid=5259891007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview We invite you to bring your experience and passion for the infrastructure industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Infrastructure account team. We’re...",
+      "description": "Overview \n\nWe invite you to bring your experience and passion for the infrastructure industry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Infrastructure account team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps our new and existing electric, gas, telecom, and rail customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for large, complex organizations. Create new opportunities within high-level accounts and deepen relationships. Participate in and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate advanced industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers within organizations and gain access to executive, enterprise-level decision makers. Understand complex customer budgeting and acquisition processes. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to the infrastructure industry. Consistently conduct research and pursue professional development to ensure competitive knowledge. Use your innovative whiteboarding and presentation skills to support visual storytelling. \n\n Deliver results. Proactively execute the account management and sales processes for all opportunities in order to meet revenue goals. Continually evaluate work in terms of its contribution to meeting customer needs. \n\n Collaborate with others. Lead account strategies by consistently collaborating with teams across Esri and Esri business partners. Actively share knowledge and support/mentor team members. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n5+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience managing the sales cycle, creating partnerships, and establishing yourself as a trusted advisor with large customers \n\nPossess financial and business acumen to build compelling account growth strategies \n\nAdva...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5029318007",
+      "title": "Sr. UX Researcher - ArcGIS Apps",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA / Portland, OR",
+      "url": "https://www.esri.com/careers/5029318007?gh_jid=5029318007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Join Esri as a Senior UX Researcher – ArcGIS Apps, where you’ll focus primarily on ArcGIS Business Analyst and ArcGIS Instant Apps while supporting research across a broader suite of ArcGIS applications. In this role,...",
+      "description": "Overview \n\nJoin Esri as a Senior UX Researcher – ArcGIS Apps, where you’ll focus primarily on ArcGIS Business Analyst and ArcGIS Instant Apps while supporting research across a broader suite of ArcGIS applications. In this role, you’ll collaborate with designers, product managers, software engineers, and domain experts to conduct impactful foundational and directional research across a variety of SaaS applications. You’ll partner with multiple product teams to carry out agile research in a fast-paced environment, supporting projects in active development as well as research that informs strategic product decision-making. Your work will directly influence how professionals around the world use critical ArcGIS applications to tackle complex geographical challenges.  \n\n Responsibilities \n\nLead exploratory and evaluative research across the development lifecycle to guide product direction and decision-making on ArcGIS Apps, including identifying user problems & research opportunities to exploring new audiences & testing product iterations \n\nAlign research with agile development processes, ensuring user insights are proactively represented in standups, sprint planning, retrospectives, GitHub issues, and release cycles \n\nBuild strong relationships and manage research projects across multiple product teams, acting as a trusted partner and embedding deeply in cross-functional workflows \n\nPartner with product and design leadership to prioritize research needs, develop plans, and deliver actionable insights tailored to designers, engineers, and product managers \n\nSynthesize findings from multiple data sources into clear problem statements, actionable recommendations, and proposed next steps that reflect product priorities \n\nChampion inclusive research practices, ensuring participants, data, and recommendations reflect the diversity of our users, their environments, and use cases \n\nContribute to research operations that improve rigor, efficiency, and scalability including mentoring team members & helping maintain a diverse participant pool \n\nServe as a trusted subject matter expert for designers and cross-functional partners working across the ArcGIS suite \n\nRequirements \n\n5+ years of experience leading user experience research on complex enterprise software \n\nExpertise in qualitative, quantitative, and mixed-method research methodologies (including usability testing) across remote and in-person formats \n\nExpert-level knowledge of design patterns and common usability challenges for enterprise software or data-focused applications \n\nDemonstrated experience conductin...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5259754007",
+      "title": "Sr. GIS Partner Manager - Utilities, Telecom, Rail",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Denver, CO - Louisville / Redlands, CA / Charlotte, NC - Ballantyne",
+      "url": "https://www.esri.com/careers/5259754007?gh_jid=5259754007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Our senior partner managers build and strengthen relationships with systems integrators and business partners to collaboratively sell and promote the adoption of Esri’s technology. We invite you to use your experience...",
+      "description": "Overview \n\nOur senior partner managers build and strengthen relationships with systems integrators and business partners to collaboratively sell and promote the adoption of Esri’s technology. We invite you to use your experience and passion to increase revenue, drive Esri’s presence in utilities, telecom, and rail, and identify key partner solutions. You will work closely with internal teams across the organization and Esri’s distributor network to help partners take full advantage of our technology and market presence. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nCollaborate with others. Work with Esri account managers, business development, and industry marketing leads to develop sales and marketing plans for partners. Assist, support, and drive business partners in closely aligning their development, marketing, and sales plans with Esri’s strategic goals and objectives. Actively share knowledge and support and mentor team members within your team.&nbsp; \n\n Drive opportunities. Actively seek sales and sales development opportunities with existing partners and systems integrators. Help align the needs of Esri sales teams with partners’ offerings and capabilities to drive new or further existing sales goals. Leverage CRM to manage opportunities and drive the buying process. \n\n Drive results. Identify and engage with new and existing key and major growth partners in the Esri Partner Network Program. Engage select partners in crafting and executing go to market plans. Assist business partners in defining/refining/renewing/reviewing Esri-based solutions and offerings. \n\n Be a strategic leader. Help drive Esri’s Partner Network business goals and procedures internally and externally. Be a balanced advocate in support of both the Partner and Esri’s strategic and tactical goals, at scale. Attend key events to present on behalf of Esri and work to recruit new business partners. \n\nRequirements \n\n5+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience working in and supporting utilities, telecom, or rail \n\nExperience managing the sales cycle, creating partnerships, and establishing yourself as a trusted advisor \n\nDomestic and International experience with a business partner network and systems integrators \n\nExpert visual storyteller and negotiator across all levels of an organization \n\nAdvanced experience creating and managi...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5259868007",
+      "title": "GIS Account Manager - Commercial Agriculture",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Denver, CO - Louisville / San Antonio, TX",
+      "url": "https://www.esri.com/careers/5259868007?gh_jid=5259868007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview We invite you to bring your experience and passion for Commercial Agriculture and Natural Resources coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Commercial...",
+      "description": "Overview \n\nWe invite you to bring your experience and passion for Commercial Agriculture and Natural Resources coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Commercial Agriculture account team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps new and existing Agriculture customers across retail, cooperatives, insurance/finance, and specialty crops optimize and expand adoption of Esri technology, identify new areas of growth, and share expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for organizations. Maintain a healthy pipeline of business growth opportunities for new and existing customers. Leverage social media and other avenues to build your professional network. Participate and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers for an organization. Understand customer budgeting and acquisition processes. Use solution selling skills to understand the needs and business challenges of customers. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to Agriculture and Natural Resource industry. Consistently conduct research and pursue professional development to anticipate customer needs and trends that may impact them. \n\n Deliver results. Successfully execute the account management and sales processes for all opportunities. Use whiteboard sessions and other techniques to support visual storytelling and propose solutions that best meet the need of the customer. \n\n Collaborate with your team. Leverage your domain knowledge when working with teams across Esri to define and execute account strategies. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n2+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience creating partnerships and establishing yourself as a trusted advisor with customers \n\nUnderstanding of account management, account p...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5024821007",
+      "title": "Sr. Product Manager – ArcGIS Online",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5024821007?gh_jid=5024821007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS Pro / AGOL",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Organizations use ArcGIS Online to publish, share, and collaborate with maps, apps, data, and services at scale - and they expect reliability and performance. As a Senior Product Manager on the ArcGIS Online team, you...",
+      "description": "Overview \n\nOrganizations use ArcGIS Online to publish, share, and collaborate with maps, apps, data, and services at scale - and they expect reliability and performance. As a Senior Product Manager on the ArcGIS Online team, you will help us scale by strengthening the governance, process, and coordination that align us with stakeholders, connected to customers and colleagues, and able to deliver enhancements and new features end to end. \n\nYour focus is to build operating mechanisms that turn market signals, customer insights, and ideas into clear, collaborative decisions that are documented and executed. By making opportunity framing, prioritization, and communication more consistent, you will help the team move faster, improve roadmap confidence, and ensure the customer voice is represented. \n\nThis role is based in Redlands and is a hands-on individual contributor position. You will partner closely with product development leads, engineering, program management, marketing, sales, support, and other stakeholders to drive clarity in ambiguous areas and keep initiatives aligned on scope and intent. \n\n Responsibilities \n\nCollectively, the following responsibilities focus on improving idea intake and decision clarity, coordinating cross‑cutting requirements, representing consistent customer priorities, turning usage data into decision‑ready insight, and aligning PM, development, and marketing teams as ArcGIS Online continues to scale. \n\nOwn idea intake and backlog governance (triage, evaluation, prioritization, and clear decisions/ownership) \n\nImprove decision quality by clarifying problems, success criteria, dependencies, and tradeoffs before delivery \n\nCoordinate cross-team requirements and priorities, aligning PM, engineering, and go-to-market partners on scope and sequencing \n\nProvide regular, decision-ready updates on adoption, trends, risks, and cross-team impacts to keep stakeholders aligned \n\nEstablish scalable operating rhythms and lightweight templates that improve intake, planning, and consistent decision documentation \n\nRepresent customer themes in cross-feature planning and ensure they are reflected in priorities and roadmaps \n\nUse analytics and telemetry to identify key patterns, gaps, and opportunities, and share insights to guide product decisions \n\nRequirements \n\n5+ years in product, program, or technical project management for software products \n\nExperience building and running product operating rhythms (intake/triage, backlog governance, prioritization, planning cadences, decision documentation) \n\nProven ability to align cross-functional p...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5033522007",
+      "title": "GIS Industry Solutions Manager - Conservation, Natural Resources & Environmental Management",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5033522007?gh_jid=5033522007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Leverage your experience in the conservation, natural resources, and environmental disciplines in both the government and nonprofits market segments to identify, craft, and execute marketing campaigns that support...",
+      "description": "Overview \n\nLeverage your experience in the conservation, natural resources, and environmental disciplines in both the government and nonprofits market segments to identify, craft, and execute marketing campaigns that support targeted goals and objectives. Develop and oversee the execution of global go-to-market strategies to drive growth in new and existing markets in the environmental and natural resources domain, and specifically the disciplines of environment, conservation, and natural resources management. Your objective is to drive awareness and demand in target markets by positioning Esri GIS technology as uniquely suited to address existing and emerging industry challenges and opportunities. You will collaborate closely with teams in business development, corporate marketing, professional services, solutions, and software development&nbsp;to align industry trends with Esri technology&nbsp;for&nbsp;current and future demand. \n\n Responsibilities \n\nIdentify emerging trends and workflows in the conservation, natural resource management, and environmental disciplines that Esri technology can support market development \n\nAssist in identifying trends in the market that Esri can leverage to gain market share and revenue \n\nDevelop and execute market plan; provide metrics for success by monitoring results and making necessary adjustments in a timely manner \n\nPresent a public face of Esri through blogs, social media, and presentations \n\nEstablish and maintain relationships with trade associations, user groups, and industry thought leaders that further Esri’s mission \n\nEstablish ongoing communication with business development teams so execution of plan can be coordinated with sales activities \n\nWork to develop an ecosystem of business partners that can amplify the Esri footprint in the environment, conservation, and natural resources markets \n\nCreate, manage, and execute campaign tactics and related internal communications to meet integrated campaign success goals \n\nRepresent and manage Esri’s presence at industry-related conferences, trade shows, seminars, and other events domestically and internationally \n\nAlign and collaborate with multiple Esri teams including marketing, sales, product development, international distributors, training, and partner teams to successfully deliver campaigns and qualified leads \n\nCollaborate across business development and professional services teams for identification of industry-specific solutions requirements and the development of industry offers \n\nDevelop and maintain a strong user community through printed material, on-l...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5259873007",
+      "title": "GIS Account Manager – Commercial Forestry",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "San Antonio, TX / Denver, CO - Louisville",
+      "url": "https://www.esri.com/careers/5259873007?gh_jid=5259873007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview We invite you to bring your experience and passion for Commercial Forestry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Commercial Forestry account team. We’re...",
+      "description": "Overview \n\nWe invite you to bring your experience and passion for Commercial Forestry coupled with an understanding of applying geospatial technology to become an integral part of Esri’s Commercial Forestry account team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps new and existing Commercial Forestry customers optimize and expand adoption of Esri technology, identify new areas of growth, and share expertise that helps deliver on their mission. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships. Prospect, develop, and implement location strategies for organizations. Maintain a healthy pipeline of business growth opportunities for new and existing customers. Leverage social media and other avenues to build your professional network. Participate and present at trade shows, workshops, and seminars. \n\n Understand our customers. Demonstrate industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers for an organization. Understand customer budgeting and acquisition processes. Use solution selling skills to understand the needs and business challenges of customers. \n\n Learn and grow. Clearly articulate the strength and value of Esri technology as it relates to the Commercial Forestry industry. Consistently conduct research and pursue professional development to anticipate customer needs and trends that may impact them. \n\n Deliver results. Successfully execute the account management and sales processes for all opportunities. Use whiteboard sessions and other techniques to support visual storytelling and propose solutions that best meet the need of the customer. \n\n Collaborate with your team. Leverage your domain knowledge when working with teams across Esri to define and execute account strategies. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n2+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience creating partnerships, and establishing yourself as a trusted advisor with customers \n\nUnderstanding of account management, account planning and opportunity strategy creation \n\nDemonstrated knowledge of Commercial Forestry and ne...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5266068007",
+      "title": "GIS Industry Solutions Specialist - National Mapping and Charting",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5266068007?gh_jid=5266068007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Leverage your National Mapping and Charting industry experience to identify, craft, and execute marketing campaigns that support targeted goals and objectives. As an Industry Specialist, you will research and report on...",
+      "description": "Overview \n\nLeverage your National Mapping and Charting industry experience to identify, craft, and execute marketing campaigns that support targeted goals and objectives. As an Industry Specialist, you will research and report on financial, technological, and other factors that affect the National Mapping and Charting markets and collaborate with key internal stakeholders to help define, execute, and measure national mapping, maritime and aviation charting marketing plans. \n\n Responsibilities \n\nCreate, manage, and execute campaign tactics and related internal communications to meet integrated campaign success goals, including\n\nConferences, trade shows, seminars, webinars, and workshops \n\nCollateral including blogs, white papers, brochures, and articles \n\nWeb and social media \n\nPress media and advertising \n\nAlign and collaborate with multiple Esri teams including marketing, sales, product development, international distributors, training, and partner teams to successfully deliver campaigns and qualified leads \n\nWork with Industry Managers and Marketing Specialists to track campaign progress at every step and proactively work with internal and external customers to steer activities in the right direction \n\nResearch, evaluate, and lead efforts on strategic industry positioning specific to the National Mapping and Charting industry, gain validation by internal and external experts \n\nCollaborate across business development and professional services teams for identification of industry-specific solutions requirements and the development of industry offers \n\nDevelop and maintain a strong National Mapping and Charting user community through printed material, on-line forums, and user groups \n\nDevelop deep GIS domain expertise and be responsible for providing product demonstrations and industry expertise to support press and analyst briefings, partner engagements, and customer meetings \n\nRequirements \n\n5+ years of experience working in the National Mapping and Charting industry \n\nKnowledge of GIS and its application within the National Mapping and Charting domains \n\nExcellent communication skills to include written, verbal, and presentation \n\nHighly organized, strongly self-motivated, and have the ability to multi-task activities with shifting priorities \n\nQuick learner with a positive attitude \n\nStrong decision-making, problem resolution, and creative thinking skills \n\nTeam player with strong interpersonal skills \n\nAbility and willingness to travel internationally \n\nBachelor's degree in marketing, GIS, geography, or related field \n\nRecommended Qualifications \n\nFa...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5259876007",
+      "title": "GIS Account Manager",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Charlotte, NC - Ballantyne / Denver, CO - Louisville / San Antonio, TX",
+      "url": "https://www.esri.com/careers/5259876007?gh_jid=5259876007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview We invite you to bring your experience and passion for various industries coupled with an understanding of applying geospatial technology to become an integral part of Esri’s account team. We’re looking for an individual...",
+      "description": "Overview \n\nWe invite you to bring your experience and passion for various industries coupled with an understanding of applying geospatial technology to become an integral part of Esri’s account team. We’re looking for an individual who is customer oriented and a collaborative team player who enjoys identifying and implementing strategies that will radically improve the challenges organizations face. You’ll work closely with a team that helps new and existing customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission and vision. \n\nAt Esri, we are committed to our users and their success. It is a place for you to do your best work and partner with our customers amid a supportive culture that encourages creativity, collaboration, and passion. \n\n Responsibilities \n\nBuild relationships.&nbsp; Prospect, develop, and implement location strategies for organizations. Maintain a healthy pipeline of business growth opportunities for new and existing customers. Leverage social media and other avenues to build your professional network. Participate in trade shows, workshops, and seminars. \n\n Understand our customers.&nbsp; Demonstrate industry knowledge and its relevance to the application of GIS. Identify key stakeholders and business drivers for an organization. Understand customer budgeting and acquisition processes. Use solution selling skills to understand the needs and business challenges of customers. \n\n Learn and grow.&nbsp; Clearly articulate the strength and value of Esri technology as it relates to the industry. Consistently conduct research and pursue professional development to anticipate customer needs. \n\n Deliver results.&nbsp; Successfully execute the account management and sales processes for all opportunities. Use whiteboard sessions and other techniques to support visual storytelling and propose solutions that best meet the need of the customer. \n\n Collaborate with&nbsp;others. Leverage your domain knowledge when working with teams across Esri to define and execute account strategies. Be motivated and resourceful and take initiative to resolve issues. \n\nRequirements \n\n1+ years of enterprise sales and/or relevant consulting or program management experience \n\nExperience creating partnerships, and establishing yourself as a trusted advisor with customers \n\nUnderstanding of account planning and opportunity strategy creation \n\nDemonstrated knowledge of various industries and new technology trends and the ability to translate this into solutions for customers \n\nAble t...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5258886007",
+      "title": "Lead GIS Solution Engineer - Defense",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Vienna, Virginia, United States / Denver, CO - Louisville",
+      "url": "https://www.esri.com/careers/5258886007?gh_jid=5258886007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Esri is seeking a lead GIS Solution Engineer to serve as a technical leader and trusted advisor to Defense and Intelligence organizations. You will bring deep ArcGIS expertise, mission knowledge, and sound judgment to...",
+      "description": "Overview \n\nEsri is seeking a lead GIS Solution Engineer to serve as a technical leader and trusted advisor to Defense and Intelligence organizations. You will bring deep ArcGIS expertise, mission knowledge, and sound judgment to complex customer challenges involving multiple stakeholders, technologies, and operational priorities. They inspire customers supporting mission-critical work pushing GIS to new heights. Not only do they create innovative solutions, they talk about solutions in ways that get others excited about the power of GIS technology. \n\nYou will connect ArcGIS capabilities to missions such as GEOINT, ISR, command and control, situational awareness, planning, readiness, logistics, and enterprise decision-making. Your work will span hands-on technical discussions, enterprise architecture decisions, mission-focused demonstrations, and strategic conversations with senior leaders. \n\nAt Esri, your ideas and curiosity are celebrated, and a growth mindset isn’t just encouraged – it’s the standard. \n\nResponsibilities \n\nBuild relationships. Present, demonstrate, and support selling Esri software and solutions as part of the account team. Gain access to technical enterprise-level decision makers and lead technical meetings that drive revenue. \n\n Be an expert. Be a technical&nbsp;leader of Esri technology as well as a subject matter expert Defense and Intelligence. Demonstrate your advanced understanding of sales strategies and initiatives to develop complex solutions for Esri’s most strategic customers. Support and mentor team members in challenging and complex customer engagements. Influence and inspire internal product direction across Esri. \n\n Solve problems . Proactively craft&nbsp;and propose solutions that clarify how GIS brings business value to&nbsp;our customers by addressing the critical challenges they face. Define and deliver&nbsp;complex strategies that align Esri technology with our largest customers’&nbsp;business needs. Understand an organization’s business structure, associated workflows, third party business systems, and integration points. \n\n Tell our story. Design presentations for technical and non-technical audiences within Esri’s largest customers. Provide&nbsp;configuration guidance and best practices. Present at large conferences and trade shows. \n\nRequirements \n\n8+ years of experience with Esri technology using creating maps,&nbsp;performing spatial analysis, and configuring web applications \n\n5+ years of experience in Defense, the Intelligence Community, GEOINT, National Security, or closely related mission environments \n\nAd...",
+      "matchScore": 48,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Geospatial Title (+11)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "arb_remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-434664",
+      "title": "selbstständiger Handelsvertreter (m/w/d) Vertrieb landwirtschaftliche Software",
+      "company": "Wimex-Gruppe",
+      "companyLogo": "",
+      "location": "Remote (Homeoffice)",
+      "url": "https://www.arbeitnow.com/jobs/companies/wimex-gruppe/remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-434664",
+      "sourceId": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "postedAt": "2026-12-12T18:31:20Z",
+      "workType": "freelance",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": false,
+      "isEsriStack": false,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [],
+      "excerpt": "Die geo-konzept GmbH (ein Partnerunternehmen der Wimex Group) steht bereits seit 1992 für zuverlässige und robuste Sensorik, GPS- und GIS-Technologien für die Agrar- und Forstwirtschaft sowie die Steinindustrie. Das Unternehmen...",
+      "description": "Die geo-konzept GmbH (ein Partnerunternehmen der Wimex Group) steht bereits seit 1992 für zuverlässige und robuste Sensorik, GPS- und GIS-Technologien für die Agrar- und Forstwirtschaft sowie die Steinindustrie. Das Unternehmen zählt zu den Marktführern im Bereich der präzisen Landwirtschaft. Dabei stehen besonders Lenk-, Sensor-, Drohnen- und digitale Managementsysteme im Vordergrund. Unser Ziel ist es, dem Kunden durch Komponenten, Sensorik, Automation und auch durch die Integration von Autonomie/Robotik die Arbeit zu erleichtern und umfassende Komplettlösungen an die Hand zu geben. Hierbei stehen der praktische Nutzen sowie die Betreuung im Vordergrund. Dies wird mit Fachwissen und Erfahrung - auch über die Grenzen der eigenen Produkte hinaus - umgesetzt. \n Mit cropster bringt geo-konzept nun eine eigene Produktwelt aus Hard- und Software auf den Markt, die miteinander verknüpft ist – und gleichzeitig offen für andere Systeme bleibt. \n \n Werde Teil der deutschlandweiten Bewegung, die Landwirtschaft smarter, effizienter und nachhaltiger macht – und gestalte dabei dein eigenes, flexibles Business. \n \n Deine Aufgaben: \n\n Als selbstständiger Handelsvertreter begleitest du landwirtschaftliche Betriebe in die digitale Zukunft \n\n Du unterstützt Landwirte bei der Einführung modernster Hard- und Software herstellerunabhängig \n\n Du findest passgenaue Lösungen für digitale Herausforderungen \n\n Als Tester der cropster-Lösungen bringst du deine praktischen Erfahrungen aktiv ein \n \n Dein Profil: \n\n Ob Junglandwirt, Servicetechniker oder Student- Du liebst Landwirtschaft und Technik \n\n Du interessierst dich für zukunftsweisende, moderne Software sowie deren Anwendung und möchtest andere dafür begeistern \n\n Eine Berufsausbildung oder Studium im landwirtschaftlichen/technischen Bereich sind zu deinem Vorteil \n \n Deine Vorteile: \n\n Du bestimmst Zeit, Umfang und Tempo deiner Tätigkeit, haupt- oder nebenberuflich \n\n Du gestaltest dein Angebot für deine Kunden völlig selbstständig \n\n Auf jeden deiner cropster Abschlüsse erhältst du 25 % Provision \n\n Wir stellen dir Infomaterial, Lernvideos und das geo-konzept Kundennetzwerk zur Verfügung \n\n Das erfahrene Service-Team steht dir und deinen Landwirten persönlich zur Seite, beantwortet Fragen und bietet technische Hilfe \n \n Du bist interessiert an einem flexiblen Zusatzverdienst in der digitalen Landwirtschaft? \n Dann bewirb dich über den Bewerben Button, per E-Mail an: oder ruf uns an unter: 0151 / 543 723 71. \n Weitere Informationen findest du hier: https://geo-konzept.de/lp-cropster-farmcoach/ \nFind Jobs in Germany on Arbe...",
+      "matchScore": 47,
+      "matchTier": "good",
+      "matchReasons": [
+        "Geospatial / GIS Stack (+20)",
+        "E2E Admin Workflows (+3)",
+        "Remote (Region-Specific) (+13)",
+        "Freelance Gig (+7)",
+        "Fresh (<7d) (+4)"
+      ]
+    },
+    {
+      "id": "him_1648695158",
+      "title": "Exploration - Remote Sensing Lead",
+      "company": "Barrick Gold Corporation",
+      "companyLogo": "https://cdn-images.himalayas.app/vuqd34cepqm4an7f5usss15f94zz",
       "location": "Remote (United States)",
-      "url": "https://himalayas.app/companies/enveritas/jobs/backend-software-engineer-python-postgres-remote-global-3750809995?utm_source=api",
+      "url": "https://himalayas.app/companies/barrick-gold-corporation/jobs/exploration-remote-sensing-lead-3540807386?utm_source=api",
       "sourceId": "himalayas",
       "sourceName": "Himalayas Remote",
-      "postedAt": "2026-12-05T08:10:56Z",
+      "postedAt": "2026-12-05T16:52:08Z",
       "workType": "full_time",
       "remoteScope": "regional",
       "regionCategory": "remote_regional",
@@ -7389,26 +7171,22 @@ window.__PRELOADED_JOBS__ = {
       "isEsriStack": false,
       "isArcGISEnterprise": false,
       "isMiddleEast": false,
-      "salary": "USD 135000 - 155000",
+      "salary": "",
       "tags": [
-        "ArcPy / Python",
-        "Kubernetes / Cloud",
-        "PostGIS / Spatial SQL",
         "Imagery / Remote Sensing"
       ],
-      "excerpt": "Do you want to work for a mission-driven non-profit, writing software that will contribute to helping the livelihoods of millions of coffee farmers around the world? Enveritas is a 501(c)(3) non-profit and Y Combinator-backed...",
-      "description": "Do you want to work for a mission-driven non-profit, writing software that will contribute to helping the livelihoods of millions of coffee farmers around the world? Enveritas is a 501(c)(3) non-profit and Y Combinator-backed startup looking to hire for our Engineering & Data Group. We are looking for a backend software engineer with a focus on python and PostgreSQL to join our EUDR engineering team on a remote/global, full-time basis. You can learn more about this job and our group at \nWe're a small team and every hire makes a large impact, so we're careful and thorough when it comes to hiring, but we are actively considering candidates and moving them through the process as quickly as we can. \nAbout Our Engineering & Data Group \nWe are a quirky, talented, and humble group of about thirty people with diverse backgrounds, ranging from journalism to academia to international industry. We’re represented across the gender spectrum, with 36% of our Engineering and Data Group identifying as women and/or nonbinary. Several of us are parents, with more expecting. \nOur group builds software to collect, analyze, and report data about coffee farmers’ conditions and practices. This large-scale data-collection effort requires many moving parts to work together, and we use technology to support that effort at every step of the process — from identifying coffee farms in satellite imagery, to coordinating survey edits across country teams, to detecting data anomalies in real-time that can be investigated while teams are still in the field. A core part of our work is in data aggregation and report generation, with insights ultimately being shared with roasters and other stakeholders on how to assist in improving the social, economic, and environmental conditions of smallholder farmers. \nOur backend systems use Python and PostgreSQL/PostGIS, running in containerized services on AWS. We use GitHub and CI/CD, and Terraform for newer services. \nWhat You’ll Be Doing \nThis role is part of our EUDR engineering team. Your work will focus on the backend systems that ingest customer-submitted farm lists, validate and transform those inputs, and run them against our deforestation detection model and geospatial datasets. \nYour responsibilities will include: \n\nBackend feature development and maintenance. Implement improvements to our EUDR backend services, refine geospatial workflows, and strengthen data checks and error handling. \n\nInvestigative problem-solving . When something doesn’t look right to our Support team, you will help trace through data, assumptions, and system behavio...",
-      "matchScore": 49,
+      "excerpt": "Position Description: Would you like to have a career with a collaborative, diverse, and dynamic mining company? We have an exciting opportunity for you! Our vision is to be the world’s most valued gold mining business by...",
+      "description": "Position Description: \nWould you like to have a career with a collaborative, diverse, and dynamic mining company? We have an exciting opportunity for you! \nOur vision is to be the world’s most valued gold mining business by finding, developing, and operating the best assets with the best people. Our Exploration division is growing, and we are looking for a Remote Sensing Lead to join our team! The Remote Sensing Lead is responsible for designing, implementing, and advancing the use of satellite, airborne, and handheld hyperspectral data with geospatial information to support the discovery and evaluation of gold and copper deposits. This role provides technical leadership in acquisition, processing, interpretation, and integration of remote sensing datasets to identify prospective targets, reduce exploration risk, and enhance decision-making across exploration programs. Working closely with geology, geochemistry, geophysics, and field teams, the Remote Sensing Lead ensures that remote sensing insights are translated into actionable exploration decisions and strategies that accelerate target generation, optimize field campaigns, and support sustainable, cost-effective mineral exploration. \nAt Barrick, our vision is to be the world’s most valued gold mining business by finding, developing, and operating the best assets with the best people. We are committed to a safe work environment sending every person home safe and healthy every day and leaving a sustainable legacy on our host communities. \nResponsibilities: \n\nLead the strategy, selection, and application of remote sensing/hyperspectral technologies to support gold and copper exploration programs across the North American Region with a focus on gold and copper opportunities. \n\nAcquire, process, and interpret multispectral, hyperspectral, radar (SAR), LiDAR, and DEM datasets for geological, structural, alteration/mineralization, till and regolith mapping. \n\nDevelop and implement workflows for alteration mineral mapping (e.g., white mica, phyllosilicates, iron oxides, clays, carbonates, sulfates, etc.). \n\nProvide technical support in the interpretation of products derived from remote sensing and handheld tools for the evaluation of drilling targets. \n\nProvide technical leadership in GIS and spatial data management, ensuring data quality, consistency, and effective visualization for exploration teams and management. \n\nSupport regional and district-scale prospectivity analyses to identify new opportunities and prioritize exploration portfolios. \n\nAssist in fieldwork to validate hypotheses generated by predic...",
+      "matchScore": 47,
       "matchTier": "good",
       "matchReasons": [
         "Geospatial / GIS Stack (+20)",
-        "E2E Admin Workflows (+9)",
-        "Remote (Region-Specific) (+13)",
-        "Fresh (<7d) (+4)"
+        "Geospatial Title (+11)",
+        "Remote (Region-Specific) (+13)"
       ]
     },
     {
-      "id": "him_610992686",
+      "id": "him_2049308257",
       "title": "Barrick Exploration - Remote Sensing Lead",
       "company": "Barrick Gold Corporation",
       "companyLogo": "https://cdn-images.himalayas.app/vuqd34cepqm4an7f5usss15f94zz",
@@ -7439,7 +7217,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1467390844",
+      "id": "him_2010363319",
       "title": "Environmental Justice Geographic Information Systems (GIS) Specialist (EJE6)",
       "company": "ProSidian Consulting, LLC",
       "companyLogo": "https://cdn-images.himalayas.app/0fgsan3hjd35cyrzrdjoru6gz1gn",
@@ -7468,7 +7246,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1317168597",
+      "id": "him_14440557",
       "title": "Principal Engineer, GIS",
       "company": "Niyam IT",
       "companyLogo": "",
@@ -7497,7 +7275,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1594109431",
+      "id": "him_1275925941",
       "title": "Barrick Exploration - Remote Sensing Lead",
       "company": "Nevada Gold Mines",
       "companyLogo": "",
@@ -7528,7 +7306,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_337862925",
+      "id": "him_1523798539",
       "title": "GIS Business Developer",
       "company": "Ethikos",
       "companyLogo": "https://cdn-images.himalayas.app/cqmsyuteitc3d9j00xvdcc87zusm",
@@ -7592,7 +7370,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_857822831",
+      "id": "him_1564303635",
       "title": "Senior Full-Stack Engineer - Internal Platform",
       "company": "Return",
       "companyLogo": "",
@@ -7625,7 +7403,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_991963051",
+      "id": "him_2134753901",
       "title": "Scientific Programmer IV",
       "company": "Axiom Consultants",
       "companyLogo": "https://cdn-images.himalayas.app/wgdvmbhglgape0eloqtw9vtxy3cq",
@@ -7719,36 +7497,6 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "gh_blacksky_8012426002",
-      "title": "Senior Product Manager, Analytics",
-      "company": "BlackSky",
-      "companyLogo": "",
-      "location": "Herndon, VA; Remote",
-      "url": "https://boards.greenhouse.io/blacksky/jobs/8012426002?gh_jid=8012426002",
-      "sourceId": "greenhouse_geo",
-      "sourceName": "BlackSky Careers",
-      "postedAt": "2026-12-03T17:28:05Z",
-      "workType": "full_time",
-      "remoteScope": "anywhere",
-      "regionCategory": "remote_anywhere",
-      "isEsriDirect": false,
-      "isEsriStack": false,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "Imagery / Remote Sensing"
-      ],
-      "excerpt": "Live opening at BlackSky in Herndon, VA; Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
-      "description": "Live opening at BlackSky in Herndon, VA; Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
-      "matchScore": 46,
-      "matchTier": "good",
-      "matchReasons": [
-        "Geospatial / GIS Stack (+20)",
-        "Work From Anywhere (+23)"
-      ]
-    },
-    {
       "id": "gh_blacksky_8857511002",
       "title": "Senior Technical Recruiter",
       "company": "BlackSky",
@@ -7771,6 +7519,36 @@ window.__PRELOADED_JOBS__ = {
       ],
       "excerpt": "Live opening at BlackSky in Herndon, VA or Seattle, WA or Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
       "description": "Live opening at BlackSky in Herndon, VA or Seattle, WA or Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "matchScore": 46,
+      "matchTier": "good",
+      "matchReasons": [
+        "Geospatial / GIS Stack (+20)",
+        "Work From Anywhere (+23)"
+      ]
+    },
+    {
+      "id": "gh_blacksky_8012426002",
+      "title": "Senior Product Manager, Analytics",
+      "company": "BlackSky",
+      "companyLogo": "",
+      "location": "Herndon, VA; Remote",
+      "url": "https://boards.greenhouse.io/blacksky/jobs/8012426002?gh_jid=8012426002",
+      "sourceId": "greenhouse_geo",
+      "sourceName": "BlackSky Careers",
+      "postedAt": "2026-12-03T17:28:05Z",
+      "workType": "full_time",
+      "remoteScope": "anywhere",
+      "regionCategory": "remote_anywhere",
+      "isEsriDirect": false,
+      "isEsriStack": false,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Imagery / Remote Sensing"
+      ],
+      "excerpt": "Live opening at BlackSky in Herndon, VA; Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "description": "Live opening at BlackSky in Herndon, VA; Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
       "matchScore": 46,
       "matchTier": "good",
       "matchReasons": [
@@ -7869,7 +7647,287 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1224995656",
+      "id": "esri_5197121007",
+      "title": "Application Developer - JavaScript",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA / Minneapolis, MN / Olympia, WA / Philadelphia, PA / San Antonio, TX / Denver, CO - Louisville / Charlotte, NC - Ballantyne",
+      "url": "https://www.esri.com/careers/5197121007?gh_jid=5197121007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "ArcGIS JS / Web GIS",
+        "Esri Direct"
+      ],
+      "excerpt": "Overview We are seeking an Application Developer to join Esri’s Geo Experience Center team, where you will contribute to building prototype applications that explore digital cartography, advanced map visualizations, and web-based...",
+      "description": "Overview \n\nWe are seeking an Application Developer to join Esri’s Geo Experience Center team, where you will contribute to building prototype applications that explore digital cartography, advanced map visualizations, and web-based GIS experiences. This role focuses on hands-on application development using JavaScript, TypeScript, ArcGIS Maps SDK for JavaScript, and modern web application frameworks to test ideas, visualize complex spatial data, and support early-stage innovation. \n\nYou will work on thought leadership demonstrations and prototypes that push the boundaries of Esri’s geospatial tools and technology, with an emphasis on applying web-based ArcGIS capabilities in new and creative ways. You would be working within a diverse team creating prototypical applications informed by real-world use cases and customer needs to creatively apply Esri’s geospatial technology. \n\n Responsibilities \n\nDevelop and maintain prototype applications and proofs of concept using JavaScript, TypeScript, and ArcGIS Maps SDK for JavaScript \n\nContribute to the design and implementation of user experiences for web applications, digital cartographic visualizations, and interactive map-based workflows \n\nAssist in prototyping and experimenting with novel web-based maps, scenes, and spatial data visualizations, helping explore how geospatial information can be effectively represented in browser-based contexts \n\nWork with modern web application frameworks such as React, Angular, Svelte, or Vue to build targeted, stand-alone web applications and reusable UI components \n\nCollaborate with core development and SDK teams during release development sprints, providing feedback on APIs, beta capabilities, tools, workflows, documentation, and developer experience \n\nExplore and apply emerging web visualization capabilities, including WebGL and browser-based real-time visualization, to support advanced 2D, 3D, and multidimensional spatial experiences \n\nEvolve coding and development skills by staying current with JavaScript, TypeScript, complementary programming languages, development practices, coding tools, and user interface design techniques \n\nRequirements \n\n2+ years of experience developing web applications using JavaScript; TypeScript experience preferred \n\nExperience with modern web application frameworks such as React, Angular, Vue, Svelte, or similar technologies \n\nExperience with code management systems and CI/CD \n\nFoundational understanding of digital cartography, data visualization, or geospatial application development \n\nAbility to work collaboratively within a multidisciplin...",
+      "matchScore": 46,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5058165007",
+      "title": "Industry Marketing Manager - Infrastructure",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5058165007?gh_jid=5058165007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As an Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the infrastructure market. You...",
+      "description": "Overview \n\nAs an Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the infrastructure market. You will partner with a domain-specific subject matter expert to understand the market trends and audience needs; develop messaging and content; and create campaigns with a diversified marketing channel mix in order to build a long-term marketing strategy for a specific market(s) within the infrastructure industries. \n\nA “day in the life” can consist of creating a wide range of content; executing events and webinars; market research; monitoring industry and technology trends; reporting campaign performance; working with professional associations; and co-marketing with Esri strategic partners. A successful Industry Marketing Manager builds and maintains a strong relationship with their subject matter expert, other internal marketing divisions (such as Events department, in-house designers, various channel teams, data team), sales leads, Esri customers, Esri’s certified software and solution providers, media and publications, and professional associations. \n\n Responsibilities \n\nCampaign Planning & Management: Develop and execute integrated marketing campaigns using a wide range of channels, tactics, and approaches. \n\n Content Creation: Create campaign assets, including messaging, print collateral, and digital content that contribute to overall campaign success. Collaborate with in-house design/creative resources to produce brochures, ebooks, videos, emails, ads, social assets, webpages, blogs, articles, graphics, and more. \n\n Event Management: Contribute to third-party events and Esri-hosted events by creating messaging and content, negotiating and developing engagement opportunities for Esri and our audience; supporting onsite logistics, and establishing forums that help build community.   \n\n Project Management: Deliver campaign assets on time and on budget. Manage multiple deadlines and priorities simultaneously, communicating progress updates regularly to stakeholders and any potential challenges. \n\n Analytics and Reporting: Track campaign performance and engagement at every step through campaign activity reports and analytics. \n\n Leverage Marketing Processes & Technology: Utilize available technologies and processes to manage activities, segment audience data, run email campaigns, run advertising campaigns, build webpages, and publish customer stories. \n\n Customer and Distributor Engagement: Build relationships with Esri custome...",
+      "matchScore": 46,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5266073007",
+      "title": "Sr. Industry Marketing Manager – National Government & Public Safety",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5266073007?gh_jid=5266073007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As a Senior Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the national government...",
+      "description": "Overview \n\nAs a Senior Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the national government and public safety markets. As a senior marketer on the team, you will leverage your advanced/developed/established marketing experience to influence the broader team’s strategy and long-term success. You will partner with a domain-specific subject matter experts to understand the market trends and audience needs; develop messaging and content; and create campaigns with a diversified marketing channel mix in order to build a long-term marketing strategy for activities across the national government and public safety markets. \n\nA “day in the life” can consist of conducting market research; monitoring industry and technology trends; writing and creating a wide range of content; executing events and webinars; reporting campaign performance; interviewing and publishing customer success stories; working with professional associations; and co-marketing with Esri strategic partners. A successful Senior Industry Marketing Manager builds and maintains a strong relationship with their subject matter expert, other internal marketing divisions (such as Events department, in-house designers, various channel teams, data team), sales leads, Esri customers, Esri’s certified software and solution providers, media and publications, and professional associations. \n\n Responsibilities \n\nCampaign Planning & Management:  Develop and execute integrated marketing campaigns using a wide range of channels, tactics, and approaches. \n\n Content Creation:  Create campaign assets, including messaging, print collateral, and digital content that contribute to overall campaign success. Collaborate with in-house design/creative resources to produce brochures, ebooks, videos, emails, ads, social assets, webpages, blogs, articles, graphics, and more. \n\n Event Management:  Contribute to third-party events and Esri-hosted events by creating messaging and content, negotiating and developing engagement opportunities for Esri and our audience; supporting onsite logistics, and establishing forums that help build community.  \n\n Project Management:  Deliver campaign assets on time and on budget. Manage multiple deadlines and priorities simultaneously, communicating progress updates regularly to stakeholders and any potential challenges. \n\n Analytics and Reporting:  Track campaign performance and engagement at every step through campaign activity reports and analytics. \n\n Le...",
+      "matchScore": 46,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5052730007",
+      "title": "Sr. Industry Marketing Manager – State and Local Government",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5052730007?gh_jid=5052730007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As a Senior Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the state and local...",
+      "description": "Overview \n\nAs a Senior Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the state and local government market. As a senior marketer on the team, you will leverage your advanced/developed/established marketing experience to influence the broader team’s strategy and long-term success. You will partner with a domain-specific subject matter expert to understand the market trends and audience needs; develop messaging and content; and create campaigns with a diversified marketing channel mix in order to build a long-term marketing strategy for a specific market(s) within state and local government. \n\nA “day in the life” can consist of conducting market research; monitoring industry and technology trends; writing and creating a wide range of content; executing events and webinars; reporting campaign performance; interviewing and publishing customer success stories; working with professional associations; and co-marketing with Esri strategic partners. A successful Senior Industry Marketing Manager builds and maintains a strong relationship with their subject matter expert, other internal marketing divisions (such as Events department, in-house designers, various channel teams, data team), sales leads, Esri customers, Esri’s certified software and solution providers, media and publications, and professional associations. \n\n Responsibilities \n\nCampaign Planning & Management: Develop and execute integrated marketing campaigns using a wide range of channels, tactics, and approaches. \n\n Content Creation: Create campaign assets, including messaging, print collateral, and digital content that contribute to overall campaign success. Collaborate with in-house design/creative resources to produce brochures, ebooks, videos, emails, ads, social assets, webpages, blogs, articles, graphics, and more. \n\n Event Management: Contribute to third-party events and Esri-hosted events by creating messaging and content, negotiating and developing engagement opportunities for Esri and our audience; supporting onsite logistics, and establishing forums that help build community.   \n\n Project Management: Deliver campaign assets on time and on budget. Manage multiple deadlines and priorities simultaneously, communicating progress updates regularly to stakeholders and any potential challenges. \n\n Analytics and Reporting: Track campaign performance and engagement at every step through campaign activity reports and analytics. \n\n Leverage Marketing Processes & T...",
+      "matchScore": 46,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5267430007",
+      "title": "Sr. Business Development Manager – National Security",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Rotterdam, NL",
+      "url": "https://www.esri.com/careers/5267430007?gh_jid=5267430007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview At Esri, our senior business development managers collaborate with distributors to co-sell and promote the adoption of Esri technology.&nbsp; We invite you to utilize your enterprise sales and multi-channel software...",
+      "description": "Overview \n\nAt Esri, our senior business development managers collaborate with distributors to co-sell and promote the adoption of Esri technology.&nbsp; We invite you to utilize your enterprise sales and multi-channel software business development experience to help leverage geographic technology in ­­­region. You’ll work closely with Esri’s distributor network to help customers optimize and expand adoption of Esri technology, identify new areas of growth, and deliver expertise that helps deliver on their mission and vision.&nbsp; \n\n This position may be based in the United Kingdom (UK) or Rotterdam, Netherlands. \n\n Responsibilities \n\nDrive opportunities. Able to articulate business value with customers and distributors of diverse scope within the region to create opportunities within new lines of business and market segments. Proactively drive value and growth across distributor, customer, and Esri. \n\n Think strategically. Expertly speak, present, and negotiate with executives and key stakeholders. Possess strong global and financial skills and provide input into business and strategic growth plan for the region. Demonstrate expert knowledge of product components, application, and GIS value propositions of Esri technology in region. \n\n Partner with others. Build and nurture long-term partnerships with customers and distributors. Facilitate client and distributor meetings that contribute impactful ideas. Influence those internally and externally through communication of ideas and strategies at all business levels. Actively share knowledge and support/mentor team members. \n\n Drive results. Lead the ‘Executive Review’ with distributors to finalize terms and conditions of an enterprise agreement. Demonstrate the ability to be put into any competitive situation and displace competition through research and advanced industry/country knowledge. ­­­­­­­­­­­­­­­­ \n\nRequirements \n\n5+ years of experience successfully supporting the needs of gathering and designing technical specifications to solve a customer's needs \n\nMust be eligible to obtain and maintain a NATO security clearance, as required by applicable laws and contractual obligations \n\nExperience working in national security, including defense and intelligence or Public Safety \n\nExperience selling enterprise software solutions directly and through a channel \n\nExpert in negotiation and strategic engagements \n\nAdvanced story telling skills and experience presenting at conferences and executive level engagements \n\nAbility to quickly learn new technology and translate it into solutions that address customer ne...",
+      "matchScore": 46,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5058285007",
+      "title": "Industry Marketing Manager - State and Local Government",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5058285007?gh_jid=5058285007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview As an Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the state and local government...",
+      "description": "Overview \n\nAs an Industry Marketing Manager, you will develop, manage, and execute strategic marketing campaigns to increase revenue, develop new markets, block competition, and build community within the state and local government market. You will partner with a domain-specific subject matter expert to understand the market trends and audience needs; develop messaging and content; and create campaigns with a diversified marketing channel mix in order to build a long-term marketing strategy for a specific market(s) within state and local government. \n\nA “day in the life” can consist of conducting market research; monitoring industry and technology trends; writing and creating a wide range of content; executing events and webinars; reporting campaign performance; interviewing and publishing customer success stories; working with professional associations; and co-marketing with Esri strategic partners. A successful Industry Marketing Manager builds and maintains a strong relationship with their subject matter expert, other internal marketing divisions (such as Events department, in-house designers, various channel teams, data team), sales leads, Esri customers, Esri’s certified software and solution providers, media and publications, and professional associations. \n\n Responsibilities \n\nCampaign Planning & Management: Develop and execute integrated marketing campaigns using a wide range of channels, tactics, and approaches. \n\n Content Creation: Create campaign assets, including messaging, print collateral, and digital content that contribute to overall campaign success. Collaborate with in-house design/creative resources to produce brochures, ebooks, videos, emails, ads, social assets, webpages, blogs, articles, graphics, and more. \n\n Event Management: Contribute to third-party events and Esri-hosted events by creating messaging and content, negotiating and developing engagement opportunities for Esri and our audience; supporting onsite logistics, and establishing forums that help build community.   \n\n Project Management: Deliver campaign assets on time and on budget. Manage multiple deadlines and priorities simultaneously, communicating progress updates regularly to stakeholders and any potential challenges. \n\n Analytics and Reporting: Track campaign performance and engagement at every step through campaign activity reports and analytics. \n\n Leverage Marketing Processes & Technology: Utilize available technologies and processes to manage activities, segment audience data, run email campaigns, run advertising campaigns, build webpages, publish customer stor...",
+      "matchScore": 46,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5230667007",
+      "title": "Process Analyst",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5230667007?gh_jid=5230667007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview Launch your career in process improvement by supporting the identification, documentation, and optimization of business processes. As a Process Analyst, you will work closely with experienced team members to map...",
+      "description": "Overview \n\nLaunch your career in process improvement by supporting the identification, documentation, and optimization of business processes. As a Process Analyst, you will work closely with experienced team members to map processes, analyze data, and contribute to continuous improvement initiatives. This entry-level role is designed to build foundational skills in process analysis, stakeholder engagement, and professional communication, providing a pathway for growth within the Process Improvement team.&nbsp; \n\n Responsibilities \n\nCreate and interpret process maps (such as SIPOC, swimlane diagrams) using organizational standards and tools; accurately capture process steps, roles, handoffs, and decision points&nbsp; \n\nParticipate in pain point analysis sessions, capturing and categorizing process inefficiencies and frustrations; apply Lean principles to identify improvement opportunities \n\nAssist in the application of basic root cause analysis techniques (such as 5 Whys) to understand underlying drivers of process issues \n\nContribute to brainstorming sessions for potential solutions, focusing on identifying and articulating clear actions and anticipated benefits \n\nAssist with the collection and analysis of relevant process data (cycle times, volumes, error rates) to support problem definition and solution validation \n\nDraft and organize key process improvement artifacts, such as problem statements, current state analyses, solution outlines, and implementation plans, adhering to organizational templates and quality standards \n\nActively listen to stakeholders, ask clarifying and probing questions, and synthesize diverse perspectives to support effective communication and stakeholder engagement \n\nBegin developing facilitation skills for small group discussions or presenting findings on process segments or quick win proposals \n\nCollaborate proactively with process owners, subject matter experts, and the Process Excellence team to support cross-functional initiatives \n\nDemonstrate adaptability, openness to feedback, and a willingness to learn new tools and concepts rapidly \n\nExhibit professionalism in all interactions, proactively seek opportunities to contribute, manage time effectively, and take ownership of assigned tasks \n\nRequirements \n\n2+ years of full-time work experience&nbsp; \n\nTraining or exposure to Business Process Management (BPM) tools and methodologies; adherence to established standards and procedures \n\nExperience or training in process mapping, modeling, and reengineering, including mapping current and ideal processes and identifying improvem...",
+      "matchScore": 46,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5246103007",
+      "title": "Sales Team Lead – Commercial (Enterprise Accounts)",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Philadelphia, PA / Redlands, CA / Charlotte, NC - Ballantyne",
+      "url": "https://www.esri.com/careers/5246103007?gh_jid=5246103007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview At Esri, our team leads are part of a highly skilled team that promotes and sells the adoption of Esri technology. We invite you to use your coaching and team-building skills as well as your experience with geospatial...",
+      "description": "Overview \n\nAt Esri, our team leads are part of a highly skilled team that promotes and sells the adoption of Esri technology. We invite you to use your coaching and team-building skills as well as your experience with geospatial technology to become an integral part of the commercial enterprise account team. We are looking for an individual who inspires and motivates others and who enjoys implementing strategies that will radically improve the challenges businesses face. You will lead a team that helps new and existing customers optimize and expand adoption of Esri technology, identify new areas of growth, and share expertise that helps deliver on their mission. \n\n Responsibilities \n\nEmpower your team. Manage the sales activities of your team by strategically leading all stages of the enterprise account management process. Mentor your team through active coaching, clear direction, and regular feedback. Cultivate a virtual team to support sales objectives and generate results. \n\n Build relationships. Prospect, develop, and implement location strategies for large, complex organizations. Create and lead opportunities within high-level lines of business. Participate and present at trade shows, workshops, and seminars. \n\n Understand our customers. Use your advanced Hi-Tech, Media & Entertainment, Consumer Goods & Services, Insurance and Financial Services industry knowledge and its relevance to the application of GIS (Geographic Information System) to clearly articulate the strength and value of Esri technology. Identify key stakeholders within organizations and gain access to executive, enterprise-level decision makers. Understand complex customer budgeting and acquisition processes. \n\n Be an expert. Demonstrate expert knowledge of ArcGIS and its value propositions within the infrastructure industry. Consistently conduct research and pursue professional development to ensure competitive knowledge. Expertly plan and prepare negotiations with customers. \n\n Deliver Results. Successfully execute the sales cycle to close new opportunities to meet sector goals. Work creatively to develop solutions that help customers reach their goals and initiatives. Use your innovative whiteboarding and presentation skills to support visual storytelling. \n\nRequirements \n\n8+ years of enterprise sales and/or relevant consulting or program management experience \n\n3+ years of experience mentoring, motivating, and coaching on a team \n\nAble to build compelling account growth strategies \n\nAdvanced knowledge of the Hi-Tech, Media & Entertainment, Consumer Goods & Services, or Insurance...",
+      "matchScore": 46,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "esri_5241512007",
+      "title": "Facility Security Officer",
+      "company": "Esri",
+      "companyLogo": "",
+      "location": "Redlands, CA",
+      "url": "https://www.esri.com/careers/5241512007?gh_jid=5241512007",
+      "sourceId": "esri_greenhouse",
+      "sourceName": "Esri Official",
+      "postedAt": "2026-10-28T21:22:50Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": true,
+      "isEsriStack": true,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [
+        "Esri Direct"
+      ],
+      "excerpt": "Overview In this position, you will play a critical role in conducting security operations at an Esri Regional Office in accordance with 32 CFR Part 117 (NISPOM), Intelligence Community Directives (ICD series), and other...",
+      "description": "Overview \n\nIn this position, you will play a critical role in conducting security operations at an Esri Regional Office in accordance with 32 CFR Part 117 (NISPOM), Intelligence Community Directives (ICD series), and other government contract requirements and regulations. You will provide day-to-day security administration and management, lead self-inspections and Government assessments, help guide employees and ensure compliance with all government and company security regulations. This position reports to the Corporate FSO/CSSO in Redlands, CA and will communicate daily with US government counterparts, Esri management and program personnel, and work closely with other industrial security team members. \n\nAt Esri, we are committed to our customers and their success. It is a place for you to do your best work and partner with our customers and staff amid a supportive culture that encourages creativity, collaboration, and passion.&nbsp; \n\n Responsibilities \n\nAdminister day-to-day security operations of the Industrial Security program with support from Corporate management, supporting a security program that enables the business while complying with Government regulations \n\nSupport both collateral level DoD programs and special access programs for various Government agencies \n\nPossess the confidence to make critical security decisions while working closely with Corporate management to implement security procedures that will prevent unauthorized access to company and government facilities and information \n\nConduct security self-inspections, apply risk mitigation methodologies, support government customer assessments, and implement security measures to meet requirements \n\nDevelop, maintain, and update company policies and procedures according to 32 CFR Part 117 (NISPOM), DD254s, and contract requirements \n\nEnforce security plans, procedures, and instructions \n\nMaintain facility clearance status in NISS and work with DCSA on required program and personnel documentation (KMP, self-inspections, SEAD 3 Reporting, and more) \n\nManage Physical Security of multiple local facilities in compliance with DCSA and ICD 705 requirements\n\nAdminister day-to-day facility administration and management, including Intrusion Detection System (IDS) and Access Control process and procedures, guard service supervision, as well as new construction plans as necessary \n\nMaintain multiple facility certifications and accreditations \n\nWork with Government customers to maintain Co-Use/Joint Use Agreements \n\nAssist with the Personnel Security program and administer security clearance/access...",
+      "matchScore": 46,
+      "matchTier": "good",
+      "matchReasons": [
+        "Esri / ArcGIS Stack (+31)",
+        "Esri Direct Opening (+9)",
+        "Esri Direct Ecosystem (+8)"
+      ]
+    },
+    {
+      "id": "him_781797669",
       "title": "Agribusiness Intern - Geography",
       "company": "S&P Global",
       "companyLogo": "https://cdn-images.himalayas.app/kkmv72kx2xnbftnekna64zf8sbwj",
@@ -7898,7 +7956,41 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1498235574",
+      "id": "him_1173456959",
+      "title": "Backend Software Engineer - Python/Postgres [Remote / Global]",
+      "company": "Enveritas",
+      "companyLogo": "https://cdn-images.himalayas.app/i0o0csda27ewucy2la20mnon5stn",
+      "location": "Remote (United States)",
+      "url": "https://himalayas.app/companies/enveritas/jobs/backend-software-engineer-python-postgres-remote-global-3750809995?utm_source=api",
+      "sourceId": "himalayas",
+      "sourceName": "Himalayas Remote",
+      "postedAt": "2026-12-05T08:10:56Z",
+      "workType": "full_time",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
+      "isEsriDirect": false,
+      "isEsriStack": false,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "USD 135000 - 155000",
+      "tags": [
+        "ArcPy / Python",
+        "Kubernetes / Cloud",
+        "PostGIS / Spatial SQL",
+        "Imagery / Remote Sensing"
+      ],
+      "excerpt": "Do you want to work for a mission-driven non-profit, writing software that will contribute to helping the livelihoods of millions of coffee farmers around the world? Enveritas is a 501(c)(3) non-profit and Y Combinator-backed...",
+      "description": "Do you want to work for a mission-driven non-profit, writing software that will contribute to helping the livelihoods of millions of coffee farmers around the world? Enveritas is a 501(c)(3) non-profit and Y Combinator-backed startup looking to hire for our Engineering & Data Group. We are looking for a backend software engineer with a focus on python and PostgreSQL to join our EUDR engineering team on a remote/global, full-time basis. You can learn more about this job and our group at \nWe're a small team and every hire makes a large impact, so we're careful and thorough when it comes to hiring, but we are actively considering candidates and moving them through the process as quickly as we can. \nAbout Our Engineering & Data Group \nWe are a quirky, talented, and humble group of about thirty people with diverse backgrounds, ranging from journalism to academia to international industry. We’re represented across the gender spectrum, with 36% of our Engineering and Data Group identifying as women and/or nonbinary. Several of us are parents, with more expecting. \nOur group builds software to collect, analyze, and report data about coffee farmers’ conditions and practices. This large-scale data-collection effort requires many moving parts to work together, and we use technology to support that effort at every step of the process — from identifying coffee farms in satellite imagery, to coordinating survey edits across country teams, to detecting data anomalies in real-time that can be investigated while teams are still in the field. A core part of our work is in data aggregation and report generation, with insights ultimately being shared with roasters and other stakeholders on how to assist in improving the social, economic, and environmental conditions of smallholder farmers. \nOur backend systems use Python and PostgreSQL/PostGIS, running in containerized services on AWS. We use GitHub and CI/CD, and Terraform for newer services. \nWhat You’ll Be Doing \nThis role is part of our EUDR engineering team. Your work will focus on the backend systems that ingest customer-submitted farm lists, validate and transform those inputs, and run them against our deforestation detection model and geospatial datasets. \nYour responsibilities will include: \n\nBackend feature development and maintenance. Implement improvements to our EUDR backend services, refine geospatial workflows, and strengthen data checks and error handling. \n\nInvestigative problem-solving . When something doesn’t look right to our Support team, you will help trace through data, assumptions, and system behavio...",
+      "matchScore": 45,
+      "matchTier": "good",
+      "matchReasons": [
+        "Geospatial / GIS Stack (+20)",
+        "E2E Admin Workflows (+9)",
+        "Remote (Region-Specific) (+13)"
+      ]
+    },
+    {
+      "id": "him_1483792543",
       "title": "Systemadministrator (m/w/d) / DevOps Engineer für Linux- und Kubernetes-basierte",
       "company": "Biz Factory GmbH",
       "companyLogo": "https://cdn-images.himalayas.app/ggdmxahuqm23cqkohwtfka2rhdk5",
@@ -7932,7 +8024,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1545319347",
+      "id": "him_1587458001",
       "title": "Data Engineer",
       "company": "Urban SDK",
       "companyLogo": "",
@@ -7965,7 +8057,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_543576622",
+      "id": "him_1066355349",
       "title": "Full Stack Software Engineer",
       "company": "Quartermaster",
       "companyLogo": "https://cdn-images.himalayas.app/l6is4yyj6q07uduydhqnejnr2htl",
@@ -7998,7 +8090,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1145166290",
+      "id": "him_694941929",
       "title": "Clean Transportation Intern - Remote, US",
       "company": "Energy Solutions",
       "companyLogo": "https://cdn-images.himalayas.app/9qwt773vs353fy60q74v1u1m0h4z",
@@ -8029,7 +8121,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_400571248",
+      "id": "him_697706660",
       "title": "Open-Source Investigator - Eyes on Russia - Contractor",
       "company": "Centre for Information Resilience",
       "companyLogo": "https://cdn-images.himalayas.app/6qu4n68qeq14lveq71ncukdosrrp",
@@ -8061,15 +8153,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "gh_planetlabs_7555019",
+      "id": "gh_planetlabs_7593419",
       "title": "Software Engineer, Platform Operations (Kubernetes)",
       "company": "Planet Labs",
       "companyLogo": "",
-      "location": "United States, Remote / Canada, Remote",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7555019",
+      "location": "Canada, Remote / United States, Remote",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7593419",
       "sourceId": "greenhouse_geo",
       "sourceName": "Planet Labs Careers",
-      "postedAt": "2026-12-07T23:03:01Z",
+      "postedAt": "2026-12-07T23:04:16Z",
       "workType": "full_time",
       "remoteScope": "regional",
       "regionCategory": "remote_regional",
@@ -8082,8 +8174,8 @@ window.__PRELOADED_JOBS__ = {
         "Kubernetes / Cloud",
         "Imagery / Remote Sensing"
       ],
-      "excerpt": "Live opening at Planet Labs in United States, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
-      "description": "Live opening at Planet Labs in United States, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "excerpt": "Live opening at Planet Labs in Canada, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "description": "Live opening at Planet Labs in Canada, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
       "matchScore": 43,
       "matchTier": "good",
       "matchReasons": [
@@ -8130,7 +8222,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_633013359",
+      "id": "him_1939158843",
       "title": "PostgreSQL Database Engineer, Senior",
       "company": "EverWatch",
       "companyLogo": "https://cdn-images.himalayas.app/rypdxf9o80ugayw1z3h5s19elnec",
@@ -8161,7 +8253,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1145747201",
+      "id": "him_1643385578",
       "title": "Full Stack TypeScript Developer",
       "company": "Crewfare",
       "companyLogo": "https://cdn-images.himalayas.app/lyihtdgm5chwrp5jiejh1mk8xoqw",
@@ -8225,7 +8317,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_771398839",
+      "id": "him_923817170",
       "title": "Senior Permitting Italy Expert",
       "company": "ATA Renovables",
       "companyLogo": "https://cdn-images.himalayas.app/5o95qob16m5hd4fif84s53hcfith",
@@ -8380,15 +8472,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "gh_planetlabs_8223348",
+      "id": "gh_planetlabs_8226246",
       "title": "Senior Infrastructure Solutions Engineer",
       "company": "Planet Labs",
       "companyLogo": "",
-      "location": "Germany, Remote / Netherlands, Remote / Slovenia, Remote",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8223348",
+      "location": "Netherlands, Remote / Slovenia, Remote / Germany, Remote",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8226246",
       "sourceId": "greenhouse_geo",
       "sourceName": "Planet Labs Careers",
-      "postedAt": "2026-12-08T12:35:54Z",
+      "postedAt": "2026-12-08T12:36:14Z",
       "workType": "full_time",
       "remoteScope": "regional",
       "regionCategory": "remote_regional",
@@ -8400,8 +8492,8 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Imagery / Remote Sensing"
       ],
-      "excerpt": "Live opening at Planet Labs in Germany, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
-      "description": "Live opening at Planet Labs in Germany, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "excerpt": "Live opening at Planet Labs in Netherlands, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "description": "Live opening at Planet Labs in Netherlands, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
       "matchScore": 40,
       "matchTier": "related",
       "matchReasons": [
@@ -8471,15 +8563,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "esri_5313631007",
+      "id": "esri_5313632007",
       "title": "Contractor Program Security Officer (CPSO) – TS/SCI",
       "company": "Esri",
       "companyLogo": "",
-      "location": "St. Louis, MO - Globe / Vienna, Virginia, United States / Redlands, CA",
-      "url": "https://www.esri.com/careers/5313631007?gh_jid=5313631007",
+      "location": "Vienna, Virginia, United States / St. Louis, MO - Globe / Redlands, CA",
+      "url": "https://www.esri.com/careers/5313632007?gh_jid=5313632007",
       "sourceId": "esri_greenhouse",
       "sourceName": "Esri Official",
-      "postedAt": "2026-12-01T21:34:10Z",
+      "postedAt": "2026-12-01T21:34:45Z",
       "workType": "contract",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -8504,7 +8596,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_2554183",
+      "id": "him_848867163",
       "title": "Consultor de sistemas BESS y FV",
       "company": "3E",
       "companyLogo": "https://cdn-images.himalayas.app/ek94p754ta5iliuj77orvqide11i",
@@ -8538,7 +8630,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1024449723",
+      "id": "him_1206836116",
       "title": "Data Insight & Innovation Analyst",
       "company": "Tracsis",
       "companyLogo": "https://cdn-images.himalayas.app/sbcvn4968hiemwf5t4skh0j9ssc6",
@@ -8904,38 +8996,6 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "arb_full-stack-software-engineer-map-route-london-112039",
-      "title": "Full Stack Software Engineer - Map & Route",
-      "company": "Wayve",
-      "companyLogo": "",
-      "location": "London, United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/full-stack-software-engineer-map-route-london-112039",
-      "sourceId": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "postedAt": "2026-12-11T18:40:14Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": false,
-      "isEsriStack": false,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [
-        "ArcPy / Python",
-        "Kubernetes / Cloud"
-      ],
-      "excerpt": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this....",
-      "description": "Before the detail, here's the challenge you'd help us solve. \n \nWe build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that. \n \nHere’s what this particular role covers. \n  \n 🛠️ About our Map & Route Team \nOur Map & Route team sits within Wayve’s Automotive Platforms division in Vehicle Software Engineering, and builds the geospatial foundations behind our AI driver. Working with global-scale data, the team turns road-network and navigation data into reliable products used across Wayve, building geospatial services and data products to support company operations. We work with our model development, experimentation, and evaluation platforms to build an AI driver that uses maps and navigation data like an expert human driver by using map information to enhance training and evaluation of performance. We are a full-stack team owning mapping end to end, getting to touch work that is infrastructure, data engineering, data science, backend and frontend. \n  \n 🧠 Your day-to-day \n\nBuild full-stack applications and services, using Python for backend development and TypeScript for front-end work. \n\nCollaborate with internal teams to understand requirements and build solutions with global geospatial data. \n\nDesign and build APIs, backend services and user-facing applications that support route planning and other team use cases. \n\nSet up the infrastructure needed to deploy and run services; monitor, support and improve them in production, including on Azure and Kubernetes. \n\nIntegrate with external APIs and take ownership of services from initial design through to delivery and operation. \n\nBuild and improve data pipelines, including pipelines that enrich fleet data with mapping and road-network information. Prior data pipeline or geospatial experience is not required. \n  \n 🧩 What you’ll be working on \n\nFull-stack applications and services that help teams understand where we’ve driven and plan where to drive next. \n\nGlobal-scale geospatial enrichment pipelines that tell us where we’ve driven and what the road network looks like. \n\nSystems that support the use of map and navigation information in training, simulation and operations. \n\nNew services you’ll take from idea to production and lead end to end. \n  \n 🙌 You should apply if \n\nYou are a strong, hands-on engineer who writes high-quality production Python and delivers at pace. \n\nYou have full-stack engineering experience and understand how to build and conn...",
-      "matchScore": 36,
-      "matchTier": "related",
-      "matchReasons": [
-        "Geospatial / GIS Stack (+20)",
-        "E2E Admin Workflows (+9)",
-        "Fresh (<7d) (+4)"
-      ]
-    },
-    {
       "id": "gh_planetlabs_8414742",
       "title": "Software Engineer, Missions Software",
       "company": "Planet Labs",
@@ -9026,7 +9086,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1936319503",
+      "id": "him_1056418174",
       "title": "Senior PV / BESS engineer (m/w/d) - Italy",
       "company": "hep global GmbH",
       "companyLogo": "https://cdn-images.himalayas.app/90f5jftbygox97qd2aa7u04kvnyn",
@@ -9147,7 +9207,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_179942751",
+      "id": "him_1910598188",
       "title": "EU - WORK TO NCIA- DIFFERENT ROLES - SECURITY CLEARANCE REQUIRED: NATO COSMIC TO",
       "company": "Twtspain",
       "companyLogo": "https://cdn-images.himalayas.app/pw27wxkulz9lk17ihgcy6xh9k4u9",
@@ -9180,7 +9240,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_2079518412",
+      "id": "him_2137529323",
       "title": "Technical Customer Support Engineer",
       "company": "Wingtra",
       "companyLogo": "https://cdn-images.himalayas.app/dacxmc41vt6tsr1zilwsjbt1w7ey",
@@ -9210,7 +9270,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1725622831",
+      "id": "him_264451400",
       "title": "Chief Technology Officer (CTO) – Sector Geoespacial / SaaS",
       "company": "Ethikos",
       "companyLogo": "https://cdn-images.himalayas.app/cqmsyuteitc3d9j00xvdcc87zusm",
@@ -9303,12 +9363,12 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "gh_planetlabs_7564777",
-      "title": "Account Executive, Defence & Intelligence",
+      "id": "gh_planetlabs_7527437",
+      "title": "Senior FP&A Revenue Manager",
       "company": "Planet Labs",
       "companyLogo": "",
-      "location": "Japan, Remote",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7564777",
+      "location": "United States, Remote",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7527437",
       "sourceId": "greenhouse_geo",
       "sourceName": "Planet Labs Careers",
       "postedAt": "2026-11-04T18:44:08Z",
@@ -9323,8 +9383,8 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Imagery / Remote Sensing"
       ],
-      "excerpt": "Live opening at Planet Labs in Japan, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
-      "description": "Live opening at Planet Labs in Japan, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "excerpt": "Live opening at Planet Labs in United States, Remote . Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "description": "Live opening at Planet Labs in United States, Remote . Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
       "matchScore": 36,
       "matchTier": "related",
       "matchReasons": [
@@ -9363,12 +9423,12 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "gh_planetlabs_7527437",
-      "title": "Senior FP&A Revenue Manager",
+      "id": "gh_planetlabs_7564777",
+      "title": "Account Executive, Defence & Intelligence",
       "company": "Planet Labs",
       "companyLogo": "",
-      "location": "United States, Remote",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7527437",
+      "location": "Japan, Remote",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7564777",
       "sourceId": "greenhouse_geo",
       "sourceName": "Planet Labs Careers",
       "postedAt": "2026-11-04T18:44:08Z",
@@ -9383,8 +9443,8 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Imagery / Remote Sensing"
       ],
-      "excerpt": "Live opening at Planet Labs in United States, Remote . Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
-      "description": "Live opening at Planet Labs in United States, Remote . Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "excerpt": "Live opening at Planet Labs in Japan, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "description": "Live opening at Planet Labs in Japan, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
       "matchScore": 36,
       "matchTier": "related",
       "matchReasons": [
@@ -9393,15 +9453,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "gh_planetlabs_8178696",
+      "id": "gh_planetlabs_8245407",
       "title": "Director of Sales, Europe",
       "company": "Planet Labs",
       "companyLogo": "",
-      "location": "United Kingdom, Remote / Germany, Remote",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8178696",
+      "location": "Germany, Remote / United Kingdom, Remote",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8245407",
       "sourceId": "greenhouse_geo",
       "sourceName": "Planet Labs Careers",
-      "postedAt": "2026-12-09T09:08:10Z",
+      "postedAt": "2026-12-09T09:07:53Z",
       "workType": "full_time",
       "remoteScope": "regional",
       "regionCategory": "remote_regional",
@@ -9413,8 +9473,8 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Imagery / Remote Sensing"
       ],
-      "excerpt": "Live opening at Planet Labs in United Kingdom, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
-      "description": "Live opening at Planet Labs in United Kingdom, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "excerpt": "Live opening at Planet Labs in Germany, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "description": "Live opening at Planet Labs in Germany, Remote. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
       "matchScore": 34,
       "matchTier": "related",
       "matchReasons": [
@@ -9514,7 +9574,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_842566975",
+      "id": "him_1843618145",
       "title": "Sr. Database Engineer, Postgre SQL/AWS Aurora",
       "company": "ABC Legal Services",
       "companyLogo": "https://cdn-images.himalayas.app/cslhvht5guu0w5bmi9b6y5tgogfk",
@@ -9546,35 +9606,40 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "arb_senior-product-manager-lille-jardin-des-plantes-nord-334954",
-      "title": "Senior Product Manager",
-      "company": "Decathlontechnology",
+      "id": "rok_1138880",
+      "title": "Senior Software Engineer (Backend, C#/.NET)",
+      "company": "Climavision",
       "companyLogo": "",
-      "location": "Lille - Jardin des Plantes, Nord",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-product-manager-lille-jardin-des-plantes-nord-334954",
-      "sourceId": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "postedAt": "2026-12-11T18:55:29Z",
+      "location": "Remote (US Only)",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+      "sourceId": "remoteok",
+      "sourceName": "RemoteOK",
+      "postedAt": "2026-12-11T18:40:08Z",
       "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
+      "remoteScope": "regional",
+      "regionCategory": "remote_regional",
       "isEsriDirect": false,
       "isEsriStack": false,
       "isArcGISEnterprise": false,
       "isMiddleEast": false,
-      "salary": "",
-      "tags": [],
-      "excerpt": "Notre équipe Digital Transport Product recherche un·e senior product manager basé·e à Lille Faire bouger le sport, ça commence par faire bouger nos produits ! L'équipe Digital Transport Product conçoit les solutions qui...",
-      "description": "Notre équipe Digital Transport Product recherche un·e senior product manager basé·e à Lille \n\nFaire bouger le sport, ça commence par faire bouger nos produits !\n\nL'équipe Digital Transport Product conçoit les solutions qui permettent à nos coordinateurs Transport d'acheminer nos articles de sport depuis nos usines jusqu'à nos points de vente, tout en gérant les flux retours (magasins vers entrepôts). \n\nAppels d'offres, contrôle financier, planning, booking, tracking : notre terrain de jeu est vaste et notre impact sur la disponibilité des produits et l'expérience client est direct et tangible. \n\nNotre transformation digitale s'accélère. Tu rejoindras un collectif motivé, épaulé par une équipe Engineering & Data, par le Transport CoE (7 Business Process Owners) et par une communauté internationale de key users engagés. \n\n TA FUTURE CONTRIBUTION  \n\nTes missions s'articulent autour de 4 grands axes : \n\n Bâtir la stratégie Produit :  \n\nPiloter la roadmap fonctionnelle : Co-construire la feuille de route stratégique avec tes interlocuteurs priviligiés \n\n Créer une vision prospective : Penser un produit capable d'éliminer les frictions actuelles tout en anticipant les modèles opératoires de demain \n\nDiscovery Produit \n\nIdentifier l'ensemble de nos personas et leurs points de frictions, qu'ils soient directs  (Transport & Custom Transport Coordinator) ou indirects  (Buyers, Planner, Carriers, FG Suppliers...) \n\n Cartographier l'écosystème : Comprendre les interdépendances complexes au sein de notre chaîne de valeur (Value Chain) \n\nPiloter la Delivery & garantir l'intégrité de la donnée \n\nGérer le Backlog :  Animer les sprints de développement, définir les critères d'acceptation et prioriser les fonctionnalités. \n\n Garantir la conformité des données : En lien avec la data gouvernance, assurer la qualité de la donnée collectées \n\nPiloter la croissance par la donnée et l'adoption \n\nMesurer l'adoption : Suivre de près les métriques d'usage de nos solutions \n\n Débloquer la valeur métier : Etre irréprochable sur la véracité et la proactivité de nos solutions digitales pour fluidifier les opérations sur le terrain et anéantir les couts de transport ayant une root cause digitale \n\nCE QUE TU APPORTES \n\nPour t'épanouir dans ce rôle, tu as développé des compétences solides en gestion de produit et la compréhension de process complexes cross entreprise. Nous valorisons autant ton parcours que ta capacité à apprendre et à collaborer : \n\nUne expérience confirmée en Product Management (idéalement à la fois back et front), IC3 (ou IC2 validé pour un passage IC3) \n\nUne excellen...",
+      "salary": "USD 115000 - 160000",
+      "tags": [
+        "Enterprise GeoDB / SDE",
+        "Kubernetes / Cloud"
+      ],
+      "excerpt": "Senior Software Engineer (Backend, C#/.NET) Remote | United States About Climavision At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge the power of a...",
+      "description": "Senior Software Engineer (Backend, C#/.NET) \n Remote | United States \n About Climavision \n At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge the power of a proprietary, high-resolution weather radar network with advanced weather prediction modeling and decades of industry expertise to reduce existing coverage gaps and drastically improve forecasting ability. Our revolutionary new approach to climate technology weather solutions is poised to help reduce the economic risks of climate change on companies, governments, and societies alike. We are backed by The Rise Fund, the worldâs largest global impact platform committed to achieving measurable, positive social and environmental outcomes alongside competitive financial returns. Climavision is headquartered in Louisville, KY, with research and development operations in Raleigh, NC. \n The Work \n We are hiring a Senior Software Engineer to own the backend of our customer-facing weather data APIs. Our APIs reach customers through Azure API Management, and you will build both the services behind the gateway and the gateway layer itself: authentication, routing, rate limiting, versioning, and the experience developers have when they integrate with us. As more customers build on our data, youâll lead major features, improve the platformâs scale and reliability, and raise the bar on the team through mentorship and strong engineering practices. This role suits an experienced backend engineer who wants more ownership and room to grow as a technical leader with us. \n Responsibilities \n Design, build, and operate backend services and APIs in C#/.NET, from concept to production. \n Own how our APIs are published through Azure API Management: authentication and authorization policies, products and subscriptions, versioning, rate limiting, and API documentation. \n Manage gateway configuration as code, and keep development and production consistent through automated deployments. \n Lead major features and architectural improvements to the API platform, focusing on performance, reliability, and backward compatibility for customers. \n Build logging, metrics, and alerting into the services you own, and help resolve production issues. \n Serve as the teamâs subject matter expert on API design and the gateway, and help shape where the API platform goes next. \n Mentor junior and mid-level engineers, and lead code reviews and engineering best practices. \n Collaborate with product, QA, and other cross-functional teams to align software solutions with the co...",
       "matchScore": 27,
       "matchTier": "related",
       "matchReasons": [
-        "Geospatial / GIS Stack (+20)",
+        "E2E Admin Workflows (+3)",
+        "3+ Yr Experience Match (+4)",
+        "Remote (Region-Specific) (+13)",
         "Fresh (<7d) (+4)"
       ]
     },
     {
-      "id": "him_293516216",
+      "id": "him_925420103",
       "title": "Conservation Support Engineer – Latin America",
       "company": "Nimble Gravity",
       "companyLogo": "https://cdn-images.himalayas.app/rnxgg2trokm0i7kd6n97gtx8zsgy",
@@ -9631,15 +9696,15 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "gh_planetlabs_8429119",
+      "id": "gh_planetlabs_8429117",
       "title": "Senior Product Manager, Civil Government Solutions",
       "company": "Planet Labs",
       "companyLogo": "",
-      "location": "Graz, Austria / Ljubljana, Slovenia / Haarlem, Netherlands / Berlin, Germany",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429119",
+      "location": "Haarlem, Netherlands / Berlin, Germany / Ljubljana, Slovenia / Graz, Austria",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429117",
       "sourceId": "greenhouse_geo",
       "sourceName": "Planet Labs Careers",
-      "postedAt": "2026-12-02T16:58:33Z",
+      "postedAt": "2026-12-02T16:58:02Z",
       "workType": "full_time",
       "remoteScope": "onsite",
       "regionCategory": "global_onsite",
@@ -9651,8 +9716,8 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Imagery / Remote Sensing"
       ],
-      "excerpt": "Live opening at Planet Labs in Graz, Austria. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
-      "description": "Live opening at Planet Labs in Graz, Austria. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "excerpt": "Live opening at Planet Labs in Haarlem, Netherlands. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "description": "Live opening at Planet Labs in Haarlem, Netherlands. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
       "matchScore": 23,
       "matchTier": "related",
       "matchReasons": [
@@ -9718,7 +9783,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1892275777",
+      "id": "him_1408569832",
       "title": "Staff Platform Engineer",
       "company": "Catena Clearing",
       "companyLogo": "https://cdn-images.himalayas.app/obe2k23mfcilx8hfb2lkgevbnx40",
@@ -9749,12 +9814,12 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "gh_planetlabs_8306456",
-      "title": "Senior Technical Program Manager, Solutions",
+      "id": "gh_planetlabs_8231548",
+      "title": "Senior Data Engineer, GMS Data Team",
       "company": "Planet Labs",
       "companyLogo": "",
-      "location": "Berlin, Germany",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8306456",
+      "location": "Arlington, VA",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8231548",
       "sourceId": "greenhouse_geo",
       "sourceName": "Planet Labs Careers",
       "postedAt": "2026-11-04T18:44:08Z",
@@ -9769,8 +9834,8 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Imagery / Remote Sensing"
       ],
-      "excerpt": "Live opening at Planet Labs in Berlin, Germany. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
-      "description": "Live opening at Planet Labs in Berlin, Germany. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "excerpt": "Live opening at Planet Labs in Arlington, VA. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "description": "Live opening at Planet Labs in Arlington, VA. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
       "matchScore": 23,
       "matchTier": "related",
       "matchReasons": [
@@ -9807,12 +9872,12 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "gh_planetlabs_8231548",
-      "title": "Senior Data Engineer, GMS Data Team",
+      "id": "gh_planetlabs_8306456",
+      "title": "Senior Technical Program Manager, Solutions",
       "company": "Planet Labs",
       "companyLogo": "",
-      "location": "Arlington, VA",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8231548",
+      "location": "Berlin, Germany",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8306456",
       "sourceId": "greenhouse_geo",
       "sourceName": "Planet Labs Careers",
       "postedAt": "2026-11-04T18:44:08Z",
@@ -9827,8 +9892,8 @@ window.__PRELOADED_JOBS__ = {
       "tags": [
         "Imagery / Remote Sensing"
       ],
-      "excerpt": "Live opening at Planet Labs in Arlington, VA. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
-      "description": "Live opening at Planet Labs in Arlington, VA. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "excerpt": "Live opening at Planet Labs in Berlin, Germany. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
+      "description": "Live opening at Planet Labs in Berlin, Germany. Geospatial / Earth Observation & Spatial Infrastructure ecosystem.",
       "matchScore": 23,
       "matchTier": "related",
       "matchReasons": [
@@ -9865,7 +9930,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1305067080",
+      "id": "him_1972765469",
       "title": "Data Architect",
       "company": "Trilon Group",
       "companyLogo": "https://cdn-images.himalayas.app/9ni6iqdiqf3jwmhmx0eba8az14x9",
@@ -9895,35 +9960,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "arb_head-senior-director-of-sales-central-europe-wetzlar-104979",
-      "title": "Head / Senior Director of Sales – Central Europe",
-      "company": "Cyclomedia Technology",
-      "companyLogo": "",
-      "location": "Wetzlar, Hessen, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/cyclomedia-technology/head-senior-director-of-sales-central-europe-wetzlar-104979",
-      "sourceId": "arbeitnow",
-      "sourceName": "Arbeitnow",
-      "postedAt": "2026-12-11T21:51:49Z",
-      "workType": "full_time",
-      "remoteScope": "onsite",
-      "regionCategory": "global_onsite",
-      "isEsriDirect": false,
-      "isEsriStack": false,
-      "isArcGISEnterprise": false,
-      "isMiddleEast": false,
-      "salary": "",
-      "tags": [],
-      "excerpt": "About Cyclomedia At Cyclomedia, our mission is to digitise the outside world with precision. Our geospatial technology turns street-level and aerial imagery into data and insights that cities, municipalities, utilities, telecom...",
-      "description": "About Cyclomedia \n\nAt Cyclomedia, our mission is to digitise the outside world with precision. Our geospatial technology turns street-level and aerial imagery into data and insights that cities, municipalities, utilities, telecom operators and infrastructure owners use to plan and run their operations more safely, efficiently and sustainably. \n \nBacked by private equity investor Volpi Capital, we operate across the Netherlands, Germany, Belgium, Poland and the United States. Our customers range from Kommunen, Länder and federal authorities to Stadtwerke, utilities and telecom infrastructure companies. \n \nOur culture is driven by curiosity and innovation, guided by impact and purpose, and built on collaboration, trust, transparency and accountability. We believe diverse perspectives drive innovation, and we are committed to building a team that reflects different backgrounds, identities and experiences. We welcome applications from everyone. \n \n Job Summary \n\nGermany is one of Cyclomedia's most important markets and a key pillar of our growth strategy. As Head / Senior Director of Sales, Central Europe, you will lead the next phase of our growth across DACH and Poland as a hands-on sales leader who owns the pipeline, the team and the plan. \n \nYou will build on a strong foundation: an established sales team and a base of strong reference customers. Your mandate is to take this to the next level by building a predictable, scalable sales engine with full visibility across pipeline, accounts and forecast. \n \nAround 75% of your time goes into hands-on sales leadership, and around 25% into business development and growth strategy. You will be a member of the commercial leadership team, alongside the regional VPs and the VP Marketing. \n\nJob Duties\n\nPipeline and forecast \n\nLead the weekly pipeline review across every rep, deal and stage. \n\nDrive qualification rigour from first contact to close, ensuring forecasts are built on well-qualified opportunities. \n\nDeliver a reliable monthly and quarterly forecast with clear insight into drivers and variance. \n\nBe a hands-on CRM user and champion high standards of data quality and accuracy across the team. \n\nIdentify deals that need momentum early, create urgency and engage personally where it adds the most value. \n \n Team leadership \n\nSet clear, measurable expectations for every seller, supported by structured 1:1s, deal reviews and coaching. \n\nDevelop team performance through coaching, enablement and effective talent management. \n\nLead the team through growth and change with a style that inspires people to follow. \n\nMa...",
-      "matchScore": 21,
-      "matchTier": "related",
-      "matchReasons": [
-        "Geospatial / GIS Stack (+20)",
-        "Fresh (<7d) (+4)"
-      ]
-    },
-    {
-      "id": "him_913119662",
+      "id": "him_1589166478",
       "title": "Transmission Line Project Engineer - Remote",
       "company": "WSP Africa",
       "companyLogo": "https://cdn-images.himalayas.app/k6cxknllv3lvqz0anb2ya4whfzf2",
@@ -9951,7 +9988,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_831560510",
+      "id": "him_1388641899",
       "title": "Senior Transmission Line Project Engineer- Remote",
       "company": "WSP Africa",
       "companyLogo": "https://cdn-images.himalayas.app/k6cxknllv3lvqz0anb2ya4whfzf2",
@@ -9979,7 +10016,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1021509940",
+      "id": "him_479088538",
       "title": "AWS DevSecOps Specialist",
       "company": "Softtest pays pty ltd",
       "companyLogo": "",
@@ -10010,7 +10047,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1186814868",
+      "id": "him_1891678519",
       "title": "Basin & Equity Research Lead",
       "company": "ComboCurve Inc.",
       "companyLogo": "",
@@ -10038,7 +10075,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_2094356431",
+      "id": "him_1182624599",
       "title": "Senior Transmission Line Engineer (Rocky Mountain) - Remote",
       "company": "WSP Africa",
       "companyLogo": "https://cdn-images.himalayas.app/k6cxknllv3lvqz0anb2ya4whfzf2",
@@ -10065,7 +10102,7 @@ window.__PRELOADED_JOBS__ = {
       ]
     },
     {
-      "id": "him_1698601050",
+      "id": "him_683694382",
       "title": "Regional Sales Manager Eastern Europe",
       "company": "Wingtra",
       "companyLogo": "https://cdn-images.himalayas.app/dacxmc41vt6tsr1zilwsjbt1w7ey",
@@ -10091,6 +10128,33 @@ window.__PRELOADED_JOBS__ = {
       "matchTier": "related",
       "matchReasons": [
         "Remote (Region-Specific) (+13)"
+      ]
+    },
+    {
+      "id": "arb_technical-product-manager-workflow-integration-zurich-448100",
+      "title": "Technical Product Manager - Workflow Integration",
+      "company": "Anybotics",
+      "companyLogo": "",
+      "location": "Zurich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/anybotics/technical-product-manager-workflow-integration-zurich-448100",
+      "sourceId": "arbeitnow",
+      "sourceName": "Arbeitnow",
+      "postedAt": "2026-12-12T03:07:46Z",
+      "workType": "full_time",
+      "remoteScope": "onsite",
+      "regionCategory": "global_onsite",
+      "isEsriDirect": false,
+      "isEsriStack": false,
+      "isArcGISEnterprise": false,
+      "isMiddleEast": false,
+      "salary": "",
+      "tags": [],
+      "excerpt": "ANYbotics is a fast-growing tech company dedicated to shaping the future of mobile robotics across multiple industries. Join our highly talented and motivated team of more than 200 people and work on cutting-edge robot...",
+      "description": "ANYbotics is a fast-growing tech company dedicated to shaping the future of mobile robotics across multiple industries. Join our highly talented and motivated team of more than 200 people and work on cutting-edge robot technology. \n\nThe Opportunity \n\nAt ANYbotics, we're making autonomous industrial inspection a reality. But building advanced robots is only part of the challenge. Making them easy to deploy, operate and integrate into everyday industrial workflows is just as important. \n\nAs our Technical Product Manager for Workflow Integration, you'll shape how customers interact with our robots and turn autonomous inspection into a seamless part of their operations. From initial deployment and mission planning to fleet management, data visualisation and enterprise integrations, you'll help remove complexity and make our technology easier to adopt and scale. \n\nWorking closely with engineering, design and customer-facing teams, you'll translate real-world challenges into intuitive, scalable software solutions. You'll have meaningful ownership of product decisions and the opportunity to directly influence how industrial customers realise value from autonomous robotics. \n \n Your Contributions \n\nProduct Roadmap Execution: Translate product strategy into clear requirements, priorities and development plans. Own detailed product decisions and trade-offs to deliver meaningful customer outcomes. \n\nCustomer Workflow Optimisation: Understand how industrial customers deploy robots, conduct inspections and use data. Identify opportunities to simplify workflows, remove friction and scale autonomous inspection. \n\nTechnical Product Leadership: Work closely with software engineering to develop intuitive, scalable applications, data visualisation and integrations, balancing technical feasibility with customer value. \n\nSystems Integration: Drive improvements to how ANYbotics' products connect with enterprise systems, third-party platforms and customer workflows, making inspection data accessible and actionable. \n\nData-Driven Development: Use product metrics, usage analytics and customer feedback to prioritise improvements, measure outcomes and continuously improve the product. \n\nCross-Functional Collaboration: Partner with Product Design, R&D, Field Engineering and Commercial teams to turn customer insights into scalable solutions, using modern product practices and AI tools to accelerate delivery. \n\nYour Profile \n\nProduct Management Experience: Around 3+ years in product management, ideally with B2B software, technical platforms or complex integrated products. \n\nTechnical...",
+      "matchScore": 10,
+      "matchTier": "related",
+      "matchReasons": [
+        "Fresh (<7d) (+4)"
       ]
     }
   ]
